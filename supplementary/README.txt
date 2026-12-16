@@ -1,7 +1,8 @@
 AML-GRN supplementary materials
 
-Supplementary Methods S1-S8: supplementary_methods.pdf
-Supplementary Figures S1-S3: Supplementary_Figures/supplementary_figures.pdf
+Supplementary Methods S1-S9 and Supplementary Results SR1-SR5:
+supplementary_methods.pdf (editable source: supplementary_methods.tex)
+Supplementary Figures S1-S4: Supplementary_Figures/supplementary_figures.pdf
 
 Supplementary Data 1: published link and metacell network membership and target agreement.
 Supplementary Data 2: random-gene controls and PBMC/BMMC native-pairing benchmarks.
@@ -15,11 +16,9 @@ the detailed results. The CSV tables retain all tested results within the stated
 including nonsignificant findings. Source matrices and full analysis reports are supplied
 separately in source data/.
 
-claim_index.csv links figures and manuscript claims to tables.
 table_index.csv gives the source files and selection rules for every curated table.
 column_sources.csv identifies the original column or calculation for each output column.
 curation_manifest.json records the same table metadata and checksums.
-manuscript_callout_map.csv links numbered citations to their data folders.
 
 Oriented, centered module scores are primary. Unoriented centered scores are secondary.
 The pooled cell-type display is raw, uncentered and unoriented. The Figure 5D sensitivity
@@ -30,5 +29,13 @@ Native-pairing networks are computational references. TF-gene correlation signs 
 establish activation or repression. Within-cell-type activity change does not imply a change
 in regulatory edges. Empty cells denote missing or uncomputed values, not zero.
 
-The tables were curated from preserved outputs without rerunning inference or statistical
-tests. The code package includes scripts/curate_supplementary.py to repeat the CSV assembly.
+The tables are preserved from the supplied release, including its corrected adult null tests.
+No network inference or statistical analysis was rerun for the structural reduction. The code package includes scripts/curate_supplementary.py to repeat the CSV assembly.
+
+Source data and analysis code remain in the separate publication release. This revision
+package contains the manuscript and supplementary materials, not a second analysis repository.
+Supplementary Methods S9 describes reproduction resources.
+
+The pAML construction is termed the reuse-minimized, randomized arm (randomized in figure labels).
+Technical filenames and identifiers containing corrected, repair or T3_repair refer to this arm
+and are retained to match the analysis inputs. Benchmark random-pairing comparators are separate.

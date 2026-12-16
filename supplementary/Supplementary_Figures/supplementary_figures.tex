@@ -1,0 +1,32 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,xurl,hyperref}
+\hypersetup{hidelinks}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\section*{Supplementary Figure S1}
+\begin{center}\includegraphics[width=0.97\textwidth,height=0.53\textheight,keepaspectratio]{Figure_S1_nomination_stability.png}\end{center}
+\textbf{Nomination stability after pediatric patient omission.} Each of the 19 pediatric patients was omitted in turn from both stages and from malignant and healthy cells. The final three nomination criteria and pediatric orientations were recomputed within the fixed 201-regulon background. The inferred networks, target definitions, activity matrices and centering were held fixed. The matrix shows whether each original module member was reselected in each omission; the adjacent bars show selection frequency. Patients are ordered by retained membership. Fixed and recomputed eligibility gave identical selected sets. These are conditional sensitivity analyses, not independent network-inference replicates. Set sizes, overlaps and full candidate decisions are provided in Supplementary Data 6, patient\_omission.
+
+\smallskip\textbf{Alt text:} A binary matrix records whether each of the original 55 eRegulons was selected after each pediatric patient was omitted. Adjacent bars show selection frequency across the 19 omissions.
+\clearpage
+\section*{Supplementary Figure S2}
+\begin{center}\includegraphics[width=0.97\textwidth,height=0.53\textheight,keepaspectratio]{Figure_S2_patient_influence.png}\end{center}
+\textbf{Influence of individual patients on fixed-module effects.} Each adult patient or pediatric patient was omitted in turn while retaining the original 55 regulons and pediatric orientations. The left panel shows oriented pediatric module changes averaged with equal weight across included cell types within each patient, then across patients; the right panel shows adult module changes. Both target-set vocabularies are shown. Blue circles represent overlapping leave-one-patient-out estimates, and orange diamonds the corresponding full-cohort means; the points are not independent observations or confidence intervals. Separate total, within-cell-type and composition decomposition influence estimates are provided in Supplementary Data 6, patient\_omission.
+
+\smallskip\textbf{Alt text:} Two panels compare leave-one-patient-out estimates with full-cohort oriented module changes in pediatric and adult AML. The ranges show patient influence and are not confidence intervals.
+\clearpage
+\section*{Supplementary Figure S3}
+\begin{center}\includegraphics[width=0.97\textwidth,height=0.53\textheight,keepaspectratio]{Figure_S3_reuse_native_agreement.pdf}\end{center}
+\textbf{Agreement with the native network across RNA reuse levels.} BMMC networks inferred under inferred and random pairing were compared with the SCENIC+ network inferred from native same-cell RNA and ATAC measurements at reuse ratios of 1.000, 1.406, 2.008. The eligible RNA population, ATAC input and within-donor-cell-type multiplicity distributions were matched between pairing rules at each reuse level. (a) Spearman correlation of region-gene correlation coefficients across candidate pairs. (b) Jaccard index of the top 100,000 region-gene pairs ranked by importance. (c) Jaccard index of the top 100,000 TF-gene edges ranked by importance. (d,e) Median target-gene and target-region Jaccard indices across shared eRegulons. (f,g) Jaccard indices of signed eRegulon identities and TF identities. Red triangles indicate inferred pairing; blue circles indicate random pairing within strata. Marker fills become lighter at higher reuse, following the main Figure 3 palette. The grey band marks the reuse range of the reuse-minimized, randomized pAML arm (1.3625 at diagnosis and 1.4302 at relapse). Black horizontal lines indicate perfect agreement. Panel a uses an expanded vertical scale from 0.97 to 1.00; panels b-g share a 0-1 scale. Agreement declined across the three tested reuse levels for both rules on all seven metrics. Each point represents one construction and network inference result; no repeated-construction uncertainty intervals are shown. Connecting lines are visual guides between tested constructions. The native network is a computational reference, not experimentally established regulatory ground truth. Source values are in Supplementary Data 4, \path{matched_reuse_networks.csv}.
+
+\smallskip\textbf{Alt text:} Seven panels show native-network agreement for inferred and random pairing at three matched reuse levels. Agreement decreases across the tested levels for both pairing rules; the relative difference between the rules varies by reuse.
+\clearpage
+\section*{Supplementary Figure S4}
+\begin{center}\includegraphics[width=0.97\textwidth,height=0.53\textheight,keepaspectratio]{Figure_S4_lmm_diagnostics.pdf}\end{center}
+\textbf{Overlap of candidate nominations and mixed-model calibration.} \textbf{(a)} Overlap between the reuse-minimized, randomized arm's 55 candidate eRegulons and 26 eRegulons selected by the random-intercept linear mixed model (LMM), yielding 52 module-only, 3 shared and 23 LMM-only eRegulons. LMM selection required Benjamini-Hochberg-adjusted $q<0.05$ and concordant direction under both target-set vocabularies. \textbf{(b)} Fractions of successful model fits with nominal $p<0.05$ after stage-label swaps within patient-cell-type pairs, shown for the published link and reuse-minimized, randomized arms under diagnosis and relapse vocabularies. The dashed line marks 0.05. Stage-label swaps were independent across patient-cell-type pairs, not synchronized across a patient's cell types. See Supplementary Methods S5, Supplementary Results SR4 and Supplementary Data 4.
+
+\smallskip\textbf{Alt text:} The candidate sets share 3 eRegulons, with 52 found only in the 55-member module and 23 only in the LMM-selected set. After stage-label swaps, nominal rejection fractions are below 0.05 for published link and above 0.05 for reuse-minimized, randomized arms under both vocabularies.
+\end{document}

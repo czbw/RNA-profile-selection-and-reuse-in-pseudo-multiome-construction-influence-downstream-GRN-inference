@@ -33,6 +33,14 @@ Supplementary_Data_1/network_counts.csv,n_TFs,n_TFs
 Supplementary_Data_1/network_counts.csv,rows,inputs/<stage>_<arm>/rows; TF-region-gene triplets.
 Supplementary_Data_1/network_counts.csv,n_genes_union,n_genes_union
 Supplementary_Data_1/network_counts.csv,n_regions_union,n_regions_union
+Supplementary_Data_2/pbmc_inference_repeat.csv,level,level
+Supplementary_Data_2/pbmc_inference_repeat.csv,replicate_1,replicate_1
+Supplementary_Data_2/pbmc_inference_repeat.csv,replicate_2,replicate_2
+Supplementary_Data_2/pbmc_inference_repeat.csv,statistic,statistic
+Supplementary_Data_2/pbmc_inference_repeat.csv,agreement,agreement
+Supplementary_Data_2/pbmc_inference_repeat.csv,n_1,n_1
+Supplementary_Data_2/pbmc_inference_repeat.csv,n_2,n_2
+Supplementary_Data_2/pbmc_inference_repeat.csv,n_shared_regulons,n_shared_regulons
 Supplementary_Data_2/random_gene_controls.csv,stage,stage
 Supplementary_Data_2/random_gene_controls.csv,regulon,regulon
 Supplementary_Data_2/random_gene_controls.csv,TF,TF
@@ -163,6 +171,20 @@ Supplementary_Data_3/capacity_sweep.csv,distinct_rna_cells,distinct_rna_cells
 Supplementary_Data_3/capacity_sweep.csv,reuse_mean_per_used_rna_cell,reuse_mean_per_used_rna_cell
 Supplementary_Data_3/capacity_sweep.csv,self_hits,self_hits
 Supplementary_Data_3/capacity_sweep.csv,exact_cell_accuracy,exact_cell_accuracy
+Supplementary_Data_4/randomized_random_intercept_fits.csv,defs,defs
+Supplementary_Data_4/randomized_random_intercept_fits.csv,regulon,regulon
+Supplementary_Data_4/randomized_random_intercept_fits.csv,beta,beta
+Supplementary_Data_4/randomized_random_intercept_fits.csv,p,p
+Supplementary_Data_4/randomized_random_intercept_fits.csv,q,q
+Supplementary_Data_4/randomized_random_intercept_fits.csv,source_row,"1-based CSV record number, including the header."
+Supplementary_Data_4/randomized_random_intercept_selection.csv,regulon,regulon
+Supplementary_Data_4/randomized_random_intercept_selection.csv,beta_Diagnosis,beta_Diagnosis
+Supplementary_Data_4/randomized_random_intercept_selection.csv,beta_Relapse,beta_Relapse
+Supplementary_Data_4/randomized_random_intercept_selection.csv,q_Diagnosis,q_Diagnosis
+Supplementary_Data_4/randomized_random_intercept_selection.csv,q_Relapse,q_Relapse
+Supplementary_Data_4/randomized_random_intercept_selection.csv,sign_agree,sign_agree
+Supplementary_Data_4/randomized_random_intercept_selection.csv,confirmed,confirmed
+Supplementary_Data_4/randomized_random_intercept_selection.csv,source_row,"1-based CSV record number, including the header."
 Supplementary_Data_4/matched_reuse_networks.csv,metric,metric
 Supplementary_Data_4/matched_reuse_networks.csv,rule,rule
 Supplementary_Data_4/matched_reuse_networks.csv,level,level
@@ -172,9 +194,9 @@ Supplementary_Data_4/matched_reuse_networks.csv,agreement,agreement
 Supplementary_Data_4/matched_reuse_networks.csv,source_row,"1-based CSV record number, including the header."
 Supplementary_Data_4/paml_reuse.csv,stage,stage
 Supplementary_Data_4/paml_reuse.csv,construction,construction
-Supplementary_Data_4/paml_reuse.csv,n_assignments,stages/<stage>/n_in for published link; n_out for corrected.
-Supplementary_Data_4/paml_reuse.csv,distinct_RNA_profiles,stages/<stage>/old_distinct_donors for published link; distinct_donors for corrected. These are RNA profiles.
-Supplementary_Data_4/paml_reuse.csv,reuse_ratio,stages/<stage>/old_reuse for published link; achieved_reuse for corrected.
+Supplementary_Data_4/paml_reuse.csv,n_assignments,"stages/<stage>/n_in for published link; n_out for the reuse-minimized, randomized arm."
+Supplementary_Data_4/paml_reuse.csv,distinct_RNA_profiles,"stages/<stage>/old_distinct_donors for published link; distinct_donors for the reuse-minimized, randomized arm. These are RNA profiles."
+Supplementary_Data_4/paml_reuse.csv,reuse_ratio,"stages/<stage>/old_reuse for published link; achieved_reuse for the reuse-minimized, randomized arm."
 Supplementary_Data_4/paml_reuse.csv,corrected_scarcity_floor,stages/<stage>/scarcity_floor; not assigned to published link.
 Supplementary_Data_4/paml_network_counts.csv,stage,stage
 Supplementary_Data_4/paml_network_counts.csv,construction,construction
@@ -198,7 +220,7 @@ Supplementary_Data_4/corrected_nomination.csv,n_celltypes_same_sign_Relapse,n_ce
 Supplementary_Data_4/corrected_nomination.csv,criterion_2_direction,ax1_directional
 Supplementary_Data_4/corrected_nomination.csv,criterion_3_selectivity,ax2_selective
 Supplementary_Data_4/corrected_nomination.csv,criterion_4_cell_type_agreement,ax3_celltype_robust
-Supplementary_Data_4/corrected_nomination.csv,direction,direction
+Supplementary_Data_4/corrected_nomination.csv,direction,Source label for the sign of the malignant-minus-healthy difference in longitudinal change; not the pediatric module orientation. See Supplementary_Data_5/module_membership.csv.
 Supplementary_Data_4/corrected_nomination.csv,source_row,"1-based CSV record number, including the header."
 Supplementary_Data_4/corrected_paired_tests.csv,defs,defs
 Supplementary_Data_4/corrected_paired_tests.csv,regulon,regulon
@@ -241,7 +263,7 @@ Supplementary_Data_4/published_link_nomination.csv,n_celltypes_same_sign_Relapse
 Supplementary_Data_4/published_link_nomination.csv,criterion_2_direction,ax1_directional
 Supplementary_Data_4/published_link_nomination.csv,criterion_3_selectivity,ax2_selective
 Supplementary_Data_4/published_link_nomination.csv,criterion_4_cell_type_agreement,ax3_celltype_robust
-Supplementary_Data_4/published_link_nomination.csv,direction,direction
+Supplementary_Data_4/published_link_nomination.csv,direction,Source label for the sign of the malignant-minus-healthy difference in longitudinal change; not the pediatric module orientation. See Supplementary_Data_5/module_membership.csv.
 Supplementary_Data_4/published_link_nomination.csv,source_row,"1-based CSV record number, including the header."
 Supplementary_Data_4/published_link_paired_tests.csv,defs,defs
 Supplementary_Data_4/published_link_paired_tests.csv,regulon,regulon
@@ -297,7 +319,9 @@ Supplementary_Data_5/adult_module_scores.csv,fraction_positive,frac_patients_pos
 Supplementary_Data_5/adult_module_scores.csv,paired_Wilcoxon_p,"by_vocabulary/<vocabulary>/p_wilcoxon, or sensitivities/<score>/p_wilcoxon."
 Supplementary_Data_5/adult_nulls.csv,vocabulary,vocabulary
 Supplementary_Data_5/adult_nulls.csv,null,A: patient sign flips; B: random targets; C: random regulon modules.
+Supplementary_Data_5/adult_nulls.csv,alternative,alternative
 Supplementary_Data_5/adult_nulls.csv,n_draws,n_draws
+Supplementary_Data_5/adult_nulls.csv,n_extreme,n_extreme
 Supplementary_Data_5/adult_nulls.csv,mean,by_vocabulary/<vocabulary>/null*/mean
 Supplementary_Data_5/adult_nulls.csv,SD,by_vocabulary/<vocabulary>/null*/sd
 Supplementary_Data_5/adult_nulls.csv,empirical_p,by_vocabulary/<vocabulary>/null*/p_empirical

@@ -1,0 +1,6 @@
+level,replicate_1,replicate_2,statistic,agreement,n_1,n_2,n_shared_regulons
+L1_region_gene_links,pbmc10k_truth,pbmc10k_truth_rep2,Jaccard,1.0,100000,100000,
+L2_tf_gene_edges,pbmc10k_truth,pbmc10k_truth_rep2,Jaccard,1.0,100000,100000,
+L3_target_sets_median,pbmc10k_truth,pbmc10k_truth_rep2,median target-gene Jaccard,1.0,,,245
+L4_eregulons,pbmc10k_truth,pbmc10k_truth_rep2,Jaccard,1.0,245,245,
+L5_transcription_factors,pbmc10k_truth,pbmc10k_truth_rep2,Jaccard,1.0,111,111,

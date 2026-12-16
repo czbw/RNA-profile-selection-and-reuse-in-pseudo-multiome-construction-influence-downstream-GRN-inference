@@ -50,3 +50,10 @@ Marker-excluded module scores retain the complete maturity axes. Greater axis va
 indicate primitive marker expression. The earlier weakened-axis sensitivity is separate.
 Stage-exclusive enrichment tables include nonsignificant tests and the common-background
 contrast, so differences between separate lists are not treated as a pathway-switching test.
+
+Empirical null tests were corrected on 24 November 2026. Null A is two-sided about zero;
+nulls B and C are upper-tail comparisons of oriented module change with the corresponding
+random-target and random-module distributions. The original scores, pools and random seeds
+were retained. All p values remained unchanged. alternative=greater denotes the upper tail,
+and n_extreme is the number of qualifying draws before the plus-one correction. Draw-level
+statistics are supplied in source data alongside the corrected JSON reports.

@@ -1,0 +1,296 @@
+\begin{thebibliography}{27}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{10x Genomics}(2020)]{tenx2020pbmc}
+{10x Genomics}.
+\newblock {PBMC from a Healthy Donor - Granulocytes Removed Through Cell
+  Sorting (10k)}.
+\newblock Single Cell Multiome ATAC + Gene Expression dataset, Cell Ranger ARC
+  1.0.0, 2020.
+\newblock URL
+  \url{https://www.10xgenomics.com/datasets/pbmc-from-a-healthy-donor-granulocytes-removed-through-cell-sorting-10-k-1-standard-1-0-0}.
+\newblock Published 9 September 2020; accessed 23 November 2026.
+
+\bibitem[Aibar et~al.(2017)Aibar, Gonzalez-Blas, Moerman, Huynh-Thu, Imrichova,
+  Hulselmans, Rambow, Marine, Geurts, Aerts, van~den Oord, Atak, Wouters, and
+  Aerts]{aibar2017}
+Sara Aibar, Carmen~Bravo Gonzalez-Blas, Thomas Moerman, Van~Anh Huynh-Thu, Hana
+  Imrichova, Gert Hulselmans, Florian Rambow, Jean-Christophe Marine, Pierre
+  Geurts, Jan Aerts, Joost van~den Oord, Zeynep~Kalender Atak, Jasper Wouters,
+  and Stein Aerts.
+\newblock {SCENIC: single-cell regulatory network inference and clustering}.
+\newblock \emph{Nature Methods}, 14\penalty0 (11):\penalty0 1083--1086, 2017.
+\newblock \doi{10.1038/nmeth.4463}.
+
+\bibitem[Ashburner et~al.(2000)Ashburner, Ball, Blake, Botstein, Butler,
+  Cherry, Davis, Dolinski, Dwight, Eppig, Harris, Hill, Issel-Tarver,
+  Kasarskis, Lewis, Matese, Richardson, Ringwald, Rubin, and Sherlock]{go2000}
+Michael Ashburner, Catherine~A. Ball, Judith~A. Blake, David Botstein, Heather
+  Butler, J.~Michael Cherry, Allan~P. Davis, Kara Dolinski, Selina~S. Dwight,
+  Janan~T. Eppig, Midori~A. Harris, David~P. Hill, Laurie Issel-Tarver, Andrew
+  Kasarskis, Suzanna Lewis, John~C. Matese, Joel~E. Richardson, Martin
+  Ringwald, Gerald~M. Rubin, and Gavin Sherlock.
+\newblock {Gene Ontology: tool for the unification of biology}.
+\newblock \emph{Nature Genetics}, 25\penalty0 (1):\penalty0 25--29, 2000.
+\newblock \doi{10.1038/75556}.
+
+\bibitem[Benjamini and Hochberg(1995)]{bh1995}
+Yoav Benjamini and Yosef Hochberg.
+\newblock {Controlling the False Discovery Rate: A Practical and Powerful
+  Approach to Multiple Testing}.
+\newblock \emph{Journal of the Royal Statistical Society Series B: Statistical
+  Methodology}, 57\penalty0 (1):\penalty0 289--300, 1995.
+\newblock \doi{10.1111/j.2517-6161.1995.tb02031.x}.
+
+\bibitem[Bravo Gonzalez-Blas et~al.(2019)Bravo Gonzalez-Blas, Minnoye,
+  Papasokrati, Aibar, Hulselmans, Christiaens, Davie, Wouters, and
+  Aerts]{bravo2019}
+Carmen Bravo Gonzalez-Blas, Liesbeth Minnoye, Dafni Papasokrati, Sara Aibar,
+  Gert Hulselmans, Valerie Christiaens, Kristofer Davie, Jasper Wouters, and
+  Stein Aerts.
+\newblock {cisTopic: cis-regulatory topic modeling on single-cell ATAC-seq
+  data}.
+\newblock \emph{Nature Methods}, 16\penalty0 (5):\penalty0 397--400, 2019.
+\newblock \doi{10.1038/s41592-019-0367-1}.
+
+\bibitem[Bravo Gonzalez-Blas et~al.(2023)Bravo Gonzalez-Blas, De~Winter,
+  Hulselmans, Hecker, Matetovici, Christiaens, Poovathingal, Wouters, Aibar,
+  and Aerts]{bravo2023}
+Carmen Bravo Gonzalez-Blas, Seppe De~Winter, Gert Hulselmans, Nikolai Hecker,
+  Irina Matetovici, Valerie Christiaens, Suresh Poovathingal, Jasper Wouters,
+  Sara Aibar, and Stein Aerts.
+\newblock {SCENIC+: single-cell multiomic inference of enhancers and gene
+  regulatory networks}.
+\newblock \emph{Nature Methods}, 20\penalty0 (9):\penalty0 1355--1367, 2023.
+\newblock \doi{10.1038/s41592-023-01938-4}.
+
+\bibitem[Duy et~al.(2021)Duy, Li, Teater, Meydan, Garrett-Bakelman, Lee, Chin,
+  Durmaz, Kawabata, Dhimolea, Mitsiades, Doehner, D'Andrea, Becker, Paietta,
+  Mason, Carroll, and Melnick]{duy2021}
+Cihangir Duy, Meng Li, Matt Teater, Cem Meydan, Francine~E. Garrett-Bakelman,
+  Tak~C. Lee, Christopher~R. Chin, Ceyda Durmaz, Kimihito~C. Kawabata, Eugen
+  Dhimolea, Constantine~S. Mitsiades, Hartmut Doehner, Richard~J. D'Andrea,
+  Michael~W. Becker, Elisabeth~M. Paietta, Christopher~E. Mason, Martin
+  Carroll, and Ari~M. Melnick.
+\newblock {Chemotherapy Induces Senescence-Like Resilient Cells Capable of
+  Initiating AML Recurrence}.
+\newblock \emph{Cancer Discovery}, 11\penalty0 (6):\penalty0 1542--1561, 2021.
+\newblock \doi{10.1158/2159-8290.CD-20-1375}.
+
+\bibitem[Farge et~al.(2017)Farge, Saland, de~Toni, Aroua, Hosseini, Perry,
+  Bosc, Sugita, Stuani, Fraisse, Scotland, Larrue, Boutzen, Féliu,
+  Nicolau-Travers, Cassant-Sourdy, Broin, David, Serhan, Sarry, Tavitian,
+  Kaoma, Vallar, Iacovoni, Linares, Montersino, Castellano, Griessinger,
+  Collette, Duchamp, Barreira, Hirsch, Palama, Gales, Delhommeau, Garmy-Susini,
+  Portais, Vergez, Selak, Danet-Desnoyers, Carroll, Récher, and
+  Sarry]{farge2017}
+Thomas Farge, Estelle Saland, Fabienne de~Toni, Nesrine Aroua, Mohsen Hosseini,
+  Robin Perry, Claudie Bosc, Mayumi Sugita, Lucille Stuani, Marine Fraisse,
+  Sarah Scotland, Clément Larrue, Héléna Boutzen, Virginie Féliu,
+  Marie-Laure Nicolau-Travers, Stéphanie Cassant-Sourdy, Nicolas Broin, Marion
+  David, Nizar Serhan, Audrey Sarry, Suzanne Tavitian, Tony Kaoma, Laurent
+  Vallar, Jason Iacovoni, Laetitia~K. Linares, Camille Montersino, Rémy
+  Castellano, Emmanuel Griessinger, Yves Collette, Olivier Duchamp, Yara
+  Barreira, Pierre Hirsch, Tony Palama, Lara Gales, François Delhommeau,
+  Barbara~H. Garmy-Susini, Jean-Charles Portais, François Vergez, Mary Selak,
+  Gwenn Danet-Desnoyers, Martin Carroll, Christian Récher, and Jean-Emmanuel
+  Sarry.
+\newblock {Chemotherapy-Resistant Human Acute Myeloid Leukemia Cells Are Not
+  Enriched for Leukemic Stem Cells but Require Oxidative Metabolism}.
+\newblock \emph{Cancer Discovery}, 7\penalty0 (7):\penalty0 716--735, 2017.
+\newblock \doi{10.1158/2159-8290.cd-16-0441}.
+
+\bibitem[Foroutan et~al.(2018)Foroutan, Bhuva, Lyu, Horan, Cursons, and
+  Davis]{foroutan2018}
+Momeneh Foroutan, Dharmesh~D. Bhuva, Ruqian Lyu, Kristy Horan, Joseph Cursons,
+  and Melissa~J. Davis.
+\newblock {Single sample scoring of molecular phenotypes}.
+\newblock \emph{BMC Bioinformatics}, 19\penalty0 (1):\penalty0 404, 2018.
+\newblock \doi{10.1186/s12859-018-2435-4}.
+
+\bibitem[Granja et~al.(2021)Granja, Corces, Pierce, Bagdatli, Choudhry, Chang,
+  and Greenleaf]{granja2021}
+Jeffrey~M. Granja, M.~Ryan Corces, Sarah~E. Pierce, S.~Tansu Bagdatli, Hani
+  Choudhry, Howard~Y. Chang, and William~J. Greenleaf.
+\newblock {ArchR is a scalable software package for integrative single-cell
+  chromatin accessibility analysis}.
+\newblock \emph{Nature Genetics}, 53\penalty0 (3):\penalty0 403--411, 2021.
+\newblock \doi{10.1038/s41588-021-00790-6}.
+
+\bibitem[Kuleshov et~al.(2016)Kuleshov, Jones, Rouillard, Fernandez, Duan,
+  Wang, Koplev, Jenkins, Jagodnik, Lachmann, McDermott, Monteiro, Gundersen,
+  and Ma'ayan]{kuleshov2016}
+Maxim~V. Kuleshov, Matthew~R. Jones, Andrew~D. Rouillard, Nicolas~F. Fernandez,
+  Qiaonan Duan, Zichen Wang, Simon Koplev, Sherry~L. Jenkins, Kathleen~M.
+  Jagodnik, Alexander Lachmann, Michael~G. McDermott, Caroline~D. Monteiro,
+  Gregory~W. Gundersen, and Avi Ma'ayan.
+\newblock {Enrichr: a comprehensive gene set enrichment analysis web server
+  2016 update}.
+\newblock \emph{Nucleic Acids Research}, 44\penalty0 (W1):\penalty0 W90--W97,
+  2016.
+\newblock \doi{10.1093/nar/gkw377}.
+
+\bibitem[Lambo et~al.(2023)Lambo, Trinh, Ries, Jin, Setiadi, Ng, Leblanc,
+  Loken, Brodersen, Dai, Pardo, Ma, Vercauteren, Meshinchi, and
+  Marra]{lambo2023}
+Sander Lambo, Diane~L. Trinh, Rhonda~E. Ries, Dan Jin, Audi Setiadi, Michelle
+  Ng, Veronique~G. Leblanc, Michael~R. Loken, Lisa~E. Brodersen, Fangyan Dai,
+  Laura~M. Pardo, Xiaotu Ma, Suzanne~M. Vercauteren, Soheil Meshinchi, and
+  Marco~A. Marra.
+\newblock {A longitudinal single-cell atlas of treatment response in pediatric
+  AML}.
+\newblock \emph{Cancer Cell}, 41\penalty0 (12):\penalty0 2117--2135.e12, 2023.
+\newblock \doi{10.1016/j.ccell.2023.10.008}.
+
+\bibitem[Lance et~al.(2022)Lance, Luecken, Burkhardt, Cannoodt, Rautenstrauch,
+  Laddach, Ubingazhibov, Cao, Deng, Khan, Liu, Russkikh, Ryazantsev, Ohler,
+  {NeurIPS 2021 Multimodal data integration competition participants}, Pisco,
+  Bloom, Krishnaswamy, and Theis]{lance2022}
+Christopher Lance, Malte~D. Luecken, Daniel~B. Burkhardt, Robrecht Cannoodt,
+  Pia Rautenstrauch, Anna Laddach, Aidyn Ubingazhibov, Zhi-Jie Cao, Kaiwen
+  Deng, Sumeer Khan, Qiao Liu, Nikolay Russkikh, Gleb Ryazantsev, Uwe Ohler,
+  {NeurIPS 2021 Multimodal data integration competition participants},
+  Angela~Oliveira Pisco, Jonathan Bloom, Smita Krishnaswamy, and Fabian~J.
+  Theis.
+\newblock {Multimodal single cell data integration challenge: Results and
+  lessons learned}.
+\newblock In \emph{Proceedings of the NeurIPS 2021 Competitions and
+  Demonstrations Track}, volume 176 of \emph{Proceedings of Machine Learning
+  Research}, pages 162--176. PMLR, 2022.
+\newblock URL \url{https://proceedings.mlr.press/v176/lance22a.html}.
+
+\bibitem[Liberzon et~al.(2015)Liberzon, Birger, Thorvaldsdottir, Ghandi,
+  Mesirov, and Tamayo]{liberzon2015}
+Arthur Liberzon, Chet Birger, Helga Thorvaldsdottir, Mahmoud Ghandi, Jill~P.
+  Mesirov, and Pablo Tamayo.
+\newblock {The Molecular Signatures Database Hallmark Gene Set Collection}.
+\newblock \emph{Cell Systems}, 1\penalty0 (6):\penalty0 417--425, 2015.
+\newblock \doi{10.1016/j.cels.2015.12.004}.
+
+\bibitem[Mayerhofer et~al.(2025)Mayerhofer, Li, Kristiansen, Mayerhofer,
+  Sharda, Schiroli, Gustafsson, He, Mazzola, Keyes, Kiem, Crompton, Xu, Korm,
+  Dou, Vidoudez, Miller, van Gastel, Graubert, and Scadden]{mayerhofer2025}
+Christina Mayerhofer, Dan Li, Trine Kristiansen, Ernst Mayerhofer, Azeem
+  Sharda, Giulia Schiroli, Karin Gustafsson, Lingli He, Michael Mazzola, Sam
+  Keyes, Anna Kiem, Eve Crompton, Yanxin Xu, Sovannarith Korm, Zhixun Dou,
+  Charles Vidoudez, Peter~G. Miller, Nick van Gastel, Timothy~A. Graubert, and
+  David~T. Scadden.
+\newblock {OGFOD1 enables AML chemo- and nutrient stress resistance by
+  regulating protein synthesis}.
+\newblock \emph{Cell Metabolism}, 37\penalty0 (10):\penalty0 2014--2029.e9,
+  2025.
+\newblock \doi{10.1016/j.cmet.2025.08.008}.
+
+\bibitem[Milacic et~al.(2024)Milacic, Beavers, Conley, Gong, Gillespie, Griss,
+  Haw, Jassal, Matthews, May, Petryszak, Ragueneau, Rothfels, Sevilla,
+  Shamovsky, Stephan, Tiwari, Varusai, Weiser, Wright, Wu, Stein, Hermjakob,
+  and D'Eustachio]{reactome2024}
+Marija Milacic, Deidre Beavers, Patrick Conley, Chuqiao Gong, Marc Gillespie,
+  Johannes Griss, Robin Haw, Bijay Jassal, Lisa Matthews, Bruce May, Robert
+  Petryszak, Eliot Ragueneau, Karen Rothfels, Cristoffer Sevilla, Veronica
+  Shamovsky, Ralf Stephan, Krishna Tiwari, Thawfeek Varusai, Joel Weiser, Adam
+  Wright, Guanming Wu, Lincoln Stein, Henning Hermjakob, and Peter D'Eustachio.
+\newblock {The Reactome Pathway Knowledgebase 2024}.
+\newblock \emph{Nucleic Acids Research}, 52\penalty0 (D1):\penalty0 D672--D678,
+  2024.
+\newblock \doi{10.1093/nar/gkad1025}.
+
+\bibitem[Moerman et~al.(2019)Moerman, Aibar~Santos, Bravo Gonzalez-Blas, Simm,
+  Moreau, Aerts, and Aerts]{moerman2019}
+Thomas Moerman, Sara Aibar~Santos, Carmen Bravo Gonzalez-Blas, Jaak Simm, Yves
+  Moreau, Jan Aerts, and Stein Aerts.
+\newblock {GRNBoost2 and Arboreto: efficient and scalable inference of gene
+  regulatory networks}.
+\newblock \emph{Bioinformatics}, 35\penalty0 (12):\penalty0 2159--2161, 2019.
+\newblock \doi{10.1093/bioinformatics/bty916}.
+
+\bibitem[Phipson and Smyth(2010)]{phipson2010}
+Belinda Phipson and Gordon~K Smyth.
+\newblock {Permutation P-values Should Never Be Zero: Calculating Exact
+  P-values When Permutations Are Randomly Drawn}.
+\newblock \emph{Statistical Applications in Genetics and Molecular Biology},
+  9\penalty0 (1):\penalty0 Article 39, 2010.
+\newblock \doi{10.2202/1544-6115.1585}.
+
+\bibitem[Squair et~al.(2021)Squair, Gautier, Kathe, Anderson, James, Hutson,
+  Hudelle, Qaiser, Matson, Barraud, Levine, La~Manno, Skinnider, and
+  Courtine]{squair2021}
+Jordan~W. Squair, Matthieu Gautier, Claudia Kathe, Mark~A. Anderson,
+  Nicholas~D. James, Thomas~H. Hutson, Remi Hudelle, Taha Qaiser, Kaya J.~E.
+  Matson, Quentin Barraud, Ariel~J. Levine, Gioele La~Manno, Michael~A.
+  Skinnider, and Gregoire Courtine.
+\newblock {Confronting false discoveries in single-cell differential
+  expression}.
+\newblock \emph{Nature Communications}, 12\penalty0 (1):\penalty0 5692, 2021.
+\newblock \doi{10.1038/s41467-021-25960-2}.
+
+\bibitem[Stuart et~al.(2019)Stuart, Butler, Hoffman, Hafemeister, Papalexi,
+  Mauck, Hao, Stoeckius, Smibert, and Satija]{stuart2019}
+Tim Stuart, Andrew Butler, Paul Hoffman, Christoph Hafemeister, Efthymia
+  Papalexi, William~M. Mauck, Yuhan Hao, Marlon Stoeckius, Peter Smibert, and
+  Rahul Satija.
+\newblock {Comprehensive Integration of Single-Cell Data}.
+\newblock \emph{Cell}, 177\penalty0 (7):\penalty0 1888--1902.e21, 2019.
+\newblock \doi{10.1016/j.cell.2019.05.031}.
+
+\bibitem[Traag et~al.(2019)Traag, Waltman, and van Eck]{traag2019}
+Vincent~A. Traag, Ludo Waltman, and Nees~Jan van Eck.
+\newblock {From Louvain to Leiden: guaranteeing well-connected communities}.
+\newblock \emph{Scientific Reports}, 9\penalty0 (1):\penalty0 5233, 2019.
+\newblock \doi{10.1038/s41598-019-41695-z}.
+
+\bibitem[Van~de Sande et~al.(2020)Van~de Sande, Flerin, Davie,
+  et~al.]{vandesande2020}
+Bram Van~de Sande, Christopher Flerin, Kristofer Davie, et~al.
+\newblock {A scalable SCENIC workflow for single-cell gene regulatory network
+  analysis}.
+\newblock \emph{Nature Protocols}, 15\penalty0 (7):\penalty0 2247--2276, 2020.
+\newblock \doi{10.1038/s41596-020-0336-2}.
+
+\bibitem[van Galen et~al.(2019)van Galen, Hovestadt, Wadsworth~II, Hughes,
+  Griffin, Battaglia, Verga, Stephansky, Pastika, Lombardi~Story, Pinkus,
+  Pozdnyakova, Galinsky, Stone, Graubert, Shalek, Aster, Lane, and
+  Bernstein]{vangalen2019}
+Peter van Galen, Volker Hovestadt, Marc~H. Wadsworth~II, Travis~K. Hughes,
+  Gabriel~K. Griffin, Sofia Battaglia, Julia~A. Verga, Jason Stephansky,
+  Timothy~J. Pastika, Jennifer Lombardi~Story, Geraldine~S. Pinkus, Olga
+  Pozdnyakova, Ilene Galinsky, Richard~M. Stone, Timothy~A. Graubert, Alex~K.
+  Shalek, Jon~C. Aster, Andrew~A. Lane, and Bradley~E. Bernstein.
+\newblock {Single-Cell RNA-Seq Reveals AML Hierarchies Relevant to Disease
+  Progression and Immunity}.
+\newblock \emph{Cell}, 176\penalty0 (6):\penalty0 1265--1281.e24, 2019.
+\newblock \doi{10.1016/j.cell.2019.01.031}.
+
+\bibitem[Virtanen et~al.(2020)Virtanen, Gommers, Oliphant,
+  et~al.]{virtanen2020}
+Pauli Virtanen, Ralf Gommers, Travis~E. Oliphant, et~al.
+\newblock {SciPy 1.0: fundamental algorithms for scientific computing in
+  Python}.
+\newblock \emph{Nature Methods}, 17\penalty0 (3):\penalty0 261--272, 2020.
+\newblock \doi{10.1038/s41592-019-0686-2}.
+
+\bibitem[Wolf et~al.(2018)Wolf, Angerer, and Theis]{wolf2018}
+F.~Alexander Wolf, Philipp Angerer, and Fabian~J. Theis.
+\newblock {SCANPY: large-scale single-cell gene expression data analysis}.
+\newblock \emph{Genome Biology}, 19\penalty0 (1):\penalty0 15, 2018.
+\newblock \doi{10.1186/s13059-017-1382-0}.
+
+\bibitem[Zhang et~al.(2008)Zhang, Liu, Meyer, et~al.]{zhang2008}
+Yong Zhang, Tao Liu, Clifford~A. Meyer, et~al.
+\newblock {Model-based analysis of ChIP-Seq (MACS)}.
+\newblock \emph{Genome Biology}, 9\penalty0 (9):\penalty0 R137, 2008.
+\newblock \doi{10.1186/gb-2008-9-9-r137}.
+
+\bibitem[Zimmerman et~al.(2021)Zimmerman, Espeland, and
+  Langefeld]{zimmerman2021}
+Kip~D. Zimmerman, Mark~A. Espeland, and Carl~D. Langefeld.
+\newblock {A practical solution to pseudoreplication bias in single-cell
+  studies}.
+\newblock \emph{Nature Communications}, 12\penalty0 (1):\penalty0 738, 2021.
+\newblock \doi{10.1038/s41467-021-21038-1}.
+
+\end{thebibliography}

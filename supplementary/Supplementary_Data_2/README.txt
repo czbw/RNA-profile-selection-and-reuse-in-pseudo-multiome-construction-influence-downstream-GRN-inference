@@ -6,6 +6,7 @@ source_row refers to the original CSV record, including its header. Blank values
 No network inference or statistical tests were rerun during curation. All selections retain nonsignificant results.
 
 Tables:
+pbmc_inference_repeat.csv - Single repeated native-PBMC inference comparison (Supplementary Methods S4).
 random_gene_controls.csv - Expression- and size-matched random gene controls for Figure 1.
 random_control_summary.csv - Summary of the random gene controls cited in Results.
 pbmc_network_agreement.csv - PBMC native-reference network comparisons (Figure 2A,B).

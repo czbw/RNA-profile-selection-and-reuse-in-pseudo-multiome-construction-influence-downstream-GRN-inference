@@ -32,3 +32,10 @@ Total change equals within-cell-type change at diagnosis composition plus the re
 composition component. The composition share can be unstable when total change is near zero.
 Source columns containing rewiring denote within-cell-type activity change, not network edges.
 Patient-omission analyses condition on the inferred networks and do not refit them.
+
+Empirical null tests were corrected on 24 November 2026. Null A is two-sided about zero;
+nulls B and C are upper-tail comparisons of oriented module change with the corresponding
+random-target and random-module distributions. The original scores, pools and random seeds
+were retained. All p values remained unchanged. alternative=greater denotes the upper tail,
+and n_extreme is the number of qualifying draws before the plus-one correction. Draw-level
+statistics are supplied in source data alongside the corrected JSON reports.

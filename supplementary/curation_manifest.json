@@ -32,6 +32,14 @@
     "sha256": "286cd9e0580956f2c58b44cc9d0655ff8d02a16b7a5ac4d0b91b1fcd99577914"
   },
   {
+    "table": "Supplementary_Data_2/pbmc_inference_repeat.csv",
+    "description": "Single repeated native-PBMC inference comparison (Supplementary Methods S4).",
+    "source_files": "outputs/benchmarks/repeats/out/seedrep_ceiling.json",
+    "selection": "Five recorded network-overlap levels; no repeated-assignment uncertainty is estimated.",
+    "rows": 5,
+    "sha256": "e96630ed982fbd9c0b0e443438a85d8681cdfb75e563c933006dab7ec1eb43dd"
+  },
+  {
     "table": "Supplementary_Data_2/random_gene_controls.csv",
     "description": "Expression- and size-matched random gene controls for Figure 1.",
     "source_files": "outputs/analysis/out/f1_random_geneset_control.csv",
@@ -192,6 +200,22 @@
     "sha256": "a2409596360bd586fff76c0f7142b44f56be2febaf02b7ca06b59903474d35a9"
   },
   {
+    "table": "Supplementary_Data_4/randomized_random_intercept_fits.csv",
+    "description": "Centered random-intercept coefficients underlying SR4 and Supplementary Figure S4; randomized arm.",
+    "source_files": "outputs/longitudinal/corrected/out/e1_random_intercept_fits.csv",
+    "selection": "All records.",
+    "rows": 530,
+    "sha256": "41ab6177aad6c02ccbc4f8afe86ffd08dc18d9769b87b8d90a07649ea03d6881"
+  },
+  {
+    "table": "Supplementary_Data_4/randomized_random_intercept_selection.csv",
+    "description": "Cross-vocabulary random-intercept selection underlying the 26-eRegulon comparison in SR4/S4.",
+    "source_files": "outputs/longitudinal/corrected/out/e1_random_intercept_reconciliation.csv",
+    "selection": "All records.",
+    "rows": 136,
+    "sha256": "1429e0876cf70070fcd4d10338640c77d35acc855d056bad9cd5d72190d67178"
+  },
+  {
     "table": "Supplementary_Data_4/matched_reuse_networks.csv",
     "description": "Absolute agreement with the native network (Figure 3B and Supplementary Figure S3).",
     "source_files": "outputs/figures/supplementary/figS_reuse_native_agreement.csv",
@@ -205,15 +229,15 @@
     "source_files": "outputs/analysis/out/aml_reuse_composite_key.json",
     "selection": "stages: composite-key counts only. Stored donor fields count RNA profiles, not patients.",
     "rows": 4,
-    "sha256": "93fb165c27d179c349b9bc899576c26d986ba4627b698e341d7e36f658b733e2"
+    "sha256": "f0b8c34f367789311e0fc64f7b76bf019b827b0e5948b33b2bda5fcb3e2d76a4"
   },
   {
     "table": "Supplementary_Data_4/paml_network_counts.csv",
-    "description": "Published link and corrected network sizes (Figure 4).",
+    "description": "Published link and randomized-arm network sizes (Figure 4).",
     "source_files": "outputs/analysis/out/f1_sets_and_targets.json",
     "selection": "inputs: link and repair constructions.",
     "rows": 4,
-    "sha256": "794c161f9318d1fed13aa88f4a8463f45d33e483ac640666ffcce58b41c4bae1"
+    "sha256": "f608260b0c646bdd5bbda29b8fbdccc6e978dd87432fb4775f534ba81f4b9b9f"
   },
   {
     "table": "Supplementary_Data_4/corrected_nomination.csv",
@@ -233,7 +257,7 @@
   },
   {
     "table": "Supplementary_Data_4/corrected_mixed_models.csv",
-    "description": "pAML patient-cell-type units and longitudinal statistical results.",
+    "description": "Earlier stage-random-slope models with random-intercept fallback; not the centered random-intercept analysis in SR4 and Supplementary Figure S4.",
     "source_files": "outputs/longitudinal/corrected/out/lmm_fits_by_definition.csv",
     "selection": "All records.",
     "rows": 682,
@@ -249,7 +273,7 @@
   },
   {
     "table": "Supplementary_Data_4/corrected_calibration.csv",
-    "description": "Mixed-model calibration diagnostics; numeric results only.",
+    "description": "Recalibration output: centered random-intercept and paired-Wilcoxon diagnostics; E1_random_intercept supports Supplementary Figure S4B.",
     "source_files": "outputs/longitudinal/corrected/out/s3_recalibrated.json",
     "selection": "Numeric fields in the listed JSON branches. Text annotations are omitted.",
     "rows": 43,
@@ -273,7 +297,7 @@
   },
   {
     "table": "Supplementary_Data_4/published_link_mixed_models.csv",
-    "description": "pAML patient-cell-type units and longitudinal statistical results.",
+    "description": "Earlier stage-random-slope models with random-intercept fallback; not the centered random-intercept analysis in SR4 and Supplementary Figure S4.",
     "source_files": "outputs/longitudinal/published/out/lmm_fits_by_definition.csv",
     "selection": "All records.",
     "rows": 1276,
@@ -289,7 +313,7 @@
   },
   {
     "table": "Supplementary_Data_4/published_link_calibration.csv",
-    "description": "Mixed-model calibration diagnostics; numeric results only.",
+    "description": "Recalibration output: centered random-intercept and paired-Wilcoxon diagnostics; E1_random_intercept supports Supplementary Figure S4B.",
     "source_files": "outputs/longitudinal/published/out/s3_recalibrated.json",
     "selection": "Numeric fields in the listed JSON branches. Text annotations are omitted.",
     "rows": 34,
@@ -301,7 +325,7 @@
     "source_files": "outputs/longitudinal/corrected/out/nomination_funnel.csv; outputs/longitudinal/published/out/nomination_funnel.csv",
     "selection": "All shared rows, followed by cumulative intersection of ax1_directional, ax2_selective and ax3_celltype_robust. Distinct TFs are counted within each retained set.",
     "rows": 8,
-    "sha256": "abcef3a63e50ae089e21329e50b39937126f5c8efd0f6df7490aae9ee9c67bed"
+    "sha256": "3fc2ea77eb8bc4e6fa687121ef739df2dbef33f1e88ad87b8a73d18153758a8a"
   },
   {
     "table": "Supplementary_Data_4/paml_stratum_census.csv",
@@ -329,11 +353,11 @@
   },
   {
     "table": "Supplementary_Data_5/adult_nulls.csv",
-    "description": "Null distributions for the primary adult module score (Figure 5B).",
+    "description": "Null comparisons for the primary adult module score: two-sided sign flips (A), upper-tail random targets (B) and random modules (C).",
     "source_files": "outputs/adult/corrected/out/gate5_result_T3_repair.json",
     "selection": "by_vocabulary: null A, B and C.",
     "rows": 6,
-    "sha256": "49969841c4d17acc06606f3ed412e2aa1f6c3cb1b43691e6117e9744b84f91d9"
+    "sha256": "94e799a1c697dad4b7ec4390221dc008233ca5bc633eda914c2d8211010dd9f2"
   },
   {
     "table": "Supplementary_Data_5/adult_patient_changes.csv",
@@ -612,16 +636,16 @@
     "description": "Adult score and null summaries for the CLP sensitivity.",
     "source_files": "outputs/analysis/out/seven_celltypes/external/gate5_result_SENS_CLP7_5of7.json",
     "selection": "Numeric fields in the listed JSON branches. Text annotations are omitted.",
-    "rows": 52,
-    "sha256": "1a28ab3d616e8e128291d070bf5e5ffef92b8ef6de6259868a8a9ea2d1fc8e4e"
+    "rows": 58,
+    "sha256": "cc6ca8a53054972d5069fdab88371322a09c2d927ac95a5d94d60c9c1ea5cdf7"
   },
   {
     "table": "Supplementary_Data_6/clp_fixed_module_adult_scores.csv",
     "description": "Adult score and null summaries for the CLP sensitivity.",
     "source_files": "outputs/analysis/out/seven_celltypes/external/gate5_result_CTRL55_sens_clp7.json",
     "selection": "Numeric fields in the listed JSON branches. Text annotations are omitted.",
-    "rows": 52,
-    "sha256": "6068a0436c5902f028655d622239ebc36617f06bed480a3b3f8f9e5629b4523e"
+    "rows": 58,
+    "sha256": "f9c0e9cf2ee865578b0c30b29d334f84d89d7d1fbf4a053d327f401a154fcb94"
   },
   {
     "table": "Supplementary_Data_6/patient_omission/all_candidate_fold_decisions.csv",
