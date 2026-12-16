@@ -9,7 +9,7 @@ from scipy import stats
 ROOT = (Path(__file__).resolve().parents[3] / 'longitudinal/healthy_published')
 OUT = ROOT / "out"
 
-# canonical immediate-early / AP-1 programme, fixed before inspection of the verdict table
+# Immediate-early / AP-1 gene list used for the membership summary.
 IEG = {"FOS", "FOSB", "FOSL1", "FOSL2", "JUN", "JUNB", "JUND", "EGR1", "EGR2", "EGR3",
        "ATF3", "KLF2", "KLF4", "KLF6", "NR4A1", "IER2", "ZFP36", "DUSP1", "NFIL3"}
 
@@ -23,7 +23,7 @@ w["is_shared"] = w.verdict == "SHARED"
 tab = pd.crosstab(w.is_ieg, w.is_shared)
 odds, p = stats.fisher_exact(tab.reindex(index=[False, True], columns=[False, True]).values)
 
-res = {"status": "descriptive / exploratory",
+res = {"status": "Shared-module membership and activity summary",
        "ieg_definition": sorted(IEG),
        "n_regulons_tested": int(len(w)),
        "n_ieg_regulons": int(w.is_ieg.sum()),

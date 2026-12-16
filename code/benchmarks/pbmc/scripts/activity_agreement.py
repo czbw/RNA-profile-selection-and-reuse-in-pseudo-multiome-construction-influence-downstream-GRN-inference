@@ -117,7 +117,7 @@ def main():
     with open(OUT / f"trackA_L6_{a.dataset}.json", "w") as fh:
         json.dump(results, fh, indent=2)
 
-    # ---- pre-specified primary comparison: link vs rand_subcluster_matched, within cell type ----
+    # Within-cell-type comparison: link vs rand_subcluster_matched.
     log("")
     log("=" * 78)
     log("Primary prediction: link ~= rand_subcluster_matched (within cell type)")

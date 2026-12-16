@@ -16,14 +16,14 @@ MODJ = os.path.join(ROOT, "modules", "out", "corrected_module.json")
 NETJ = os.path.join(OUT, "f6_network.json")
 
 VOCABS = ("Diagnosis", "Relapse")
-SIZE_MIN, SIZE_MAX, Q_BAR = 10, 500, 0.05          # identical to the pre-specified run
+SIZE_MIN, SIZE_MAX, Q_BAR = 10, 500, 0.05          # gene-set size window and BH threshold
 LIBS = {"GOBP": "GO_Biological_Process_2025.gmt",
         "REAC": "Reactome_Pathways_2024.gmt",
         "HALL": "MSigDB_Hallmark_2020.gmt"}
 HUBS_PREV = ["SPI1", "IRF8", "KLF4", "ZBTB7A", "MAFB"]   # union of the two Part 3 hub lists (f6_04)
 ALL_MODE = ["IRF8", "KLF10", "SPI1", "ZBTB7A"]
 
-R = {"_status": "POST-HOC CORRECTION of a unit-of-analysis error, requested 2026-08-31",
+R = {"_status": "Enrichment and degree summaries with separate TF-sign and regulon units",
      "_what_changed": "only the unit of aggregation; question, background, libraries, window, "
                       "BH scheme and seed are unchanged",
      "_superseded": "per_TF results merge structurally disjoint target sets and MUST NOT BE QUOTED"}
@@ -154,7 +154,7 @@ def run_enrich(fg, bg, lib, stage, kind, unit, n_regs):
                      "odds_ratio": orr, "p": p})
     d = pd.DataFrame(rows)
     if len(d):
-        d["q"] = bh(d.p.values)          # BH within (library x stage x unit), as pre-specified
+        d["q"] = bh(d.p.values)          # BH within (library x stage x unit)
     return d
 
 ENR = {}

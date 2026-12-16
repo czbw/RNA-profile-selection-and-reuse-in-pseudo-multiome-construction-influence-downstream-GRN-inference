@@ -146,7 +146,7 @@ def main():
                "null_draws": "shared, module-independent; drawn once with rng(555) in the r_06 "
                              "order (A1 size, A1 detect, A2 size, A2 detect, A4 size, A4 detect) "
                              f"and cached at {CACHE.name}"}),
-           "status": "POST-HOC maturity-axis analysis under the module "
+           "status": "Maturity-axis analysis under the module "
                      "redefinition (ax4_tier1 retired). The gene-disjoint variant is recomputed "
                      "against THIS module's target union.",
            "seed": C.SEED, "n_draws": N_DRAWS, "n_patients": len(patients),

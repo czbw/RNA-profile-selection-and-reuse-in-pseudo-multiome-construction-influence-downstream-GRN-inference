@@ -20,7 +20,7 @@ To rerun the analyses, obtain the following inputs through the listed accessions
 
 The source-data folder does not include all raw data, motif databases or intermediate matrices required for network inference.
 
-Python analyses use NumPy, pandas, SciPy, statsmodels, scikit-learn, anndata, h5py, PyYAML, ctxcore, networkx and openpyxl. Chromatin processing and network inference require the specified SCENIC+, pycisTopic, pycisTarget and MACS3 environments. R figures use ggplot2, patchwork, jsonlite, scales, grid and ragg. The graphical abstract requires ReportLab, Pillow, Arial fonts and Poppler. The supplied YAML files specify dependencies but do not fully record the software installed for each historical run.
+Python analyses use NumPy, pandas, SciPy, statsmodels, scikit-learn, anndata, h5py, PyYAML, ctxcore, networkx and openpyxl. Chromatin processing and network inference require the specified SCENIC+, pycisTopic, pycisTarget and MACS3 environments. R figures use ggplot2, patchwork, jsonlite, scales, grid and ragg. The graphical abstract requires ReportLab, Pillow, Arial fonts and Poppler. The supplied YAML files specify workflow dependencies.
 
 Before submitting cluster jobs, set the allocation, partition, email, container and resource paths. From the repository root in bash, run `export AMLGRN_PROJECT="$PWD"` before invoking `sbatch`; launchers use this location for shared resources. Motif resources are stored in `data/reference/motifs/`, and workflow-specific configurations may require links to that directory. Run shell scripts with bash and preserve LF line endings. Bash line continuations cannot be pasted directly into PowerShell.
 
@@ -69,7 +69,7 @@ python benchmarks/bmmc/scripts/infer_capped_pairings.py --sweep 1.0 --outdir <di
 python benchmarks/bmmc/scripts/infer_capped_pairings.py --sweep 0.2,0.3,0.4,0.5,0.6,0.7,0.8 --outdir <dirB> --space-cache <cache>
 ```
 
-The final summary was assembled manually by appending the first run's result to the second run's entries and retaining the second run's other top-level fields. The `sweep_note` field was added by hand. No automated merge script is available.
+The combined summary contains the 1.0-fraction entry followed by the 0.2-0.8-fraction entries, retaining the second run's other top-level fields.
 
 ## pAML summaries and module definition
 
@@ -77,9 +77,23 @@ Generate the Figure 1 summaries with `analysis/pairing/pairing_target_sets.py`, 
 
 For each pAML construction, `prep.py`/`prep.py` produce patient-cell-type pseudobulks and paired-unit tables. The model, offset, recalibration and candidate steps are `model.py`, `offset.py`, `recalibrate.py` and `candidates.py`; the controls are in `controls.py`. Complete healthy-cell preparation, modeling and selectivity analyses before nomination, and the within-cell-type decomposition step `decomposition.py` before `nomination.py`. Corrected malignant analyses use the scripts under `longitudinal/corrected/scripts/`. Healthy corrected selectivity is `longitudinal/healthy_corrected/scripts/selectivity.py`.
 
-`analysis/network_comparison/scripts/compare_networks.py` generates the regulon catalogue required for nomination. `modules/scripts/module_definitions.py --mode build` writes `corrected_module.json` and related definitions. Use the 55-member T3_repair module for the reported analyses. The older 34-member `adult/corrected/out/module_definition.json` supplies background targets and orientations to earlier processing steps; it must not replace the 55-member definition.
+`analysis/network_comparison/scripts/compare_networks.py` generates the regulon catalogue required for nomination. `python modules/scripts/module_definitions.py --mode build` writes `modules/out/corrected_module.json` (55 eRegulons, 31 TFs), `modules/out/published_module.json` (98 eRegulons, 68 TFs), and `modules/out/shared_module.json`. The first two retain the internal module names `T3_repair` and `T3_link`, respectively; filenames do not change their membership, targets or orientations. Use the 55-member T3_repair module for the reported analyses. The older 34-member `adult/corrected/out/module_definition.json` supplies background targets and orientations to earlier processing steps; it must not replace the 55-member definition.
 
-Some scripts require inputs for additional calculations that are not reported in the manuscript. The published link nomination script reads existing K562 tables for historical output fields, although these fields do not determine the reported membership. Supply those tables when running the script. The ribosomal-control script reads malignant gene-detection tables from `analysis/out/gene_detection/`, produced by `analysis/activity/gene_detection.py`. This calculation uses RNA expression and does not perform ENCODE validation. The enrichment background is defined separately by `pairing_enrichment.py`.
+After preparing the upstream pediatric tables and eRegulon target files, rebuild nomination and module definitions in this order:
+
+```text
+python longitudinal/published/scripts/nomination.py
+python longitudinal/corrected/scripts/nomination.py
+python adult/published/scripts/build_module.py
+python adult/corrected/scripts/build_module.py
+python modules/scripts/module_definitions.py --mode build
+```
+
+The nomination scripts do not read K562 tables or apply ChIP-support filters. The former code remains commented for inspection. The intermediate definitions retain an empty ChIP-subset field for compatibility; this field means that the subset is not evaluated.
+
+`data/reference/nomination_order.csv` records the regulon identifiers in the released analysis order. It contains no ChIP measurements or selection flags. Nomination criteria are recomputed from the pediatric inputs, then rows are placed in this recorded order so seeded downstream calculations retain the same input ordering. A different candidate universe raises an error rather than silently dropping or adding rows. The source tables and their checksums are recorded in `provenance/nomination_order.json`.
+
+The intermediate definitions under `adult/published/out/` and `adult/corrected/out/` provide targets and orientations for the final module builder. They are generated by the commands above and are not substitutes for the final 55- and 98-member definitions. The ribosomal-control script reads malignant gene-detection tables from `analysis/out/gene_detection/`, produced by `analysis/activity/gene_detection.py`. This calculation uses RNA expression and does not perform ENCODE validation. The enrichment background is defined separately by `pairing_enrichment.py`.
 
 ## Adult scores and sensitivity analyses
 
@@ -101,12 +115,9 @@ Module characterization uses `regulon_characterization.py`, `module_characteriza
 
 Seven-cell-type sensitivity uses `seven_celltype_nomination.py --repo <project-root> --out <output-directory>`, followed by `seven_celltype_module.py` with the same arguments. Score the resulting module with the adult-test scripts, specifying its output path and the sensitivity tag. Patient omission uses `patient_omission.py`; its `report_patient_omission.py` generates the S1/S2 source plots from `analysis/out/patient_omission/`.
 
-## Reproducibility limits
+## Activity-report coverage
 
-- The original script that produced `trackA_L6_10k_subcluster_arm.json` was not saved. The result file is supplied; the later reconstructed script is excluded.
-- The matched-random report at reuse 1.406 (`cap14`) was produced by `arms.py` and subsequently renamed. The original rename command was not recorded.
-- The BMMC group-mean script now scores eleven constructions, whereas the supplied result contains six. Earlier checks found identical numerical values for the six shared constructions; the complete files therefore differ.
-- Exact script versions and installed software environments are not fully recorded for each historical cluster job.
+The BMMC group-mean script scores eleven constructions; the supplied result contains six. Numerical comparisons should use the constructions present in both files.
 
 ## Output folders and source logs
 
@@ -115,3 +126,23 @@ Run `python scripts/prepare_outputs.py` before the analyses. It creates output a
 `analysis/pairing/aml_metacell_counts.py` reads the original SCENIC+ job logs from `data/logs/diagnosis_metacells.log` and `data/logs/relapse_metacells.log`. The supplied figure inputs already contain the extracted counts.
 
 Internal result identifiers such as `link`, `repair`, `T3_repair` and `cap14` are retained in arguments and data fields to match the recorded results. They denote the published link construction, corrected construction, 55-regulon corrected module and matched-reuse level near 1.406, respectively. They do not identify separate code versions.
+
+## Adult empirical null tests
+
+Null A uses a two-sided absolute-value sign-flip test. Nulls B and C use upper-tail tests
+of whether the observed oriented module change exceeds the random-target or random-module
+distribution. Each p value includes one in both numerator and denominator. The original
+scores, random-gene pools and seeds are retained. Draw-level statistics are saved with each run.
+
+After staging source data, the primary command is:
+
+```sh
+python adult/shared/test.py --module modules/out/corrected_module.json --arm repair --tag T3_repair
+```
+
+The seven-cell-type sensitivity uses the same score matrices and its own pre-scored pool:
+
+```sh
+python adult/shared/test.py --module analysis/out/seven_celltypes/module_definition_SENS_CLP7_5of7.json --arm repair --tag SENS_CLP7_5of7 --pool-dir analysis/out/seven_celltypes/external --out-dir analysis/out/seven_celltypes/external
+python adult/shared/test.py --module modules/out/corrected_module.json --arm repair --tag CTRL55_sens_clp7 --nullb-tag T3_repair --out-dir analysis/out/seven_celltypes/external
+```

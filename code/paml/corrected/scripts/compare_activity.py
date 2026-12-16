@@ -2,7 +2,7 @@
 """Test whether the activity signal of the frozen 26-regulon module survives the corrected pairing.
 
 Scores each cell by the mean AUCell value of the module regulons under both pairings and compares
-per-patient Diagnosis-to-Relapse change. Pre-specified thresholds are not scored here.
+per-patient Diagnosis-to-Relapse change. Activity thresholds are not evaluated here.
 """
 from __future__ import annotations
 
@@ -51,7 +51,7 @@ def main():
            "original_primary_LOPO_for_orientation": {
                "Diagnosis": {"mean": 0.006886194656647156, "frac_up": 0.8, "n": 20},
                "Relapse": {"mean": 0.004126727831817664, "frac_up": 0.8, "n": 20}},
-           "note": "pre-specified activity thresholds not scored; see module docstring",
+           "note": "activity thresholds not evaluated; see module docstring",
            "stages": {}, "transition": {}}
 
     per_patient = {}

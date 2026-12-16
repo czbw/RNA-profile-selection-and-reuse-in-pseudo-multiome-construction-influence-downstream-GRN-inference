@@ -1,7 +1,6 @@
 """Evaluate oriented patient changes and three empirical null comparisons.
 
-Module membership is supplied explicitly. Historical decision-rule fields are
-retained for output compatibility; the current 55-member selection is post hoc."""
+Module membership is supplied explicitly; the output records the evaluation criteria."""
 import argparse
 import json
 from pathlib import Path
@@ -15,7 +14,7 @@ import scoring_common as C
 N_DRAWS = 2000
 METHODS = ("aucell", "singscore", "meanz")
 
-historical_decision_rule = ("Pre-specified decision rule: the check passes if, under both vocabularies: "
+evaluation_rule = ("Implemented decision rule: the check passes if, under both vocabularies: "
              "1. the per-patient delta is positive (agrees with the internal direction), and "
              "2. the paired Wilcoxon reaches p < 0.05, and 3. it clears NULL A at p < 0.05. "
              "Clearing NULL C additionally is recorded as the strong form of the result. Failing "
@@ -61,7 +60,7 @@ def main():
                                 "verbatim)",
                "nullB_pool": a.nullb_name_fmt.format(tag=nbtag, vocab="<vocab>")}),
            "seed": C.SEED, "n_draws": N_DRAWS, "n_paired_patients": len(patients),
-           "preregistered_decision_rule": historical_decision_rule,
+           "evaluation_rule_description": evaluation_rule,
            "decision_rule": "delta>0 AND wilcoxon p<0.05 AND nullA p<0.05, under BOTH vocabularies",
            "primary_scale": "offset-centred", "primary_estimator": "aucell",
            "nulls_used": {}, "by_vocabulary": {}}

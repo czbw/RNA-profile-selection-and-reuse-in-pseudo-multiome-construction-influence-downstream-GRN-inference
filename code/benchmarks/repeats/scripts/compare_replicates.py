@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""The reproducibility ceiling: replicate 1 vs replicate 2 of the SAME arm."""
+"""Compare two SCENIC+ runs of the same input construction."""
 from __future__ import annotations
 
 import argparse
@@ -66,8 +66,7 @@ def main():
     log(f"replicate 2 = {t2}  (in {R})")
 
     out = {"replicate_1": t1, "replicate_2": t2,
-           "what_this_is": "run-to-run reproducibility ceiling of ONE arm on identical inputs; "
-                           "scenicplus 1.0a2 exposes no seed, so this is a RE-RUN replicate",
+           "what_this_is": 'Comparison of two SCENIC+ runs of the native PBMC arm using identical inputs.',
            "top_n_edges": TOPN, "levels": {}}
 
     # ---- L1 region-gene ----------------------------------------------------------------------
@@ -109,16 +108,11 @@ def main():
     vals = {k: v.get("jaccard", v.get("median_jaccard")) for k, v in out["levels"].items()}
     worst = min(v for v in vals.values() if v == v)
     out["ceiling_min_across_levels"] = worst
-    if worst >= 0.999:
-        verdict = ("DETERMINISTIC — every level reproduces exactly. The ceiling is 1.0 and every "
-                   "arm-vs-arm difference in the ladder is attributable to the pairing.")
-    elif worst >= 0.90:
-        verdict = ("NEAR-DETERMINISTIC — run-to-run noise is small relative to the arm-vs-arm gaps "
-                   "the ladder reports. Report the ceiling beside them.")
+    if worst == 1.0:
+        verdict = 'All five measured network-overlap levels equal 1.0 in this repeated native-arm comparison. This single comparison does not estimate run-to-run variability across other constructions.'
     else:
-        verdict = ("STOCHASTIC — run-to-run variability is material. EVERY topology claim in the "
-                   "ladder must be restated against this ceiling before publication. Any arm-vs-arm "
-                   "gap smaller than the gap between these two replicates is not interpretable.")
+        verdict = (f"The lowest network-overlap value in these two same-input runs is {worst:.4f}. "
+                   "Additional repeats would be needed to estimate run-to-run uncertainty.")
     out["verdict"] = verdict
     log("")
     log(f"CEILING (worst level)  : {worst:.4f}")

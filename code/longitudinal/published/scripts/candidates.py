@@ -68,7 +68,7 @@ w["n_patients"] = [len(cons[r]["Diagnosis"]) if r in cons and "Diagnosis" in con
                    for r in w.index]
 
 res = {"chance_agreement": CHANCE, "a_sweep": A_SWEEP,
-       "status": "EXPLORATORY / hypothesis-generating — post-hoc in ordering",
+       "status": "Candidate summaries from paired pediatric activity changes",
        "strata": {}}
 
 w["q_bin"] = pd.qcut(w.minabs, 4, labels=["q1", "q2", "q3", "q4"])

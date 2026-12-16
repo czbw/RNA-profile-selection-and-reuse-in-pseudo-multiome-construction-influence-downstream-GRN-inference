@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "benchmarks/bmmc" / "out"
 OUT.mkdir(parents=True, exist_ok=True)
 
-# floors used for the power statements; declared here, not tuned after seeing the answer
+# Cell-count floors used in the feasibility summaries.
 FLOORS = (25, 50, 100, 200)
 
 def log(m): print(f"[b00] {m}", flush=True)

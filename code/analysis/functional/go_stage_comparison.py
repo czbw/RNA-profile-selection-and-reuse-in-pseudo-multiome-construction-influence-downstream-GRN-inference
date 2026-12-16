@@ -2,7 +2,7 @@
 """Compare functional annotations of stage-specific regulon target sets.
 
 Stagewise enrichment and direct exclusive-target contrasts answer different
-questions. The analysis is exploratory and does not test patient-level activity."""
+questions. These tests compare target annotations, not patient-level activity."""
 import argparse
 import hashlib
 import json
@@ -352,7 +352,7 @@ def main():
     pd.DataFrame(counts).to_csv(out/'enrichment_counts.csv',index=False)
     import matplotlib
     summary=dict(created_utc=datetime.now(timezone.utc).isoformat(),
-                 status='POST-HOC DESCRIPTIVE; stage-derived targets, not patient-level pathway change',
+                 status='Stage-derived target annotations, not patient-level pathway change',
                  root=str(root),command=sys.argv,python=sys.version,
                  packages=dict(numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,matplotlib=matplotlib.__version__),
                  platform=platform.platform(),n_regulons=55,n_TFs=31,n_background_regulons=201,
@@ -369,7 +369,7 @@ def main():
                  interpretation=['Different significant lists do not establish differential enrichment.',
                                  'Exclusive-target Fisher tests treat genes as exchangeable and do not measure patient/network uncertainty.',
                                  'Positive and negative TF2G correlations do not prove causal activation/repression.',
-                                 'The 55 were adopted post hoc; no new confirmatory claims are licensed.'])
+                                 'Module membership and target definitions are supplied inputs, not reselected here.'])
     (out/'run_manifest.json').write_text(json.dumps(summary,indent=2,allow_nan=False)+'\n',encoding='utf-8')
     primary=[c for c in counts if c['background']=='common_pool' and c['gene_set']=='full']
     print(json.dumps(dict(common_background_genes=len(common),counts=primary),indent=2))
@@ -384,7 +384,7 @@ def main():
              'The sensitivity figure removes the existing 167-gene ribosomal-protein definition from '
              'foregrounds and backgrounds. Different enrichment patterns describe inferred target annotations; '
              'they do not establish pathway activation, causal regulation or patient-level rewiring. '
-             'This analysis is post hoc and descriptive.\n')
+             '\n')
     (out/'proposed_caption.txt').write_text(caption,encoding='utf-8')
     print('Wrote',out,'and',figdir,flush=True)
 

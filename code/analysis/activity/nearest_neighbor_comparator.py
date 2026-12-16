@@ -197,7 +197,7 @@ def main():
                               encoding="utf-8"))
     out = {"_provenance": {
         "estimator": "b_06/p_08 L6: per-regulon Spearman within group, median of the grid",
-        "rna_space": f"RNA-only PCA, {N_HVG} HVG, {N_PC} PCs, seed {SEED}, built before any arm",
+        "rna_space": f"RNA-only PCA, {N_HVG} HVG, {N_PC} PCs, seed {SEED}, shared across arm comparisons",
         "oracle": "nearest OTHER cell in RNA PC space within the arm's own stratum",
         "bmmc_rna": "benchmarks/bmmc/out/bmmc_rna_counts.h5ad",
         "pbmc_rna": "data/pbmc/pbmc_granulocyte_sorted_10k_filtered_feature_bc_matrix.h5"

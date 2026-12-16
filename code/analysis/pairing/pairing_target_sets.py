@@ -12,7 +12,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 STAGES = ["Diagnosis", "Relapse"]
 ARMS = ["link", "pseudomultiome", "repair"]
-NEST_BAR = 0.80          # pre-specified threshold
+NEST_BAR = 0.80          # containment threshold
 JACCARD_BAR = 0.50       
 
 USECOLS = ["Region", "Gene", "TF", "is_extended", "eRegulon_name"]
@@ -48,7 +48,7 @@ def summarise(v):
     }
 
 res = {
-    "status": "DESCRIPTIVE / EXPLORATORY - inherits the post-hoc label of both AML arms",
+    "status": "Membership and target-set comparisons between pAML constructions",
     "prespec": "analysis/FIG1_FIG6_PRESPEC.md S1.0, S1.a",
     "bars": {"nesting_TF_containment": NEST_BAR, "target_jaccard": JACCARD_BAR},
     "inputs": {},

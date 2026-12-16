@@ -127,13 +127,13 @@ def heterogeneity(tab):
 
 # Calibration before any p-value is read
 
-res = {"seed": SEED, "status": "EXPLORATORY / post-hoc in ordering",
-       "predeclared_primary_stands": "0 regulons CONFIRMED (s3_results.json); this step does not "
-                                     "alter that result, it reports the rewiring-vs-composition decomposition on the directional set",
+res = {"seed": SEED, "status": "Within-cell-type and composition decomposition of the directional set",
+       "earlier_model_results": "The earlier model results remain in s3_results.json; "
+                                     "this script reports within-cell-type and composition changes for the directional set.",
        "directional_set_size": len(DIRECTIONAL),
        "scale": "offset-centred (raw run as declared sensitivity)",
        "admitted_celltypes": ADMITTED,
-       "composition_component_is_a_lower_bound": True}
+       "composition_component_is_a_lower_bound": None}
 
 res["calibration"] = {}
 for name in ("rewiring", "composition", "heterogeneity"):

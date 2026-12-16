@@ -1,0 +1,20 @@
+{
+  "output": "data/reference/nomination_order.csv",
+  "derivation": "Regulon identifiers in their existing row order, numbered from 1 separately for each construction.",
+  "purpose": "Preserve input ordering for seeded downstream calculations without reading K562 measurements.",
+  "selection": "All 431 published-link and 201 corrected candidates; no selection flags or measurements are copied.",
+  "sources": [
+    {
+      "construction": "published",
+      "path": "source data/outputs/longitudinal/published/out/nomination_funnel.csv",
+      "rows": 431,
+      "sha256": "c71dfdca9561fdb6cbf428309344a2387d98c30c85bc4f5903238a6464c65014"
+    },
+    {
+      "construction": "corrected",
+      "path": "source data/outputs/longitudinal/corrected/out/nomination_funnel.csv",
+      "rows": 201,
+      "sha256": "90c4ee091e8f3e12f2ba72c8f5c8b5e45a45c9f9ad134f4b16237bb420c5f7ad"
+    }
+  ]
+}

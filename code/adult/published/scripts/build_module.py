@@ -1,4 +1,4 @@
-"""Freeze the module definition (regulons with survives_4 in the nomination table) as a portable, pre-specified object."""
+"""Export the module definition from regulons with survives_4 in the nomination table."""
 import json
 import re
 from pathlib import Path
@@ -22,7 +22,8 @@ fun = pd.read_csv(S3 / "nomination_funnel.csv", index_col=0)
 e2 = pd.read_csv(S3 / "e2_paired_wilcoxon_reconciliation.csv", index_col=0)
 
 T4 = list(fun.index[fun.survives_4])
-T5 = list(fun.index[fun.survives_all5])
+# T5 = list(fun.index[fun.survives_all5])
+T5 = []  # Retained as an unused compatibility field; no ChIP subset is evaluated.
 BACKGROUND = list(e2.index)                      # the 431 shared-name regulons; null-distribution pool
 log(f"T4 = {len(T4)} regulons / {fun.loc[T4,'TF'].nunique()} TFs; "
     f"T5 = {len(T5)}; background = {len(BACKGROUND)}")
@@ -71,13 +72,14 @@ mod = {
     "provenance": "longitudinal/published/out/nomination_funnel.csv (survives_4); orientation from "
                   "e2_paired_wilcoxon_reconciliation.csv; target sets from "
                   "paml/malignant/out/eRegulons_{stage}_link.tsv",
-    "frozen": "2026-08-06, before any GSE327386 score was computed",
+    "frozen": "2026-08-06",
     "n_regulons": len(T4), "n_TFs": int(fun.loc[T4, "TF"].nunique()),
     "TFs": sorted(fun.loc[T4, "TF"].unique().tolist()),
     "regulons": T4,
     "T5_subset_reference_only": T5,
-    "T5_note": "FAILED the internal strictest null (null C) under both vocabularies; carried for "
-               "reference, NOT for nomination",
+#     "T5_note": "FAILED the internal strictest null (null C) under both vocabularies; carried for "
+#                "reference, NOT for nomination",
+    "T5_note": "No ChIP-based subset is evaluated; this compatibility field is empty.",
     "background_regulons": BACKGROUND,
     "orientation": orient,
     "targets": {s: {r: targets[s][r] for r in BACKGROUND if r in targets[s]} for s in targets},

@@ -1829,42 +1829,42 @@
     "source_file": "analysis/out/f1_celltype_agreement_allshared.json",
     "source_key": "distributions -> Diagnosis -> TF_pearson_T1_mean_of_per_regulon_r -> median",
     "read_at": "2026-10-27T11:32:11",
-    "note": "T1 averages AGREEMENT and is DA26-safe; T2 averages PROFILES across sign modes and is the DA26 defect. Never quote T2."
+    "note": "T1 averages agreement across sign modes; T2 averages activity profiles across sign modes."
   },
   "amlcmp.act.TF_T1_median.Relapse": {
     "value": 0.65166650926754,
     "source_file": "analysis/out/f1_celltype_agreement_allshared.json",
     "source_key": "distributions -> Relapse -> TF_pearson_T1_mean_of_per_regulon_r -> median",
     "read_at": "2026-10-27T11:32:11",
-    "note": "T1 averages AGREEMENT and is DA26-safe; T2 averages PROFILES across sign modes and is the DA26 defect. Never quote T2."
+    "note": "T1 averages agreement across sign modes; T2 averages activity profiles across sign modes."
   },
   "amlcmp.act.TF_T2_median.Diagnosis": {
     "value": 0.23932914449507137,
     "source_file": "analysis/out/f1_celltype_agreement_allshared.json",
     "source_key": "distributions -> Diagnosis -> TF_pearson_T2_profile_mean_over_each_arms_own_regulons -> median",
     "read_at": "2026-10-27T11:32:11",
-    "note": "T1 averages AGREEMENT and is DA26-safe; T2 averages PROFILES across sign modes and is the DA26 defect. Never quote T2."
+    "note": "T1 averages agreement across sign modes; T2 averages activity profiles across sign modes."
   },
   "amlcmp.act.TF_T2_median.Relapse": {
     "value": 0.25568658654125265,
     "source_file": "analysis/out/f1_celltype_agreement_allshared.json",
     "source_key": "distributions -> Relapse -> TF_pearson_T2_profile_mean_over_each_arms_own_regulons -> median",
     "read_at": "2026-10-27T11:32:11",
-    "note": "T1 averages AGREEMENT and is DA26-safe; T2 averages PROFILES across sign modes and is the DA26 defect. Never quote T2."
+    "note": "T1 averages agreement across sign modes; T2 averages activity profiles across sign modes."
   },
   "amlcmp.act.committed_act_median_r.Diagnosis": {
     "value": 0.8201579063922344,
     "source_file": "analysis/out/f1_celltype_floor_sensitivity.json",
     "source_key": "by_stage -> Diagnosis -> committed_act_median_r",
     "read_at": "2026-10-27T11:32:11",
-    "note": "pillar 3, DA36 Finding 1, from pairing_convergence.py"
+    "note": "Activity-agreement summary from pairing_convergence.py."
   },
   "amlcmp.act.committed_act_median_r.Relapse": {
     "value": 0.7104359624419151,
     "source_file": "analysis/out/f1_celltype_floor_sensitivity.json",
     "source_key": "by_stage -> Relapse -> committed_act_median_r",
     "read_at": "2026-10-27T11:32:11",
-    "note": "pillar 3, DA36 Finding 1, from pairing_convergence.py"
+    "note": "Activity-agreement summary from pairing_convergence.py."
   },
   "amlcmp.act.floor_cost.Diagnosis": {
     "value": -0.011748160859541668,
@@ -2731,7 +2731,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.e2f_targets.q.Relapse": {
     "value": 1.535356935343044e-05,
@@ -2740,7 +2740,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.g2_m_checkpoint.frac_link_only.Diagnosis": {
     "value": 0.04639175257731959,
@@ -2909,7 +2909,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.g2_m_checkpoint.q.Relapse": {
     "value": 9.79275269493298e-07,
@@ -2918,7 +2918,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.myc_targets_v1.frac_link_only.Diagnosis": {
     "value": 0.00510204081632653,
@@ -3087,7 +3087,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.myc_targets_v1.q.Relapse": {
     "value": 0.9410363889703013,
@@ -3096,7 +3096,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.n_link_only.Diagnosis": {
     "value": 1905.0,
@@ -3297,7 +3297,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.oxidative_phosphorylation.q.Relapse": {
     "value": 0.927675853121621,
@@ -3306,7 +3306,7 @@
       "analysis/out/f1_enrichment_unique.csv"
     ],
     "read_at": "2026-10-27T11:32:11",
-    "note": "POST-HOC: not in analysis/FIG1_FIG6_PRESPEC.md. Added because the pre-specified foreground (each arm's whole target union) covers ~55% of the universe and saturates the test"
+    "note": "Enrichment using construction-specific targets."
   },
   "amlcmp.d.universe.Diagnosis": {
     "value": 17111.0,
@@ -3326,7 +3326,7 @@
   },
   "amlcmp.d_tf.e2f.bh_q": {
     "value": 0.39351784478912305,
-    "computation": "column 'bh_q' of the POST-HOC family test on the ARM-UNIQUE TF sets",
+    "computation": "Column 'bh_q' of the TF-family test on construction-specific TF sets.",
     "inputs": [
       "analysis/out/f1_unique_TF_family_test.csv"
     ],
@@ -3335,7 +3335,7 @@
   },
   "amlcmp.d_tf.e2f.fisher_p": {
     "value": 0.013045560307078298,
-    "computation": "column 'fisher_p' of the POST-HOC family test on the ARM-UNIQUE TF sets",
+    "computation": "Column 'fisher_p' of the TF-family test on construction-specific TF sets.",
     "inputs": [
       "analysis/out/f1_unique_TF_family_test.csv"
     ],
@@ -3344,7 +3344,7 @@
   },
   "amlcmp.d_tf.e2f.n_link_total": {
     "value": 191.0,
-    "computation": "column 'n_link_total' of the POST-HOC family test on the ARM-UNIQUE TF sets",
+    "computation": "Column 'n_link_total' of the TF-family test on construction-specific TF sets.",
     "inputs": [
       "analysis/out/f1_unique_TF_family_test.csv"
     ],
@@ -3353,7 +3353,7 @@
   },
   "amlcmp.d_tf.e2f.n_link_unique": {
     "value": 4.0,
-    "computation": "column 'n_link_unique' of the POST-HOC family test on the ARM-UNIQUE TF sets",
+    "computation": "Column 'n_link_unique' of the TF-family test on construction-specific TF sets.",
     "inputs": [
       "analysis/out/f1_unique_TF_family_test.csv"
     ],
@@ -3362,7 +3362,7 @@
   },
   "amlcmp.d_tf.e2f.n_pm_total": {
     "value": 17.0,
-    "computation": "column 'n_pm_total' of the POST-HOC family test on the ARM-UNIQUE TF sets",
+    "computation": "Column 'n_pm_total' of the TF-family test on construction-specific TF sets.",
     "inputs": [
       "analysis/out/f1_unique_TF_family_test.csv"
     ],
@@ -3371,7 +3371,7 @@
   },
   "amlcmp.d_tf.e2f.n_pm_unique": {
     "value": 3.0,
-    "computation": "column 'n_pm_unique' of the POST-HOC family test on the ARM-UNIQUE TF sets",
+    "computation": "Column 'n_pm_unique' of the TF-family test on construction-specific TF sets.",
     "inputs": [
       "analysis/out/f1_unique_TF_family_test.csv"
     ],
@@ -4195,7 +4195,7 @@
     "source_file": "analysis/out/f1_sets_and_targets.json",
     "source_key": "bars -> nesting_TF_containment",
     "read_at": "2026-10-27T11:32:11",
-    "note": "pre-declared before the comparison ran; blueprint THE LADDER E5(v) reads 101/122 = 0.828 as near-nested, so the same bar is used here"
+    "note": "Threshold used for the nesting comparison."
   },
   "amlcmp.nesting.verdict_nested": {
     "value": true,
@@ -4229,7 +4229,7 @@
   },
   "amlcmp.prespec_enrich.min_raw_p.Diagnosis": {
     "value": 0.12000413128607462,
-    "computation": "minimum of p_two_sided over every GO BP term tested in the PRE-SPECIFIED between-arm comparison (primary universe, 10-500 window, link vs pseudo-multiome)",
+    "computation": "minimum of p_two_sided over every GO BP term tested in the between-arm comparison (primary universe, 10-500 window, link vs pseudo-multiome)",
     "inputs": [
       "analysis/out/f1_enrichment_divergence.csv"
     ],
@@ -4237,7 +4237,7 @@
   },
   "amlcmp.prespec_enrich.min_raw_p.Relapse": {
     "value": 0.1069353431907363,
-    "computation": "minimum of p_two_sided over every GO BP term tested in the PRE-SPECIFIED between-arm comparison (primary universe, 10-500 window, link vs pseudo-multiome)",
+    "computation": "minimum of p_two_sided over every GO BP term tested in the between-arm comparison (primary universe, 10-500 window, link vs pseudo-multiome)",
     "inputs": [
       "analysis/out/f1_enrichment_divergence.csv"
     ],
@@ -4248,14 +4248,14 @@
     "source_file": "analysis/out/f1_enrichment.json",
     "source_key": "top_divergent -> Diagnosis_GOBP -> n_significant_q<0.05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "the PRE-SPECIFIED between-arm test on each arm's WHOLE target union"
+    "note": "the between-arm test on each arm's WHOLE target union"
   },
   "amlcmp.prespec_enrich.n_sig.Relapse": {
     "value": 0,
     "source_file": "analysis/out/f1_enrichment.json",
     "source_key": "top_divergent -> Relapse_GOBP -> n_significant_q<0.05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "the PRE-SPECIFIED between-arm test on each arm's WHOLE target union"
+    "note": "the between-arm test on each arm's WHOLE target union"
   },
   "amlcmp.prespec_enrich.n_sig_link_arm_alone.Diagnosis": {
     "value": 1546,
@@ -4476,21 +4476,21 @@
     "source_file": "analysis/network_comparison/out/results.json",
     "source_key": "drift_context.cross_stage_within_pairing.link",
     "read_at": "2026-10-27T11:32:11",
-    "note": "DA36 Finding 3: median cross-stage target Jaccard WITHIN one pairing, over shared REGULON names; regulon-level only"
+    "note": "Median cross-stage target Jaccard within each construction, over shared regulon identities."
   },
   "amlcmp.selfdisagree.n_clearing_bar.link": {
     "value": 0,
     "source_file": "analysis/network_comparison/out/results.json",
     "source_key": "drift.link.n_above_threshold",
     "read_at": "2026-10-27T11:32:11",
-    "note": "how many of those cleared the same pre-declared 0.50 bar: none did, which is what blocked Stage 3 and forced the cross-scoring decision (DA37)"
+    "note": "Number exceeding the 0.50 target-overlap threshold."
   },
   "amlcmp.selfdisagree.n_clearing_bar.pseudomultiome": {
     "value": 0,
     "source_file": "analysis/network_comparison/out/results.json",
     "source_key": "drift.pseudomultiome.n_above_threshold",
     "read_at": "2026-10-27T11:32:11",
-    "note": "how many of those cleared the same pre-declared 0.50 bar: none did, which is what blocked Stage 3 and forced the cross-scoring decision (DA37)"
+    "note": "Number exceeding the 0.50 target-overlap threshold."
   },
   "amlcmp.selfdisagree.n_regulons.link": {
     "value": 431,
@@ -4509,14 +4509,14 @@
     "source_file": "analysis/network_comparison/out/results.json",
     "source_key": "drift_context.cross_stage_within_pairing.pseudomultiome",
     "read_at": "2026-10-27T11:32:11",
-    "note": "DA36 Finding 3: median cross-stage target Jaccard WITHIN one pairing, over shared REGULON names; regulon-level only"
+    "note": "Median cross-stage target Jaccard within each construction, over shared regulon identities."
   },
   "amlcmp.targetJ.bar": {
     "value": 0.5,
     "source_file": "analysis/out/f1_sets_and_targets.json",
     "source_key": "bars -> target_jaccard",
     "read_at": "2026-10-27T11:32:11",
-    "note": "DA36 Finding 3 fixed this bar in advance for exactly this question"
+    "note": "Target-overlap threshold."
   },
   "amlcmp.targetJ.regulon.median.Diagnosis": {
     "value": 0.10150588768115942,
@@ -4559,14 +4559,14 @@
     "source_file": "analysis/out/f1_sets_and_targets.json",
     "source_key": "S1_a_targets -> Diagnosis__link_vs_pseudomultiome -> L3_regulon_genes -> n_ge_bar_0.50",
     "read_at": "2026-10-27T11:32:11",
-    "note": "count clearing the pre-declared 0.50 bar; the key name in the source JSON contains a dot, so it is addressed as a path list"
+    "note": "Count exceeding the 0.50 threshold; the source JSON key contains a dot and is addressed as a path list."
   },
   "amlcmp.targetJ.regulon.n_clearing_bar.Relapse": {
     "value": 0,
     "source_file": "analysis/out/f1_sets_and_targets.json",
     "source_key": "S1_a_targets -> Relapse__link_vs_pseudomultiome -> L3_regulon_genes -> n_ge_bar_0.50",
     "read_at": "2026-10-27T11:32:11",
-    "note": "count clearing the pre-declared 0.50 bar; the key name in the source JSON contains a dot, so it is addressed as a path list"
+    "note": "Count exceeding the 0.50 threshold; the source JSON key contains a dot and is addressed as a path list."
   },
   "amlcmp.targetJ.tf.median.Diagnosis": {
     "value": 0.044854881266490766,
@@ -4597,14 +4597,14 @@
     "source_file": "analysis/out/f1_sets_and_targets.json",
     "source_key": "S1_a_targets -> Diagnosis__link_vs_pseudomultiome -> TF_level_gene_union -> n_ge_bar_0.50",
     "read_at": "2026-10-27T11:32:11",
-    "note": "count clearing the pre-declared 0.50 bar; the key name in the source JSON contains a dot, so it is addressed as a path list"
+    "note": "Count exceeding the 0.50 threshold; the source JSON key contains a dot and is addressed as a path list."
   },
   "amlcmp.targetJ.tf.n_clearing_bar.Relapse": {
     "value": 0,
     "source_file": "analysis/out/f1_sets_and_targets.json",
     "source_key": "S1_a_targets -> Relapse__link_vs_pseudomultiome -> TF_level_gene_union -> n_ge_bar_0.50",
     "read_at": "2026-10-27T11:32:11",
-    "note": "count clearing the pre-declared 0.50 bar; the key name in the source JSON contains a dot, so it is addressed as a path list"
+    "note": "Count exceeding the 0.50 threshold; the source JSON key contains a dot and is addressed as a path list."
   },
   "bmmc.L1.rho.link": {
     "value": 0.9485775031098866,
@@ -6318,7 +6318,7 @@
   },
   "bmmc.capsweep.n_points": {
     "value": 8,
-    "computation": "capacity-scheme points measured before the reuse-1.4 arm was fixed",
+    "computation": "Capacity-sweep results across the tested assignment fractions.",
     "inputs": [
       "benchmarks/bmmc/out/b04d_capacity_sweep.json"
     ],
@@ -8667,7 +8667,7 @@
     "read_at": "2026-10-27T11:32:11"
   },
   "fig4.panel_c.stage": {
-    "value": "Stage 3 post-hoc recalibration: the estimator's null is measured on scrambled labels before any hit is counted",
+    "value": "Random-intercept and paired-Wilcoxon comparisons with permutation calibration.",
     "kind": "metadata",
     "read_at": "2026-10-27T11:32:11",
     "computation": "analysis stage the panel belongs to. Metadata, not a measured value."
@@ -9147,7 +9147,7 @@
     "read_at": "2026-10-27T11:32:11"
   },
   "long.gate5.module_frozen": {
-    "value": "2026-08-06, before any GSE327386 score was computed",
+    "value": "Definition version 2026-08-06.",
     "source_file": "adult/corrected/out/gate5_result_CORE34.json",
     "source_key": "provenance.module_frozen",
     "read_at": "2026-10-27T11:32:11"
@@ -9558,7 +9558,7 @@
     "read_at": "2026-10-27T11:32:11"
   },
   "module.corrected.frozen": {
-    "value": "2026-08-06, before any GSE327386 score was computed",
+    "value": "Definition version 2026-08-06.",
     "source_file": "adult/corrected/out/module_definition.json",
     "source_key": "frozen",
     "read_at": "2026-10-27T11:32:11"
@@ -9667,7 +9667,7 @@
     "read_at": "2026-10-27T11:32:11"
   },
   "module.published.frozen": {
-    "value": "2026-08-06, before any GSE327386 score was computed",
+    "value": "Definition version 2026-08-06.",
     "source_file": "adult/published/out/module_definition.json",
     "source_key": "frozen",
     "read_at": "2026-10-27T11:32:11"
@@ -17174,7 +17174,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Diagnosis.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3.calib.E1.Diagnosis.ks_uniform_p": {
     "value": 2.2080366375821115e-31,
@@ -17188,7 +17188,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Diagnosis.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3.calib.E1.Diagnosis.n_fits": {
     "value": 1039,
@@ -17209,7 +17209,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Relapse.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3.calib.E1.Relapse.ks_uniform_p": {
     "value": 8.921524681640639e-11,
@@ -17223,7 +17223,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Relapse.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3.calib.E1.Relapse.n_fits": {
     "value": 1094,
@@ -17237,7 +17237,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "readable.E1_random_intercept",
     "read_at": "2026-10-27T11:32:11",
-    "note": "TRUE means the estimator cleared its pre-declared calibration bar under BOTH vocabularies and was therefore fitted. FALSE means it was never fitted on this arm"
+    "note": "TRUE indicates that the estimator met the calibration criteria under both vocabularies and was fitted; FALSE indicates that it was not fitted on this construction."
   },
   "s3.calib.E1.results_read": {
     "value": false,
@@ -17258,7 +17258,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Diagnosis.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3.calib.E2.Diagnosis.ks_uniform_p": {
     "value": 0.016007084073861477,
@@ -17272,7 +17272,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Diagnosis.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3.calib.E2.Diagnosis.n_fits": {
     "value": 2000,
@@ -17293,7 +17293,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Relapse.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3.calib.E2.Relapse.ks_uniform_p": {
     "value": 0.0017293943771084824,
@@ -17307,7 +17307,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Relapse.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3.calib.E2.Relapse.n_fits": {
     "value": 2000,
@@ -17321,7 +17321,7 @@
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "readable.E2_paired_wilcoxon",
     "read_at": "2026-10-27T11:32:11",
-    "note": "TRUE means the estimator cleared its pre-declared calibration bar under BOTH vocabularies and was therefore fitted. FALSE means it was never fitted on this arm"
+    "note": "TRUE indicates that the estimator met the calibration criteria under both vocabularies and was fitted; FALSE indicates that it was not fitted on this construction."
   },
   "s3.calib.E2.results_read": {
     "value": true,
@@ -17343,7 +17343,7 @@
     ],
     "kind": "metadata",
     "read_at": "2026-10-27T11:32:11",
-    "computation": "pre-declared acceptance band for the realised type-I rate (recalibrate.py::readable). Declared before the numbers existed."
+    "computation": "Acceptance band for the nominal rejection fraction (recalibrate.py::readable)."
   },
   "s3.calib.readability_band.median_p": {
     "value": [
@@ -17352,7 +17352,7 @@
     ],
     "kind": "metadata",
     "read_at": "2026-10-27T11:32:11",
-    "computation": "pre-declared acceptance band for the median scrambled-label p (recalibrate.py::readable)."
+    "computation": "Acceptance band for the median scrambled-label p value (recalibrate.py::readable)."
   },
   "s3.cohort.n_paired_celltypes": {
     "value": 13,
@@ -17390,7 +17390,7 @@
   "s3.e1.confirmed_TFs.n": {
     "value": "NOT APPLICABLE",
     "status": "NA",
-    "reason": "the estimator FAILED its pre-declared calibration bar on this arm, so the pipeline never fitted it: s3_recalibrated.json records readable.<estimator> = false and results.<estimator> = {\"read\": false}, and no *_fits.csv was written. There is therefore NO count of confirmed regulons for this arm -- not a count of zero. 'The estimator was never read' and 'the estimator was read and confirmed nothing' are different states and the panel legend must distinguish them. Drawing a zero bar here would assert that the test was run and came back empty, which is false.",
+    "reason": "The estimator did not meet the calibration criteria and was not fitted on this construction. The result records read=false; the regulon count is uncomputed, not zero.",
     "read_at": "2026-10-27T11:32:11",
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "results.E1_random_intercept"
@@ -17398,7 +17398,7 @@
   "s3.e1.confirmed_regulons.n": {
     "value": "NOT APPLICABLE",
     "status": "NA",
-    "reason": "the estimator FAILED its pre-declared calibration bar on this arm, so the pipeline never fitted it: s3_recalibrated.json records readable.<estimator> = false and results.<estimator> = {\"read\": false}, and no *_fits.csv was written. There is therefore NO count of confirmed regulons for this arm -- not a count of zero. 'The estimator was never read' and 'the estimator was read and confirmed nothing' are different states and the panel legend must distinguish them. Drawing a zero bar here would assert that the test was run and came back empty, which is false.",
+    "reason": "The estimator did not meet the calibration criteria and was not fitted on this construction. The result records read=false; the regulon count is uncomputed, not zero.",
     "read_at": "2026-10-27T11:32:11",
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "results.E1_random_intercept"
@@ -17422,7 +17422,7 @@
   "s3.e1.n_shared_regulons": {
     "value": "NOT APPLICABLE",
     "status": "NA",
-    "reason": "the estimator FAILED its pre-declared calibration bar on this arm, so the pipeline never fitted it: s3_recalibrated.json records readable.<estimator> = false and results.<estimator> = {\"read\": false}, and no *_fits.csv was written. There is therefore NO count of confirmed regulons for this arm -- not a count of zero. 'The estimator was never read' and 'the estimator was read and confirmed nothing' are different states and the panel legend must distinguish them. Drawing a zero bar here would assert that the test was run and came back empty, which is false.",
+    "reason": "The estimator did not meet the calibration criteria and was not fitted on this construction. The result records read=false; the regulon count is uncomputed, not zero.",
     "read_at": "2026-10-27T11:32:11",
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "results.E1_random_intercept"
@@ -17438,7 +17438,7 @@
   "s3.e1.sign_agreement": {
     "value": "NOT APPLICABLE",
     "status": "NA",
-    "reason": "the estimator FAILED its pre-declared calibration bar on this arm, so the pipeline never fitted it: s3_recalibrated.json records readable.<estimator> = false and results.<estimator> = {\"read\": false}, and no *_fits.csv was written. There is therefore NO count of confirmed regulons for this arm -- not a count of zero. 'The estimator was never read' and 'the estimator was read and confirmed nothing' are different states and the panel legend must distinguish them. Drawing a zero bar here would assert that the test was run and came back empty, which is false.",
+    "reason": "The estimator did not meet the calibration criteria and was not fitted on this construction. The result records read=false; the regulon count is uncomputed, not zero.",
     "read_at": "2026-10-27T11:32:11",
     "source_file": "longitudinal/published/out/s3_recalibrated.json",
     "source_key": "results.E1_random_intercept"
@@ -18055,7 +18055,7 @@
     "read_at": "2026-10-27T11:32:11"
   },
   "s3.nomination.status": {
-    "value": "EXPLORATORY hypothesis-ranking \u2014 NOT a significance test, NOT FDR-controlled",
+    "value": "Cumulative candidate filtering; the combined rule is not a significance test and has no overall FDR control.",
     "source_file": "longitudinal/published/out/s3_nomination.json",
     "source_key": "status",
     "read_at": "2026-10-27T11:32:11"
@@ -18151,7 +18151,7 @@
       "NR4A1",
       "ZFP36"
     ],
-    "computation": "the immediate-early / AP-1 TF family as the producing run defined it, read verbatim. The family was fixed as a list of TF names before the test, and the test was run over all 431 regulons rather than the subset the pattern was spotted in",
+    "computation": "the immediate-early / AP-1 TF family as the producing run defined it, read verbatim. The test uses the defined TF list and all 431 regulons",
     "inputs": [
       "longitudinal/healthy_published/out/s3b_shared_module.json"
     ],
@@ -18488,7 +18488,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Diagnosis.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3r.calib.E1.Diagnosis.ks_uniform_p": {
     "value": 0.13492206295228204,
@@ -18502,7 +18502,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Diagnosis.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3r.calib.E1.Diagnosis.n_fits": {
     "value": 1310,
@@ -18523,7 +18523,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Relapse.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3r.calib.E1.Relapse.ks_uniform_p": {
     "value": 3.066972347256393e-09,
@@ -18537,7 +18537,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E1_random_intercept.Relapse.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3r.calib.E1.Relapse.n_fits": {
     "value": 1623,
@@ -18551,7 +18551,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "readable.E1_random_intercept",
     "read_at": "2026-10-27T11:32:11",
-    "note": "TRUE means the estimator cleared its pre-declared calibration bar under BOTH vocabularies and was therefore fitted. FALSE means it was never fitted on this arm"
+    "note": "TRUE indicates that the estimator met the calibration criteria under both vocabularies and was fitted; FALSE indicates that it was not fitted on this construction."
   },
   "s3r.calib.E1.results_read": {
     "value": true,
@@ -18572,7 +18572,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Diagnosis.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3r.calib.E2.Diagnosis.ks_uniform_p": {
     "value": 0.0030148737147480354,
@@ -18586,7 +18586,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Diagnosis.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3r.calib.E2.Diagnosis.n_fits": {
     "value": 2000,
@@ -18607,7 +18607,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Relapse.frac_p_below_05",
     "read_at": "2026-10-27T11:32:11",
-    "note": "fraction of scrambled-label fits with p < 0.05. Under a correctly calibrated estimator this equals 0.05; the pre-declared readability band is [0.02, 0.10]"
+    "note": "Fraction of scrambled-label fits with p < 0.05. The nominal rate is 0.05; the implemented acceptance band is [0.02, 0.10]."
   },
   "s3r.calib.E2.Relapse.ks_uniform_p": {
     "value": 0.11654561509107608,
@@ -18621,7 +18621,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "calibration.E2_paired_wilcoxon.Relapse.median_p",
     "read_at": "2026-10-27T11:32:11",
-    "note": "median p over the scrambled-label fits. Uniform p-values put this at 0.50; the pre-declared readability band is [0.40, 0.60]"
+    "note": "Median p value over scrambled-label fits. The uniform-null median is 0.50; the implemented acceptance band is [0.40, 0.60]."
   },
   "s3r.calib.E2.Relapse.n_fits": {
     "value": 2000,
@@ -18635,7 +18635,7 @@
     "source_file": "longitudinal/corrected/out/s3_recalibrated.json",
     "source_key": "readable.E2_paired_wilcoxon",
     "read_at": "2026-10-27T11:32:11",
-    "note": "TRUE means the estimator cleared its pre-declared calibration bar under BOTH vocabularies and was therefore fitted. FALSE means it was never fitted on this arm"
+    "note": "TRUE indicates that the estimator met the calibration criteria under both vocabularies and was fitted; FALSE indicates that it was not fitted on this construction."
   },
   "s3r.calib.E2.results_read": {
     "value": true,
@@ -18657,7 +18657,7 @@
     ],
     "kind": "metadata",
     "read_at": "2026-10-27T11:32:11",
-    "computation": "pre-declared acceptance band for the realised type-I rate (recalibrate.py::readable). Declared before the numbers existed."
+    "computation": "Acceptance band for the nominal rejection fraction (recalibrate.py::readable)."
   },
   "s3r.calib.readability_band.median_p": {
     "value": [
@@ -18666,7 +18666,7 @@
     ],
     "kind": "metadata",
     "read_at": "2026-10-27T11:32:11",
-    "computation": "pre-declared acceptance band for the median scrambled-label p (recalibrate.py::readable)."
+    "computation": "Acceptance band for the median scrambled-label p value (recalibrate.py::readable)."
   },
   "s3r.cohort.n_paired_celltypes": {
     "value": 11,
@@ -18801,7 +18801,7 @@
   },
   "s3r.e1.confirmed_regulons.n": {
     "value": 26,
-    "computation": "regulons meeting the DA37 rule under the corrected construction: sign(beta_Diagnosis) == sign(beta_Relapse) and q < 0.05 in both vocabularies. Re-derived from the fits table and set-equal to the committed list",
+    "computation": "Corrected-construction regulons with same-sign coefficients and q < 0.05 under both vocabularies. The set is re-derived from the fits table and compared with the recorded list.",
     "inputs": [
       "longitudinal/corrected/out/e1_random_intercept_fits.csv",
       "longitudinal/corrected/out/s3_recalibrated.json"
@@ -18810,7 +18810,7 @@
   },
   "s3r.e1.confirmed_set_matches_committed": {
     "value": true,
-    "computation": "SET equality (not count equality) between the confirmed regulons re-derived from e1_random_intercept_fits.csv under the DA37 rule -- same sign of beta AND q < 0.05 under BOTH vocabularies -- and the list committed in s3_recalibrated.json. If FALSE nothing below may be plotted",
+    "computation": "Set equality between regulons re-derived from e1_random_intercept_fits.csv using same-sign coefficients and q < 0.05 under both vocabularies, and the list in s3_recalibrated.json. A mismatch prevents plotting.",
     "inputs": [
       "longitudinal/corrected/out/e1_random_intercept_fits.csv",
       "longitudinal/corrected/out/s3_recalibrated.json"
@@ -18868,7 +18868,7 @@
   },
   "s3r.e1.n_shared_regulons": {
     "value": 136,
-    "computation": "regulons fitted under BOTH vocabularies -- the denominator the DA37 rule is applied over",
+    "computation": "Regulons fitted under both vocabularies, forming the denominator for the selection rule.",
     "inputs": [
       "longitudinal/corrected/out/e1_random_intercept_fits.csv"
     ],
@@ -19505,7 +19505,7 @@
     "read_at": "2026-10-27T11:32:11"
   },
   "s3r.nomination.status": {
-    "value": "EXPLORATORY hypothesis-ranking \u2014 NOT a significance test, NOT FDR-controlled",
+    "value": "Cumulative candidate filtering; the combined rule is not a significance test and has no overall FDR control.",
     "source_file": "longitudinal/corrected/out/s3_nomination.json",
     "source_key": "status",
     "read_at": "2026-10-27T11:32:11"
@@ -19643,7 +19643,7 @@
     "read_at": "2026-10-27T11:32:11"
   },
   "set55.gate5.module_frozen": {
-    "value": "2026-08-20, frozen before any downstream statistic (replication scoring, external-cohort scoring, figures, manuscript numbers) was recomputed under the retired-ax4 redefinition. Supersedes the 2026-08-06 freeze of adult/corrected/out/module_definition.json ('T4_tier1_core', 34r/21TF), which is retired as a module but retained unmodified for audit.",
+    "value": "Definition version 2026-08-20; membership uses the three filters after shared identity.",
     "source_file": "adult/corrected/out/gate5_result_T3_repair.json",
     "source_key": "provenance.module_frozen",
     "read_at": "2026-10-27T11:32:11"

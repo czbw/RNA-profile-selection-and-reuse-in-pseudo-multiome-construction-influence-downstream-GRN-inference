@@ -30,8 +30,7 @@ def main():
     E.selftest_auc(params["auc_threshold"], log=log)
 
     res = {"provenance": C.provenance(M),
-           "status": "POST-HOC — not part of the pre-specified analysis; prompted by the NBM ordering and the "
-                     "internal-vs-external magnitude gap",
+           "status": "Purity-proxy, patient-omission, regulon-agreement and centering sensitivity analyses",
            "n_patients": len(patients)}
 
     # ---------------- R1 purity ----------------

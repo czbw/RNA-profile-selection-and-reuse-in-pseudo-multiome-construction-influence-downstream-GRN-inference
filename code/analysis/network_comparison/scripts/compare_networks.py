@@ -18,7 +18,7 @@ PAIRINGS = ["link", "pseudomultiome"]
 RNG = np.random.default_rng(555)
 N_BOOT = 2000
 
-# Pre-specified before any cross-stage number was computed (module D).
+# Thresholds for cross-stage target-set comparisons (module D).
 DRIFT_JACCARD_MIN = 0.50
 MIN_CELLS_PER_UNIT = 20
 
@@ -232,7 +232,7 @@ results["power"] = {
 log(f"power: {len(both)} patient x celltype units at both stages, "
     f"{len(usable)} clear the {MIN_CELLS_PER_UNIT}-cell floor")
 
-# MODULE D — cross-stage target-set drift, then the exploratory contrast
+# MODULE D: cross-stage target-set drift and the within-patient contrast
 
 drift_rows = []
 for p in PAIRINGS:
@@ -255,7 +255,7 @@ for p in PAIRINGS:
         f"median target Jaccard {results['drift'][p]['median_jaccard']:.3f}, "
         f"{results['drift'][p]['n_above_threshold']} clear {DRIFT_JACCARD_MIN}")
 
-# Exploratory within-patient Dx->Rel contrast (link pairing only — metacells carry no patient ID)
+# Within-patient Dx->Rel contrast (published link only; metacells carry no patient ID)
 PD, PR = prof_pat["Diagnosis"], prof_pat["Relapse"]
 nD, nR = prof_pat["Diagnosis_n"], prof_pat["Relapse_n"]
 eligible = set(drift[(drift.pairing == "link") & (drift.jaccard >= DRIFT_JACCARD_MIN)].regulon)

@@ -100,7 +100,7 @@ save_paper(FIG,OUT,w=COL2,h=200*MM,dpi=600)
 mf_write_keys(OUT)
 
 CAPTION <- paste0(
- 'Supplementary Figure Sx. Agreement with the native network across RNA reuse levels.\n\n',
+ 'Supplementary Figure S3. Agreement with the native network across RNA reuse levels.\n\n',
  'BMMC networks inferred under inferred and random pairing were compared with the ',
  'SCENIC+ network inferred from native same-cell RNA and ATAC measurements at reuse ratios of ',
  paste(sprintf('%.3f',REUSE),collapse=', '),'. The eligible RNA population, ATAC input and ',
@@ -112,7 +112,7 @@ CAPTION <- paste0(
  '(f,g) Jaccard indices of signed eRegulon identities and TF identities. ',
  'Red triangles indicate inferred pairing; blue circles indicate random pairing within strata. ',
  'Marker fills become lighter at higher reuse, following the main Figure 3 palette. ',
- 'The grey band marks the reuse range of the corrected pAML construction (',
+ 'The grey band marks the reuse range of the reuse-minimized, randomized pAML arm (',
  sprintf('%.4f',AML_RANGE[1]),' at diagnosis and ',sprintf('%.4f',AML_RANGE[2]),
  ' at relapse). Black horizontal lines indicate perfect agreement. ',
  'Panel a uses an expanded vertical scale from 0.97 to 1.00; panels b-g share a 0-1 scale. ',

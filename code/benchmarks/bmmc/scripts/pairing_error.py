@@ -397,8 +397,7 @@ def main() -> None:
         "cohort": cohort_block(meta.reset_index()),
         "arms": arms,
         "expected_invariants": {
-            "note": ("independently verified by the investigator on the uploaded tables before this "
-                     "script existed; encoded here as assertions with a tolerance of half a unit "
+            "note": ("Compared with the stored reference values using assertions with a tolerance of half a unit "
                      "in the last quoted decimal place. A FAIL is a finding, not rounding."),
             "n_checks": len(invariants),
             "n_failed": len(failed),

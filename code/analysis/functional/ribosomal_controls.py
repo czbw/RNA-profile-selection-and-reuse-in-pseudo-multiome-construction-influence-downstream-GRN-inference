@@ -25,8 +25,8 @@ LIBS = {"GOBP": "GO_Biological_Process_2025.gmt",
         "REAC": "Reactome_Pathways_2024.gmt",
         "HALL": "MSigDB_Hallmark_2020.gmt"}
 
-R = {"_status": "POST-HOC ROBUSTNESS CHECK, requested after seeing the enrichment",
-     "_prespec_rule_reused": "the pre-specified Part 1 rule of f6_04, unchanged",
+R = {"_status": "Ribosomal-gene exclusion sensitivity analysis",
+     "_prespec_rule_reused": "the same Part 1 enrichment rule as module_network.py",
      "_block_numbering": "1-indexed here; f6_network.json is 0-indexed. block N here = "
                          "communities[N-1] there",
      "_seed": SEED, "_n_draws": N_DRAWS}

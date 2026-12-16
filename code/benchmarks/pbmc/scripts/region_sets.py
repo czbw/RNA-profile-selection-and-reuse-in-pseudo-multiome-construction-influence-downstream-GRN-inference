@@ -128,8 +128,8 @@ for sub in ("Topics_otsu", "DARs"):
     d.mkdir(parents=True, exist_ok=True)
 
 def write_bed(region_names, path, min_regions):
-    """Write only candidate regions that OVERLAP the cisTarget DB (guarantees a non-empty,
-    scoreable set). Returns the number of regions written (0 => not written)."""
+    """Write candidate regions that overlap the cisTarget DB.
+    Return the number written; no file is written if the overlap is empty."""
     cand = _to_pr(region_names)
     if len(cand) == 0:
         return 0

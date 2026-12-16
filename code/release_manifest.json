@@ -17,28 +17,28 @@
     "path": "analysis/pairing/pairing_target_sets.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f1_00_sets_and_targets.py",
     "source_sha256": "ee78205b466e03033eb0cec6a54a373088aa2e5dadddec2cf1eff190d42252fd",
-    "release_sha256": "692a4c19f597c913fdba2c21bdf5a5392e040cc689d11e964787ef609dfcaa30",
+    "release_sha256": "88f3b5f82a786de1b984e1130386b11847f01f56df2ced9d95fa0470c07c5515",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/functional/tf_families.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f1_01_family.py",
     "source_sha256": "d5efda218d62f7080e947f4278d6a4f2ce88acebbfd59709697c28773d82934b",
-    "release_sha256": "a976e74ce1f1e0af3925510ab163f5be14ca367b63437437818363cb0e01951a",
+    "release_sha256": "39d01d8454ce92775f2f6cceca904a00540cfb02474ade5e210394092c5889c0",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/functional/pairing_enrichment.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f1_02_enrichment.py",
     "source_sha256": "9552cf837e338ea85ed081b99671ee3e6ae92d4215350a1807df480adca9c362",
-    "release_sha256": "09d3767b906d667faf48d5674d471f827891ced1b3b267e6926a5eedf540e024",
+    "release_sha256": "9aa7d2a334e3fde04de04eb164c153c480ae03cd4f769291765b0fae44116a63",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/activity/celltype_profiles.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f1_04_celltype.py",
     "source_sha256": "1525332183af1bb5793857968db146038977992c125fd708fb591a184580c847",
-    "release_sha256": "60ff8c5412575c2b34e66edc58811d9830464b4dbcfc3e528acac01955f021e8",
+    "release_sha256": "78f5cb9bc09790e171c3c3120cb281522efce50954f5ceb88a999c29caf049f5",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
@@ -66,14 +66,14 @@
     "path": "analysis/pairing/activity_target_agreement.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f1_09_activity_vs_target.py",
     "source_sha256": "100afd8abd3928244200b06bde057db2f1f46294a5a9e5ca23d81672e3672900",
-    "release_sha256": "14f629df913840b8644b5f7308706b4014d43a9a95fd1755127df60b3ae95df6",
+    "release_sha256": "1adc7c032bda90dedf616b5e0d340a6183db951d5574e00f419d86dded30df17",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/activity/random_gene_sets.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f1_10_random_geneset_control.py",
     "source_sha256": "d1fd43a199a9638699334da66056b07c2601336c9e4ccbdbb4fd58cba972a37e",
-    "release_sha256": "6ca5acb2f58b792b2502d363bf5f1bb4d3b15a08f696c8a000cbb8920223e231",
+    "release_sha256": "95059e9e915942239c9c377861ccaa8d4d6a31f02a56820c21592f820214cc8e",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
@@ -87,7 +87,7 @@
     "path": "analysis/sensitivity/exclude_maturity_markers.py",
     "copied_from": "analysis/scripts/f5_08_module_marker_exclusion.py",
     "source_sha256": "dd9d3b79f9bdf8836879349c237ab0a4dff721e2c5133740e6409c271f1bfc17",
-    "release_sha256": "4406a583c270d215a8eba500be8c5a8d059691c9d7d3138d572a30b0d0e3ca94",
+    "release_sha256": "f9e011552100c319cd46e305bde087ed28bef5e8fec2c50886b67e9e60864247",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
@@ -101,77 +101,77 @@
     "path": "analysis/functional/regulon_characterization.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_00_per_regulon.py",
     "source_sha256": "e9d1e8643713a7f6a46809bdba0648bf41a51321c14eaed3a6509c64a25f4d7a",
-    "release_sha256": "dce7ad72e9052f97afc2967a7bf85bc9b83aea93dc8b84a53e200e137d923c0d",
+    "release_sha256": "2f2d904371c954a478f9b67a29301f7621f69527aa37d1c960af3d6a22313af4",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/functional/module_characterization.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_02_set55.py",
     "source_sha256": "960291253d615b0aec464a704ac7c8ae137d38675e1bf5c7bf28f1d7359814a0",
-    "release_sha256": "38f75f66b0a53f5eff196f22168d9a84488614580953bd6a5e0f6e6cb287a46e",
+    "release_sha256": "ab7e3e4eef40b0b0ef30fa27711300d4365296f3af885f67b28ed5b746e9f806",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/functional/module_network.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_04_network.py",
     "source_sha256": "32c20bfc3a9b2c5bec1b5310af76fcb38d80c32a04f2f9552612d863ae7c08da",
-    "release_sha256": "0f8b857b21172787f8db7db67180e5f1814196ed6b54742ae5d47f3cb891e6ce",
+    "release_sha256": "32b89dae93e93b94b8aeb7bc038545629c088003f8092832e00706e3fc62e2a3",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/functional/ribosomal_controls.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_05_ribosome_check.py",
     "source_sha256": "1497e4c8152130db5e927f2be8c09062e05feb26aca93cd7a603e21a53f70088",
-    "release_sha256": "d4906c2e56622724676e007b738eb826af73a339027b46a97ce7e9de7c5a84a8",
+    "release_sha256": "2126fa0405df8b13dab96509ad799e44b4e175ee95ee3037ad7afa21f392cc28",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/module/patient_unit_adjustment.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_06_unit_correction.py",
     "source_sha256": "aea66edd8f7918103ee18a0f7390fb9be0105c1ac402ad2b582b0eb21a45c9e7",
-    "release_sha256": "7e8b0c8930e4ed507132376baaa8060fd9929c31bb29abe3dac217b80569ed02",
+    "release_sha256": "690c85e98c7ff1c3ba27c8775bc4f3fd719a67a3943452f8171cdeb068bcfb99",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/module/module_decomposition.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_07_decomposition_set55.py",
     "source_sha256": "cc38dfef25a62ad8570b3fb981913fa2a9e25607b4befad8ee912c26372f69f7",
-    "release_sha256": "c07783b1335d40a39beb1e55df2ee1a4bede89d7aa35ff2d6e0d9d9882a491b6",
+    "release_sha256": "8d7d9784c0c54b880c629cb8131ae8095578c9f04a4549cb110ca8db091f471b",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/module/module_figure_data.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_08_fig06_support.py",
     "source_sha256": "81345e713a38ee937314ed60a9edd9c25fe91fe48dac183b933269a067c06207",
-    "release_sha256": "1a3ab139eb0ae940597ffb1c752d5576089547984636fcb7195c50abb2469f1c",
+    "release_sha256": "6fc3bc9412ef308e6d40ecf4052499b5ccc0cb8b9718b3a671066baba6e0e28e",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/functional/go_stage_comparison.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_09_go_stage_comparison.py",
     "source_sha256": "798e3c6e57e87a6284ee5d4ebc4c2df795bf6faebd18a025daa3729090811ae1",
-    "release_sha256": "b1312881e0eaad09304ef9842f06e11a0fbeaae65b19880b4053b06c9ff8aa18",
+    "release_sha256": "3580daa463758f34294ecbef21332fcc4b68abb36a337a0d272bea68303f9913",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/sensitivity/patient_omission.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/f6_10_patient_omission.py",
     "source_sha256": "78b66bc3416c938cc40b1952175fdfe1f168d8a555306d040007d7425886738a",
-    "release_sha256": "8c749187ada8ed60d9a39ac5944ca42af1e3dd3183ab1d08331cec6e44537709",
+    "release_sha256": "4b712774b081e04c137c1f32710164d9816fc25aedef6a0342eeec07506ec445",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/activity/nearest_neighbor_comparator.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/l6_ceiling_test.py",
     "source_sha256": "7e8eb6f22f8705737bb893cbf9826ec7eeecca9c28226e6e524ab7bde4a80d53",
-    "release_sha256": "438635e3d1dbae2d83cb9e33aa89ef49c4948086c267507553c9251fc7bce7a5",
+    "release_sha256": "79851bc251d8bd03e783f0ae87b5123342ffc246c23eb6d90793656f3c86db82",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
     "path": "analysis/sensitivity/report_patient_omission.py",
     "copied_from": "manuscript/analysis_code/sources/analysis/scripts/report_patient_omission.py",
     "source_sha256": "10d7ae0316100e068dcc69ee138f52c15e56f6e21e77932e7a1c9008f4fd2e68",
-    "release_sha256": "78f4d2bc5092cb23197272bfbbc7f290bb141861d851f018a43f60c95cf63ac1",
+    "release_sha256": "42b10edc312b449045f48fa8e801f4cd4cf37d6a6ed8b5499d3218c725e19d24",
     "rationale": "Supplementary tables, figure inputs and intermediate gene sets or network summaries."
   },
   {
@@ -248,14 +248,14 @@
     "path": "paml/corrected/scripts/compare_networks.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_aml_repair/scripts/p_a03_t2_compare.py",
     "source_sha256": "4b9c5170ea13415b7cf651f8982cd71e3f689fa4074088ecc26d50efbda613e7",
-    "release_sha256": "9844af0cfe843c742d31069019cd98a2472d0ee2484969f8dd9a9d8488558bbd",
+    "release_sha256": "6b4fffe05d8b920d4d3fb8ce381ecc9a92c1e84f58c3e8cd2d431a56246c587e",
     "rationale": "Corrected pAML assignment, RNA construction and network comparisons (Figure 4; Supplementary Data 5)."
   },
   {
     "path": "paml/corrected/scripts/compare_activity.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_aml_repair/scripts/p_a04_t1_activity.py",
     "source_sha256": "294a49949d407723d1c2894ef0a673c4741f7cfad9b84dc28c5246d2ce5b16c8",
-    "release_sha256": "5cf53f85448e874b326ec54427e428f806cf82f310658c09de2b578939b33192",
+    "release_sha256": "6c6f65f9d0b13080d5d7c615adacc9598f209f6c13db693e3482e287ffcb6e2b",
     "rationale": "Corrected pAML assignment, RNA construction and network comparisons (Figure 4; Supplementary Data 5)."
   },
   {
@@ -297,14 +297,14 @@
     "path": "paml/healthy_corrected/scripts/healthy_feasibility_census.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_aml_repair_healthy/scripts/p_h00_healthy_feasibility_census.py",
     "source_sha256": "bec6fc5c0257ab11feb32386cc01a51859ae5dc862b3211212f50ea93c17c26f",
-    "release_sha256": "dcf888c79cde636d1d81aa584093c79b28d30f6e9bde88bd4abb275278fd6488",
+    "release_sha256": "6c6b81b7da68464d1e4b56de18f12a8af4d3fd2b143960f61ff62a4f0001ef76",
     "rationale": "Cross-stage AUCell scoring and checks for malignant and healthy cells (Figures 4-5; Supplementary Data 5-7)."
   },
   {
     "path": "paml/healthy_corrected/scripts/healthy_capacity_assign.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_aml_repair_healthy/scripts/p_h01_healthy_capacity_assign.py",
     "source_sha256": "bb760ee2e9e56ba2cbd2f0434f363873e9b1d54695d75e57ec06bb86e4357d90",
-    "release_sha256": "0a93133532405322d4ca09a74b68b6189e60bbd6f4a210c60a8d62ca5be98a87",
+    "release_sha256": "49ac744af6ed81ef807dc0f1690ac694978320cb499c6e4735e0de14a418da40",
     "rationale": "Cross-stage AUCell scoring and checks for malignant and healthy cells (Figures 4-5; Supplementary Data 5-7)."
   },
   {
@@ -409,7 +409,7 @@
     "path": "paml/healthy/scripts/region_sets.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_armA_full/scripts/region_sets.py",
     "source_sha256": "d11f010e5b5728f5d0d228907b5adca3e9c08d99406354802f533e9a8ffb5260",
-    "release_sha256": "43d43058a7b77a27a71871221fd63def8bdf5a4a0a2a9fee4485d377a93349ff",
+    "release_sha256": "76ae2e5ffef091a65ab66004dc407932be0b1f3519986628c7228fa822bf9b81",
     "rationale": "Healthy and malignant pAML preprocessing and SCENIC+ inference with shared chromatin inputs."
   },
   {
@@ -458,7 +458,7 @@
     "path": "benchmarks/bmmc/run_bmmc.sh",
     "copied_from": "manuscript/analysis_code/sources/cubic_bmmc_ladder/run_bmmc.sh",
     "source_sha256": "79417b9a976e05495e97387b1410dcd56952f3e6f5ac4e238da84aa507f47519",
-    "release_sha256": "10482b7160094d6b4d6a520d273b8905ef742357a44eeadc8de4c634ad3f1ee3",
+    "release_sha256": "2ca449f24448cbba7ec10530128cb5008758fb679612990aeff760da41430df0",
     "rationale": "Job scripts for the BMMC benchmark."
   },
   {
@@ -472,7 +472,7 @@
     "path": "benchmarks/bmmc/scripts/region_sets.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_bmmc_ladder/scripts/b_02_region_sets.py",
     "source_sha256": "91254c98aced1d495a835c651cdc6a4894d60d3736a51060aa86aa9d1b3ae94b",
-    "release_sha256": "801b65b2e0302d5ce23a2e4ad2c19c5d542e3dde7719edf2ce8a87fd5c3f4cba",
+    "release_sha256": "c45b1dab983bb02532580be1840d0a0a8ba6894f1bd52b5a4b7ec5a6a1dba3d0",
     "rationale": "BMMC chromatin processing, pairing construction and network or activity comparisons (Figures 2-3 and S3; Supplementary Data 3-5)."
   },
   {
@@ -486,14 +486,14 @@
     "path": "benchmarks/bmmc/scripts/network_agreement.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_bmmc_ladder/scripts/b_04_edge_rungs.py",
     "source_sha256": "67ef9aae9ecd16a33da4987565b6c2648ba2d6260ed4209677055780e3fefcc9",
-    "release_sha256": "4fc9bfd21ef48f6db7e3385e697c406fe5f42d70bc3c39d17cbaf9cb673a9f3c",
+    "release_sha256": "e919d0f9df7965f1c40e7007867781720d449d86a179c914a241aeb1b4b9d16f",
     "rationale": "BMMC chromatin processing, pairing construction and network or activity comparisons (Figures 2-3 and S3; Supplementary Data 3-5)."
   },
   {
     "path": "benchmarks/bmmc/scripts/pairing_error.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_bmmc_ladder/scripts/b_05_pairing_error.py",
     "source_sha256": "821b0e6e80be7a962456bb931bd71b5c5913aa125f289e2975bcc5ffcb944a02",
-    "release_sha256": "32330c827874fb70712b7414c3ae4f9ea7943dfb74cfef3b42e862783cccca84",
+    "release_sha256": "01f77a756160916f55a3ad422bad8678d2236069464f515e8ee9512307a9dbb6",
     "rationale": "BMMC chromatin processing, pairing construction and network or activity comparisons (Figures 2-3 and S3; Supplementary Data 3-5)."
   },
   {
@@ -507,7 +507,7 @@
     "path": "benchmarks/bmmc/scripts/group_mean_activity.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_bmmc_ladder/scripts/b_07_stat3_celltype_profile.py",
     "source_sha256": "59f85d2d5629f16b0fa7b7bea9f852b008164649cc53122065a41cb7d05d55bd",
-    "release_sha256": "2508e7eb79a3fb5412e192350ef3049e176618544add33d9ed6d1630993aa180",
+    "release_sha256": "8043e0791ce019aede253052ad01b9ef3d89f8c92ed3fdb5361acd62b3088d57",
     "rationale": "BMMC chromatin processing, pairing construction and network or activity comparisons (Figures 2-3 and S3; Supplementary Data 3-5)."
   },
   {
@@ -535,7 +535,7 @@
     "path": "benchmarks/bmmc/scripts/activity_common.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_bmmc_ladder/scripts/b_trackA_common.py",
     "source_sha256": "abb6d8bbd91b271eb2738695cf077fc28040fd1016c49f9220f5d49da7b2ae15",
-    "release_sha256": "8b58c9794830d14f8a3dc5056e3dd310ddda04bfefea43b24405440ba44f83f7",
+    "release_sha256": "45638a32d730e94d79717be0e471badd7b9ed4f7a94af58d8080c96fc7422a83",
     "rationale": "BMMC chromatin processing, pairing construction and network or activity comparisons (Figures 2-3 and S3; Supplementary Data 3-5)."
   },
   {
@@ -570,7 +570,7 @@
     "path": "benchmarks/bmmc/scripts/census.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_bmmc_ladder/scripts/prep_00_census.py",
     "source_sha256": "c47d0b6451b88cab540c8fb13367f65e0b02d77d97d93e1e1a86eb3a4692b1c6",
-    "release_sha256": "ed5529c758a5aa802b06598bf0fbf19fe6f7e6c2d42815a0a23b92dadd580c1e",
+    "release_sha256": "94f3bebab0a243cb861e26b263a16ebbe1acac963c19bd1bb73b709be69077a7",
     "rationale": "BMMC chromatin processing, pairing construction and network or activity comparisons (Figures 2-3 and S3; Supplementary Data 3-5)."
   },
   {
@@ -746,7 +746,7 @@
     "path": "benchmarks/pbmc/scripts/activity_agreement.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_pbmc_pairing/scripts/p_08_track_a_rescore.py",
     "source_sha256": "94bf5dd143580fab9b0ebb80126ce72782bb084caf341d68d40222b764fab65a",
-    "release_sha256": "10edfd2fca1474c2ab4b3a4f8d6c0114c29ec9b80eab9d091e042e7ca7c3f2c1",
+    "release_sha256": "709cb62026978d3e33aadb2033ef83664d57f93666c6436d0c067e709266b633",
     "rationale": "PBMC pairing construction, shared chromatin processing and network or activity comparisons (Figure 2; Supplementary Data 3)."
   },
   {
@@ -767,7 +767,7 @@
     "path": "benchmarks/pbmc/scripts/network_agreement.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_pbmc_pairing/scripts/p_13_edge_rungs.py",
     "source_sha256": "173a5e09f377a755df73e1ce9defdab5513457e759986f7c3554db569453d743",
-    "release_sha256": "f7316756b72dd88f4a050df58a0223a8bcc62f844dd9fc9b22c93895017824c0",
+    "release_sha256": "92c2f15bf67924cbd2850b8d82f30c608148b8dd45cb20ed8341e3a4b3274cfc",
     "rationale": "PBMC pairing construction, shared chromatin processing and network or activity comparisons (Figure 2; Supplementary Data 3)."
   },
   {
@@ -802,7 +802,7 @@
     "path": "benchmarks/pbmc/scripts/region_sets.py",
     "copied_from": "manuscript/review/publication_refresh_20261123/code_review/recovered_cubic_sources/cubic_pbmc_pairing/scripts/region_sets.py",
     "source_sha256": "54f85f3ef0f71b0285abea30198fdee0f5bcbf97a9bd9c868c6fe116295fe01d",
-    "release_sha256": "5447081c50b19558dfb2ab5683335093f74818e8eb5441a47da2c2761a1cf336",
+    "release_sha256": "c0787f28335c1fd38570e64dcb7850365fbdc1564d5485b8b5debace4bcd1e83",
     "rationale": "Shared PBMC helper recovered from the cluster source archive; its exact version in each historical job is unverified.",
     "archive_member": "files/root01/cubic_pbmc_pairing/scripts/region_sets.py"
   },
@@ -838,7 +838,7 @@
     "path": "benchmarks/repeats/scripts/compare_replicates.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_pbmc_seedrep/scripts/s_02_compare_replicates.py",
     "source_sha256": "9864f6642a79eee6806b3756c208a083c0cc5ce8e602d7dc8a2a5a95bd00873c",
-    "release_sha256": "cc345fbb400dfe89061f9fa6bd80e5ca9da0fc88b31b41ad54416205a3e4dd2a",
+    "release_sha256": "06284b9294725d1a59add256f5b4dfd8143c32e8828ea77e976700f00747090f",
     "rationale": "Identical-input repeat analysis (Supplementary Methods S4)."
   },
   {
@@ -950,7 +950,7 @@
     "path": "paml/malignant/scripts/region_sets.py",
     "copied_from": "manuscript/analysis_code/sources/cubic_stage2_malignant/scripts/region_sets.py",
     "source_sha256": "d11f010e5b5728f5d0d228907b5adca3e9c08d99406354802f533e9a8ffb5260",
-    "release_sha256": "43d43058a7b77a27a71871221fd63def8bdf5a4a0a2a9fee4485d377a93349ff",
+    "release_sha256": "76ae2e5ffef091a65ab66004dc407932be0b1f3519986628c7228fa822bf9b81",
     "rationale": "Healthy and malignant pAML preprocessing and SCENIC+ inference with shared chromatin inputs."
   },
   {
@@ -1132,21 +1132,21 @@
     "path": "figures/main/make_fig04_consequence.R",
     "copied_from": "manuscript/review/publication_refresh_20261123/overrides/figures/journal_v3/make_fig04_consequence.R",
     "source_sha256": "80b85cff6f8aea5633e358fa13dd04be21506a97c1b68de1a819cfe6046df2fa",
-    "release_sha256": "d990ec3ce8ee54c3f9e77686839b0d158a6c137cbd3e1b0d9f2b2b4e694da7b8",
+    "release_sha256": "0bf915bb9b9bf213c424f5583934f819eb3f9b072baeae82f81e872bdee58887",
     "rationale": "Main and supplementary figure construction and plot styling."
   },
   {
     "path": "figures/main/make_fig05_module.R",
     "copied_from": "figures/journal_v3/make_fig05_module.R",
     "source_sha256": "efae943910b16c3b7dc6d9edbaf2bd90dcd54caf3e334845337fd2540918885a",
-    "release_sha256": "d724499d7bd7a91a81ecee9a530c066e0e17b155280fbab758793ec403d9f023",
+    "release_sha256": "2d67bba1a136d84323583f863727cf371740fc3ac5a9f2bdb093d3d1a2fab95f",
     "rationale": "Main and supplementary figure construction and plot styling."
   },
   {
     "path": "figures/supplementary/make_figS_reuse_native_agreement.R",
     "copied_from": "figures/journal_v3/make_figS_reuse_native_agreement.R",
     "source_sha256": "709cdbe3c12d168266ebb835d4251e253882b3f93eb39c5c24e7a3934820cd01",
-    "release_sha256": "e0f4a8bfdef716cd0e9fef9bdad5e9de94dc03825f5f68fa6be75a388e876c6a",
+    "release_sha256": "573f6abb41344bcfce42791371623e4ef3195f5bedea642a8bb850f34ffee376",
     "rationale": "Main and supplementary figure construction and plot styling."
   },
   {
@@ -1167,14 +1167,14 @@
     "path": "figures/graphical_abstract/build_graphical_abstract.py",
     "copied_from": "manuscript/graphical_abstract/v3/build_graphical_abstract.py",
     "source_sha256": "87274e7d2879fbbd657fa61761f83b21047ba75f87b75be6de85a23212bc76c6",
-    "release_sha256": "081904ea00332117a480b025f1d78bb5443508fa9f5757fea3993b227ac42bfc",
+    "release_sha256": "d87cb68eba82ebd2fdfad4ccadaffc3e7c4a6452d5b5ac9b594f5ec26dea8a45",
     "rationale": "Graphical abstract drawn with vector shapes and text."
   },
   {
     "path": "modules/scripts/module_definitions.py",
     "copied_from": "manuscript/analysis_code/sources/modules/scripts/m_00_module_definitions.py",
     "source_sha256": "ea545b9e5d648a16fe560639b941719562454f16733ccd5e3b92325077af4c0f",
-    "release_sha256": "d29e5e6416dd6d5cecf47cfebc3143bc4808b0671a231e3c54db5af7770ccde5",
+    "release_sha256": "b803763b2263a6d40369ebdb4f206d0d95f3859bfa593dae3e50ef8b28206361",
     "rationale": "T3_repair and T3_link module membership, background targets and orientations."
   },
   {
@@ -1188,14 +1188,14 @@
     "path": "adult/published/scripts/feasibility.py",
     "copied_from": "manuscript/analysis_code/sources/replication/scripts/r_00_feasibility.py",
     "source_sha256": "f2d8ede2088961edbb908e48fe572d1baf3af3db71092ae45cb6fc8b3c67689b",
-    "release_sha256": "a30b413fb98b7ffc7613b14e1d93659b5c401448c066fef70b42e5a22689b08e",
+    "release_sha256": "b162d99a032acfe603ee5ef1dcc9758cb9a25e9196d6d63d175dd5823b0025c8",
     "rationale": "Adult cohort preparation, module definitions, scoring, null comparisons and maturity-axis analyses (Figure 5; Supplementary Data 6-7)."
   },
   {
     "path": "adult/published/scripts/build_module.py",
     "copied_from": "manuscript/analysis_code/sources/replication/scripts/r_01_build_module.py",
     "source_sha256": "120d6bbc8301f9b20302f6d1a114affbcac1502cf63ef83c38f9ab1ecc63a964",
-    "release_sha256": "004e6e8f81affe0257c8a028c7a3026634a22bfb9afee23441ecd5d372ac0e54",
+    "release_sha256": "f197c7c37d52c7f2b1918c71309d96aa027290845a18cf800fe814d02c3e594f",
     "rationale": "Adult cohort preparation, module definitions, scoring, null comparisons and maturity-axis analyses (Figure 5; Supplementary Data 6-7)."
   },
   {
@@ -1216,21 +1216,21 @@
     "path": "adult/shared/test.py",
     "copied_from": "manuscript/analysis_code/sources/replication/scripts/rx_03_test.py",
     "source_sha256": "65fb4a90ede4c46818a2726f006b55e4b57983e5a4c4486b3232bd9d35f82075",
-    "release_sha256": "8a9883739f2ff1816159a931f42444de91d9ceae31308db78c5a8f19c2e8db23",
+    "release_sha256": "fd8934d895b173e2186d009599020ceffd4467972dc95c5542e72d44676f413f",
     "rationale": "Adult cohort preparation, module definitions, scoring, null comparisons and maturity-axis analyses (Figure 5; Supplementary Data 6-7)."
   },
   {
     "path": "adult/shared/robustness.py",
     "copied_from": "manuscript/analysis_code/sources/replication/scripts/rx_04_robustness.py",
     "source_sha256": "56b23c0b54725f1e6d66583c8f9416baa57109b014c0b71a4f29a242ef066051",
-    "release_sha256": "77adb8aa57942e9b78c66df85d0581a76da6eadb8b0e0411e0b93bbdd705aee0",
+    "release_sha256": "167dc93ed8eb6ad209fb5cb379086bb7e6127ca596aa82a0c387f94d1c4d36e8",
     "rationale": "Adult cohort preparation, module definitions, scoring, null comparisons and maturity-axis analyses (Figure 5; Supplementary Data 6-7)."
   },
   {
     "path": "adult/shared/axis_lambo.py",
     "copied_from": "manuscript/analysis_code/sources/replication/scripts/rx_06_axis_lambo.py",
     "source_sha256": "1ed933f31e15d2d78e71db560868f35965c91daca3759dec1aac08d97b4dd93f",
-    "release_sha256": "6266b18f78f461a2c0c1bd094b61821081088e2db2d3b5e5e558e6a66d342af6",
+    "release_sha256": "e244ebc24498a2577b82394532962d72bba6ade9fb02356b87f330df3e85a282",
     "rationale": "Adult cohort preparation, module definitions, scoring, null comparisons and maturity-axis analyses (Figure 5; Supplementary Data 6-7)."
   },
   {
@@ -1244,7 +1244,7 @@
     "path": "adult/corrected/scripts/build_module.py",
     "copied_from": "manuscript/analysis_code/sources/replication_repair/scripts/rr_01_build_module.py",
     "source_sha256": "fb584279a64237e19f1f2fe2ff3b935308066f369ed7c72181fe1e4c9c396339",
-    "release_sha256": "30b1e60adc6c3ee1c0bbbee8fdeebd035c3ec57b52d89835589858b69bfe35f9",
+    "release_sha256": "f5269d9d7b7ef6bef0eb309131e77e39f9989a165af4b45b2c0696db5ab5321d",
     "rationale": "Target and background definitions for 201 regulons, with adult AUCell, singscore and standardized-expression matrices."
   },
   {
@@ -1286,7 +1286,7 @@
     "path": "analysis/network_comparison/scripts/compare_networks.py",
     "copied_from": "manuscript/analysis_code/sources/stage2_local_analysis/scripts/s2_analysis.py",
     "source_sha256": "d4504ec1b7997fcb70123072a992ed794d3002e5c0fb3d5a166aba1665cf2d25",
-    "release_sha256": "aadb4fa72577ef679e58b97d0505214091a613adbb5bea39e3e294a2438a1d9b",
+    "release_sha256": "29640782f575dcbed1b0a2a9a6c0f8278c50bd0a43e7da31c0a053f5f46da115",
     "rationale": "Regulon catalogue and intersections required for nomination and module definitions."
   },
   {
@@ -1321,28 +1321,28 @@
     "path": "longitudinal/published/scripts/recalibrate.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_local_analysis/scripts/s3_15_recalibrate.py",
     "source_sha256": "6c7241ff60e53a27be085603a0c1847a4a0bfe1f1e015e17945af6d05095b79f",
-    "release_sha256": "20f1fad2bd95f2ca4314bccc19a555bf5758862bb8b231ecdfe2b9fea1f4ac7a",
+    "release_sha256": "b33e2fe16a4f68b53685c2fa4cb08aee6855caba35832ed6f9a3a892a38015df",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
     "path": "longitudinal/published/scripts/candidates.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_local_analysis/scripts/s3_18_candidates.py",
     "source_sha256": "d48f3779ba83ec1dbf17873c98a4d81462fc7c8b5dbcab569bb968602c78e241",
-    "release_sha256": "7f5e770ee75cd546c22aaafc8ab7162cbec808f163378be65059f9690e5f8fdf",
+    "release_sha256": "8d40744af891a7a80d6a721362b40cff132ad7a61649bc13a6748bdb74160304",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
     "path": "longitudinal/published/scripts/decomposition.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_local_analysis/scripts/s3_21_decomposition.py",
     "source_sha256": "27e009a9d350f2e5e3f7c731079ec016d99811890e8dc8dcd2dc2257ca4c03cc",
-    "release_sha256": "dbff0dd37a2a2779da2e05f1bb6ec5adea25003aa33e6bee415c77b25e48c6e5",
+    "release_sha256": "7049c3e6e8f6c533540bb2ef7ab372456d2695d4fb250a8a99a2d1e63b7808b7",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
     "path": "longitudinal/published/scripts/nomination.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_local_analysis/scripts/s3_22_nomination.py",
     "source_sha256": "55db66db0ff55c5a7b722d3f3a981d13351fca033e266ae3c7b1e3a7f22fa1ca",
-    "release_sha256": "39f36d8611baf9cd6b948f6d1b4335b004a74da3338922231bf91c88108cdd27",
+    "release_sha256": "f2636afce9794e10e8a73ba6ea72d4b83f4f13b21e30f02ccc57ca9529b68391",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
@@ -1384,28 +1384,28 @@
     "path": "longitudinal/corrected/scripts/recalibrate.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_repair_analysis/scripts_run/s3r_15_recalibrate.py",
     "source_sha256": "1a5c3e1042c38cbe2aa99b613b54fc2f37c4153d1c325e33ac7fc2f937e2b539",
-    "release_sha256": "1898761ffda45468dfa46cf95372a316ec1b973e4558826598fd67a5ff0edd68",
+    "release_sha256": "9b7430c6304b1548967d8818ca9c0e95c5c20a429916aa8a89892083f637069e",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
     "path": "longitudinal/corrected/scripts/candidates.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_repair_analysis/scripts_run/s3r_18_candidates.py",
     "source_sha256": "d48f3779ba83ec1dbf17873c98a4d81462fc7c8b5dbcab569bb968602c78e241",
-    "release_sha256": "6b6d62a9641bb5edb6b9ccc5e7c8e462b65fc2ebf1d82bddfd0b16c3ab579b10",
+    "release_sha256": "128f8d8ae26e4fbd459a67e6838b51dbfe86ed6b438cf6d174cc4444ab20102c",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
     "path": "longitudinal/corrected/scripts/decomposition.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_repair_analysis/scripts_run/s3r_21_decomposition.py",
     "source_sha256": "87ebd88e96bf5550bd1f2fc01b4e4d86a7a58d4ba574524b8ac0fe09fe01680c",
-    "release_sha256": "983e610bb1c7cf95f4bad11ae98073fbd8b2e4ea04afbc2c83e693f2511966cd",
+    "release_sha256": "89a4b8551b2ee12883ed2860940215c590dd1023e0572b1979e76c97affe1f60",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
     "path": "longitudinal/corrected/scripts/nomination.py",
     "copied_from": "manuscript/analysis_code/sources/stage3_repair_analysis/scripts_run/s3r_22_nomination.py",
     "source_sha256": "609ce080a927839a227c230f5543983762a6eaffd70323d81f7e96c773a288ee",
-    "release_sha256": "26ae2744c303525447a027f141d57df8b8c1148e60a8f4fc716599f538b49271",
+    "release_sha256": "6aab23f6fedcf1a6b8380b71fafb70d3266603cbe2d2225b62e9ac7621c55ece",
     "rationale": "Patient-cell-type pseudobulks, activity models, permutation calibration, decomposition and nomination (Figure 4; Supplementary Data 5)."
   },
   {
@@ -1433,7 +1433,7 @@
     "path": "longitudinal/healthy_published/scripts/shared_module.py",
     "copied_from": "manuscript/analysis_code/sources/stage3b_local_analysis/scripts/s3b_14_shared_module.py",
     "source_sha256": "61e20e4ebf00b30722a82ec125f925a4c67ca14485bef037aaf7b8b68a14ad52",
-    "release_sha256": "7d3ce8f5ee8328ad6fa0a96b286ceb9e48c0ab05b2893605cdb1befdc6a7ef66",
+    "release_sha256": "5613403bb059b0f30bd5781ba45fa58a9633f96ca8e2b166e3e3ca711a4483e8",
     "rationale": "Healthy-cell pseudobulks and selectivity comparisons required for published link nomination."
   },
   {
@@ -1468,28 +1468,28 @@
     "path": "figures/data/manifest.json",
     "copied_from": "figures/data/manifest.json",
     "source_sha256": "9ad07cff42009dd4f9eae6b5e7f5bd997db795a273f0aa7943f31e40cdb4ac69",
-    "release_sha256": "80c35599fbd0042b564070cacbbe60042e7e11d906134f9c9ea14fab05da872d",
+    "release_sha256": "f9d33fcaf9cc74c744214af114ba8dd534f4a96059456fd1336eef2efae252b6",
     "rationale": "Fixed figure or module input."
   },
   {
     "path": "modules/out/published_module.json",
     "copied_from": "modules/out/module_definition_T3_link.json",
     "source_sha256": "0e14629021776faf42fe8a80ddfc4fae27f551907916b583503b3fec67826081",
-    "release_sha256": "0e14629021776faf42fe8a80ddfc4fae27f551907916b583503b3fec67826081",
+    "release_sha256": "82f83d872244db288d2cacc2d04983b25c98e65ea7ade88cf35a86423113e6d2",
     "rationale": "Fixed figure or module input."
   },
   {
     "path": "modules/out/corrected_module.json",
     "copied_from": "modules/out/module_definition_T3_repair.json",
     "source_sha256": "eab2bd8410060ba4d07f5e24fa85273e68be0b4007d7914c701d3c53bfdb91eb",
-    "release_sha256": "eab2bd8410060ba4d07f5e24fa85273e68be0b4007d7914c701d3c53bfdb91eb",
+    "release_sha256": "fd31e25d3508fb2776dbbf8fbe752aa884cda004dc6050533c25279e96e2ff5c",
     "rationale": "Fixed figure or module input."
   },
   {
     "path": "modules/out/shared_module.json",
     "copied_from": "modules/out/module_definition_T4_intersection.json",
     "source_sha256": "1bf1773f1bd8417fd9bf5cc30f55279f49902e41287cab88565d341fb6277a64",
-    "release_sha256": "1bf1773f1bd8417fd9bf5cc30f55279f49902e41287cab88565d341fb6277a64",
+    "release_sha256": "16d8e7ec857ff3b52ec0a748048ec4e5eae9b6da80c7b601b750e14fff744c87",
     "rationale": "Fixed figure or module input."
   },
   {
@@ -1510,7 +1510,7 @@
     "path": "scripts/curate_supplementary.py",
     "copied_from": null,
     "source_sha256": null,
-    "release_sha256": "95816484b8c901f68234a4c2219d5f18ecee9f03807f2ad0bdf2362d3e9dd6d1",
+    "release_sha256": "7306de5bda1e85476299f9297b4aeee6329c21e0641bbab4983be097c9d5da68",
     "rationale": "Assembles the curated supplementary CSV tables from preserved outputs.",
     "origin": "Data-packaging utility added for the supplementary release; not an original analysis producer."
   },
@@ -1521,5 +1521,65 @@
     "release_sha256": "2d31bc86187e22ae75f3c843b76ac04c8628b46a655c585d3f77cbcd9f698c7a",
     "rationale": "Stages preserved outputs at the paths expected by the analysis and figure scripts.",
     "origin": "Data-packaging utility added for the supplementary release; not an original analysis producer."
+  },
+  {
+    "path": "figures/supplementary/make_figS_lmm_diagnostics.R",
+    "copied_from": "manuscript/review/publication_refresh_20261123/overrides/figures/journal_v3/make_fig04_consequence.R",
+    "source_sha256": "80b85cff6f8aea5633e358fa13dd04be21506a97c1b68de1a819cfe6046df2fa",
+    "release_sha256": "ccbe33f0e7bcc3acecc94f2567d0c757048e665eb7b8bd23b72ef4cc059f31cf",
+    "rationale": "Former Figure 4D/E preserved as an unnumbered supplementary LMM diagnostic draft."
+  },
+  {
+    "path": "data/reference/nomination_order.csv",
+    "release_sha256": "af7aed3b32e2e15482d1dd8b8573016fc7f10735133a5cfb769d5da44976f925",
+    "generated_from": [
+      "source data/outputs/longitudinal/published/out/nomination_funnel.csv",
+      "source data/outputs/longitudinal/corrected/out/nomination_funnel.csv"
+    ],
+    "rationale": "Preserve the released candidate ordering without K562 input dependencies."
+  },
+  {
+    "path": "provenance/nomination_order.json",
+    "release_sha256": "e68cb8eb87a03f748f6b65c524f2d71e1aa70c1bd974ea63e161ca06116b7e8e",
+    "generated_from": [
+      "source data/outputs/longitudinal/published/out/nomination_funnel.csv",
+      "source data/outputs/longitudinal/corrected/out/nomination_funnel.csv"
+    ],
+    "rationale": "Preserve the released candidate ordering without K562 input dependencies."
+  },
+  {
+    "path": ".gitignore",
+    "release_sha256": "1c54d2af9d086687540ab34d9ade544e482c9d4d64d65f744de40507d8badee1",
+    "rationale": "Repository documentation and source-output mapping."
+  },
+  {
+    "path": "data/README.md",
+    "release_sha256": "e1258d0470052ee8abbe8ebd68eb98ea942f9367e148071beef45e931860cff9",
+    "rationale": "Repository documentation and source-output mapping."
+  },
+  {
+    "path": "figures/README.md",
+    "release_sha256": "5af545d756903574aee5902865fccd70d2f484df7c551ea6289f7f231e17b9d9",
+    "rationale": "Repository documentation and source-output mapping."
+  },
+  {
+    "path": "provenance/source_output_producers.json",
+    "release_sha256": "6643cfd59dbc9a397e6c9c37aa49da18a4498217b9f5fc8530397a42f3a78252",
+    "rationale": "Repository documentation and source-output mapping."
+  },
+  {
+    "path": "README.md",
+    "release_sha256": "34e57fb9c3e038f9c98fade03a4167bfdf7a72a297d103d7e70c436ed61db1de",
+    "rationale": "Repository documentation and source-output mapping."
+  },
+  {
+    "path": "RELEASE_CHANGES.md",
+    "release_sha256": "67d9bd0e538ea4ff6fff09a9d9ad6aa6d0208b7bc2c47a1ff775974fe2d483ef",
+    "rationale": "Repository documentation and source-output mapping."
+  },
+  {
+    "path": "RUNNING_ANALYSES.md",
+    "release_sha256": "03b5e386cde8d85595f149cbde53f817229d0e44bb5eb4e477b48727fdca44f2",
+    "rationale": "Repository documentation and source-output mapping."
   }
 ]

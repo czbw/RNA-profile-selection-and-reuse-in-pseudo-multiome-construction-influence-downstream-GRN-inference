@@ -307,7 +307,7 @@ def main():
     ref_csv = pd.read_csv(OUT / "f1_celltype_agreement_allshared.csv")
     ref_csv = ref_csv[ref_csv.level == "regulon"]
 
-    result = {"status": "DESCRIPTIVE / EXPLORATORY", "seed": SEED, "draws": args.draws,
+    result = {"status": "Size- and expression-matched random-gene-set activity controls", "seed": SEED, "draws": args.draws,
               "auc_threshold": AUC_THRESHOLD, "n_expression_bins": N_EXPR_BINS,
               "gates": {}, "stages": {},
               "versions": {"numpy": np.__version__, "pandas": pd.__version__,

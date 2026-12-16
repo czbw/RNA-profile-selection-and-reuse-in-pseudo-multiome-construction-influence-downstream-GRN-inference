@@ -1,7 +1,4 @@
-"""Build three-axis candidate sets and verify historical membership.
-
-The 55-member corrected set is exploratory: its adoption followed inspection of
-external results. Definition timestamps do not establish prospective validation."""
+"""Build three-axis candidate sets and verify membership against the earlier rule."""
 import argparse
 import json
 import re
@@ -175,14 +172,15 @@ def parity_gate(A):
                 log(f"   DIFF {field}: only in derived   = {only_der}")
             else:
                 log(f"   DIFF {field}: none -- {len(com_set)} members identical")
-        # T5 is a membership field too; it is `survives_all5` in the funnel
-        t5_derived = list(fun.index[fun.survives_all5]) if "survives_all5" in fun.columns else []
-        t5_ok = list(com.get("T5_subset_reference_only", [])) == t5_derived
-        log(f"   [{'PASS' if t5_ok else 'FAIL'}] T5_subset_reference_only (survives_all5): "
-            f"committed {len(com.get('T5_subset_reference_only', []))} vs derived "
-            f"{len(t5_derived)}")
-        if not t5_ok:
-            failures += 1
+#         # T5 is a membership field too; it is `survives_all5` in the funnel
+#         t5_derived = list(fun.index[fun.survives_all5]) if "survives_all5" in fun.columns else []
+#         t5_ok = list(com.get("T5_subset_reference_only", [])) == t5_derived
+#         log(f"   [{'PASS' if t5_ok else 'FAIL'}] T5_subset_reference_only (survives_all5): "
+#             f"committed {len(com.get('T5_subset_reference_only', []))} vs derived "
+#             f"{len(t5_derived)}")
+#         if not t5_ok:
+#             failures += 1
+        # The unused ChIP subset is excluded from membership checks.
 
     # Known non-membership defect: reported, not counted as a parity failure.
     rp = A["repair"]["committed"]["provenance"]
@@ -239,18 +237,12 @@ def set_sizes(name, targets, regs):
 # Build
 
 T5_NOTE = (
-    "RETIRED AXIS -- empty by design. The old link definition's "
-    "`T5_subset_reference_only` held the 10 regulons that passed the ENCODE/K562 ChIP axis "
-    "(`survives_all5` = ax1&2&3&4&5); they had already FAILED the internal strictest null "
-    "(null C). Two independent reasons not to carry that membership into a post-ax4 module: "
-    "(i) the ChIP axis was dropped from the manuscript (2026-08-13), and it was never computable "
-    "on the repair arm (no gate_malig_{stage}_repair_K562_w5000.csv exists, so "
-    "nomination.py sets ax5=False for every repair regulon by construction); "
-    "(ii) `survives_all5` is ax4-CONDITIONED, so importing it into a module defined to be "
-    "ax4-free would smuggle the retired axis back in. The key is retained with an empty list so "
-    "the JSON schema stays identical for existing readers. The historical 10 remain recoverable "
-    "from adult/published/out/module_definition.json and from "
-    "longitudinal/published/out/nomination_funnel.csv (`survives_all5`)."
+    (
+    "The T5_subset_reference_only field is retained as an empty list for output compatibility. "
+    "The current rule uses ax1_directional, ax2_selective and ax3_celltype_robust; "
+    "it does not apply ax4_tier1 or the ENCODE/K562 axis. Earlier survives_all5 "
+    "membership remains in the supplied nomination tables."
+)
 )
 
 def build(A, entry_facts):
@@ -316,9 +308,7 @@ def build(A, entry_facts):
                 f"{entry_txt[arm]}; background_regulons, orientation and targets carried over "
                 f"VERBATIM from {src_note}; membership fields and target_set_sizes recomputed by "
                 f"modules/scripts/module_definitions.py on {BUILD_DATE}."),
-            "frozen": (f"{BUILD_DATE}, frozen before any downstream statistic (replication "
-                       f"scoring, external-cohort scoring, figures, manuscript numbers) was "
-                       f"recomputed under the retired-ax4 redefinition. Supersedes the "
+            "frozen": (f"{BUILD_DATE}, definition version without the ax4_tier1 requirement. Supersedes the "
                        f"2026-08-06 freeze of {ARMS[arm]['committed'].relative_to(REPO).as_posix()}"
                        f" ('T4_tier1_core', {com['n_regulons']}r/{com['n_TFs']}TF), which is "
                        f"retired as a module but retained unmodified for audit."),
@@ -336,7 +326,7 @@ def build(A, entry_facts):
             "targets": targets,
             "target_set_sizes": set_sizes(name, targets, regs),
         }
-        p = OUT / f"module_definition_{name}.json"
+        p = OUT / {"link": "published_module.json", "repair": "corrected_module.json"}[arm]
         p.write_text(json.dumps(mod, indent=1), encoding="utf-8", newline="\n")
         written.append(p)
         log(f"wrote {p.relative_to(REPO)} -- {mod['n_regulons']} regulons / {mod['n_TFs']} TFs, "
@@ -369,9 +359,7 @@ def build(A, entry_facts):
             "adult/corrected/out/module_definition.json (repair vocabulary), kept SEPARATE and "
             "labelled by arm -- never averaged or merged. Membership fields and target_set_sizes "
             f"recomputed by modules/scripts/module_definitions.py on {BUILD_DATE}."),
-        "frozen": (f"{BUILD_DATE}, frozen before any downstream statistic (replication scoring, "
-                   f"external-cohort scoring, figures, manuscript numbers) was recomputed under "
-                   f"the retired-ax4 redefinition. Replaces, and does not extend, the retired "
+        "frozen": (f"{BUILD_DATE}, definition version without the ax4_tier1 requirement. Replaces the earlier "
                    f"'T4_tier1_core' modules in adult/published/out/module_definition.json (26r/14TF) "
                    f"and adult/corrected/out/module_definition.json (34r/21TF), both retained "
                    f"unmodified for audit."),

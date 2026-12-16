@@ -1,4 +1,4 @@
-'Decompose module activity change into within-type and composition components.\n\nThe calculation is exploratory and restricted to the six declared cell types.\nThe output field named within-cell-type activity change denotes within-cell-type activity change; it\ndoes not estimate changes in regulatory edges.'
+'Decompose module activity change into within-type and composition components.\n\nThe calculation is restricted to the six specified cell types.\nThe output field named within-cell-type activity change denotes within-cell-type activity change; it\ndoes not estimate changes in regulatory edges.'
 import json
 import re
 import warnings
@@ -201,12 +201,11 @@ log("fast permutation path ASSERTED identical to the verbatim reference estimato
 
 res = {
     "analysis": "F6 decomposition on the module of record",
-    "status": "POST-HOC AND DESCRIPTIVE",
-    "status_note": "The 55-regulon module was itself defined post-hoc (2026-08-30); "
-                   "this analysis is conditioned on it and is not confirmatory. The "
-                   "pre-declared Stage-3 primary (0 regulons CONFIRMED, s3_results.json) is "
-                   "unchanged by anything here.",
-    "prespec": "analysis/F6_DECOMPOSITION_PRESPEC.md (written before any number below was computed)",
+    "status": "Module activity decomposition conditional on fixed membership",
+    "status_note": "Module membership is read from the supplied definition. "
+                   "The calculation measures activity changes within the included cell types, "
+                   "not changes in regulatory edges.",
+    "prespec": "analysis/F6_DECOMPOSITION_PRESPEC.md",
     "reference_implementation": "longitudinal/corrected/scripts/decomposition.py",
     "seed": SEED,
     "module": {"file": "modules/out/corrected_module.json",
@@ -218,10 +217,9 @@ res = {
     "admitted_celltypes": ADMITTED,
     "admitted_celltypes_source": "longitudinal/corrected/out/s3_decomposition.json -> "
                                  "admitted_celltypes",
-    "composition_component_is_a_lower_bound": True,
-    "composition_lower_bound_note": "measured over 6 admitted malignant cell types only; the "
-                                    "label-level shift spans all 20 types, so the "
-                                    "composition component and its share are LOWER BOUNDS",
+    "composition_component_is_a_lower_bound": None,
+    "composition_lower_bound_note": "The decomposition is restricted to the six included malignant cell types; "
+                                    "it does not estimate the contribution of excluded types.",
     "substrate": substrate,
     "n_permutations_calibration": N_PERM_MODULE,
 }

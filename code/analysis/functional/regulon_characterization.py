@@ -82,8 +82,9 @@ for r in sorted(set(CORE34) | set(LMM26)):
             "in_repair_universe201": True,
             "ax1_directional": bool(f.ax1_directional), "ax2_selective": bool(f.ax2_selective),
             "ax3_celltype_robust": bool(f.ax3_celltype_robust), "ax4_tier1": bool(f.ax4_tier1),
-            "ax5_chip": "UNAVAILABLE BY CONSTRUCTION (ChIP gate computed against the PUBLISHED "
-                        "network's targets; axis dropped)",
+#             "ax5_chip": "UNAVAILABLE BY CONSTRUCTION (ChIP gate computed against the PUBLISHED "
+#                         "network's targets; axis dropped)",
+
             "n_axes_passed_of_4": int(bool(f.ax1_directional) + bool(f.ax2_selective)
                                       + bool(f.ax3_celltype_robust) + bool(f.ax4_tier1)),
             "tier_imported_from_published_catalogue": f.tier,
@@ -171,7 +172,7 @@ res = {
                                  "verdict": ("the analysis protocol statement is INCOMPLETE: "
                                              + ", ".join(ALL4_CORE) + " both survive in all four "
                                              "sign modes within the corrected core")},
-    "ax5_status": "UNAVAILABLE BY CONSTRUCTION - not a failure",
+#     "ax5_status": "UNAVAILABLE BY CONSTRUCTION - not a failure",
     "module_level_artifacts_search": {
         "files_containing_null_C_or_primary_LOPO_or_selectivity_DiD": modules_named,
     },

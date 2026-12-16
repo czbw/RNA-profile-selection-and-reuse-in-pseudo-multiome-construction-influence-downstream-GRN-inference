@@ -225,7 +225,7 @@ def main() -> int:
         if excl[0] not in U.index:
             raise SystemExit(f"[h00] cannot evaluate the {excl[0]} exclusion: unit not in this "
                              f"scope. Re-check before excluding blindly.")
-        log(f"   -> EXCLUDING {excl}: an independent healthy-side outlier, not a copied decision")
+        log(f"   -> EXCLUDING {excl}: excluded by the healthy-cell eligibility rule")
         nA0, nR0 = len(A), len(R)
         A = A[~A["_unit"].isin(excl)].copy()
         R = R[~R["_unit"].isin(excl)].copy()

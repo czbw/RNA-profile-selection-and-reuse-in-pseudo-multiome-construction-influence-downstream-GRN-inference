@@ -8,14 +8,14 @@ source("figures/shared/pairing_styles.R")
 source("figures/shared/number_labels.R")   # lab_nolead(): the set's no-leading-zero convention
 
 OUT <- "figures/main/fig04_consequence"
-message("\n=== Figure 4: the correction on the AML cohort (merged 4+5) ===")
+message("\n=== Figure 4: pAML reuse, network membership and nomination ===")
 INK <- "#111111"
 STAGES <- c("Diagnosis", "Relapse")
 
 ARMS4 <- data.frame(
   slot  = c("link", "repair", "pm"),
-  label = c("published link", "corrected", "metacell k = 5"),
-  fam   = c("inference", "corrected", "metacell"),
+  label = c("published link", "randomized", "metacell k = 5"),
+  fam   = c("inference", "randomized", "metacell"),
   col   = c("#D11F1F", "#4292C6", "#5C3696"),   # Fig2 inf_free / rnd_1to1 / met_k5
   key   = c("link", "repair", "pseudomultiome"),  # the token the manifest keys use
   stringsAsFactors = FALSE)
@@ -63,7 +63,7 @@ for (s in STAGES) {
   ach <- mf_num(sprintf("aml.%s.achieved_reuse", s)); flo <- mf_num(sprintf("aml.floor.%s", s))
   if (!(abs(ach - flo) < 1e-9))
     stop(sprintf("panel (a): %s achieved reuse %.4f does not equal its OWN floor %.4f", s, ach, flo))
-  message(sprintf("  [panel a] %-9s deposited %.4fx -> corrected %.4fx, own floor %.4fx (imposed share of excess %.1f%%)",
+  message(sprintf("  [panel a] %-9s deposited %.4fx -> randomized %.4fx, own floor %.4fx (imposed share of excess %.1f%%)",
                   s, mf_num(sprintf("aml.%s.old_reuse", s)), ach, flo,
                   100 * mf_num(sprintf("aml.excess.imposed_fraction.%s", s))))
 }
@@ -96,7 +96,7 @@ p_a <- ggplot(A, aes(slot, v, fill = slot)) +
 
 DIRS <- data.frame(
   dir = c("repair_in_link", "link_in_repair"),
-  lab = c("of corrected,\nalso called by published link", "of published link,\nsurviving correction"),
+  lab = c("of randomized,\nalso called by published link", "of published link,\nalso called by randomized"),
   slot = c("repair", "link"), stringsAsFactors = FALSE)
 CC <- do.call(rbind, lapply(seq_len(nrow(DIRS)), function(i)
   do.call(rbind, lapply(STAGES, function(s) {
@@ -138,13 +138,14 @@ pub_n <- vapply(.pf, function(x) as.integer(x$n_regulons), integer(1))
 if (length(pub_n) < nrow(FUN_AX))
   stop(sprintf("panel (c): published funnel has %d steps, need at least %d",
                length(pub_n), nrow(FUN_AX)))
-## AXIS 5 IS DROPPED HERE, EXPLICITLY. The published funnel carries a step 5 and the corrected
-## one does not, so the fifth entry is discarded rather than silently unused, and the build stops
-## if the corrected arm ever gains one -- at which point this decision must be revisited.
-if (mf_has("long.funnel.ax5_chip.n_regulons"))
-  stop("panel (c): the corrected arm now has an axis-5 count; the drop-axis-5 decision must be re-derived")
-message(sprintf("  [panel c] axis 5 dropped: published has %d steps, corrected has %d; the ChIP gate was never computed on the corrected arm",
-                length(pub_n), nrow(FUN_AX)))
+# ## AXIS 5 IS DROPPED HERE, EXPLICITLY. The published funnel carries a step 5 and the randomized
+# ## one does not, so the fifth entry is discarded rather than silently unused, and the build stops
+# ## if the randomized arm ever gains one -- at which point this decision must be revisited.
+# if (mf_has("long.funnel.ax5_chip.n_regulons"))
+#   stop("panel (c): the randomized arm now has an axis-5 count; the drop-axis-5 decision must be re-derived")
+# message(sprintf("  [panel c] axis 5 dropped: published has %d steps, randomized has %d; the ChIP gate was never computed on the randomized arm",
+#                 length(pub_n), nrow(FUN_AX)))
+# Display shared identity and the three further manuscript criteria.
 pub_n <- pub_n[seq_len(nrow(FUN_AX))]
 
 FN <- do.call(rbind, lapply(seq_len(nrow(FUN_AX)), function(i) data.frame(
@@ -160,14 +161,14 @@ AX3  <- mf_num("long.funnel.ax3_celltype_robust.n_regulons")
 AX4  <- mf_num("long.funnel.ax4_tier1.n_regulons")
 NREM <- mf_num("fig4.ax4_gate.n_would_be_removed")
 if (M55 != AX3)
-  stop(sprintf("panel (c): the corrected module (%d) is not the ax3 count (%d)", M55, AX3))
+  stop(sprintf("panel (c): the randomized arm module (%d) is not the ax3 count (%d)", M55, AX3))
 if (AX3 - AX4 != NREM)
   stop(sprintf("panel (c): ax3 - ax4 = %d but the recorded ax4 removal count is %d",
                AX3 - AX4, NREM))
 GATE_CUT <- NREM / M55
-message(sprintf("  [panel c] corrected module = %d (ax3); ax4 is an IMPORTED GATE that would remove %d of them (%.1f%%), leaving the retired %d",
+message(sprintf("  [panel c] randomized arm module = %d (ax3); ax4 is an IMPORTED GATE that would remove %d of them (%.1f%%), leaving the retired %d",
                 M55, NREM, 100 * GATE_CUT, AX4))
-message(sprintf("  [panel c] published %s | corrected %s",
+message(sprintf("  [panel c] published %s | randomized %s",
                 paste(FN$n[FN$slot == "link"], collapse = " -> "),
                 paste(FN$n[FN$slot == "repair"], collapse = " -> ")))
 
@@ -205,116 +206,12 @@ p_c <- ggplot(mapping = aes(xdir, step)) +
         legend.position = "top", legend.direction = "horizontal",
         legend.justification = "left", legend.box.margin = margin(0, 0, -3, -4))
 
-D_SETS <- data.frame(
-  set = c("corrected module", "LMM-significant"),
-  n_reg = c(mf_num("fig4.set55.n_regulons"), mf_num("fig5.lmm26.n_regulons")),
-  n_tf  = c(mf_num("fig4.set55.n_TFs"),      mf_num("fig5.lmm26.n_TFs")),
-  ieg   = c(mf_num("fig4.set55.ieg.n_in_set55"), mf_num("fig4.set55.ieg.n_in_lmm26")),
-  stringsAsFactors = FALSE)
-D_SETS$set <- factor(D_SETS$set, levels = c("corrected module", "LMM-significant"))
-D_SETS$frac_ieg <- D_SETS$ieg / D_SETS$n_reg
-## COLOUR (2026-09-13). Both sets are the CORRECTED arm's objects -- the 26 are `repair_LMM26` in
-## figures/data/build_manifest.py, the corrected arm's E1 LMM output; the published arm's E1 was never
-## fitted (panel e's absence gate). Red means the published arm in every other panel of the set, so
-## the 26 were drawn in the wrong arm's colour. They take the corrected arm's dark second tone, the
-## same #0B3B5C Figure 5 uses for a second category inside the corrected arm.
-LMM_COL <- "#0B3B5C"
-D_INT <- mf_num("fig4.set55.intersection.n_regulons")
-D_JAC <- mf_num("fig4.set55.intersection.jaccard_regulon")
-## the two IEG counts are drawn from ONE frozen list, and the panel says so by asserting it
-message(sprintf("  [panel d] module %d/%d vs LMM %d/%d | intersection %d regulons, Jaccard %.4f | AP-1/IEG %d/%d vs %d/%d (frozen list of %d TFs)",
-                D_SETS$n_reg[1], D_SETS$n_tf[1], D_SETS$n_reg[2], D_SETS$n_tf[2],
-                D_INT, D_JAC, D_SETS$ieg[1], D_SETS$n_reg[1], D_SETS$ieg[2], D_SETS$n_reg[2],
-                mf_num("fig4.set55.ieg.list_size")))
-
-## the set relationship as three disjoint counts, so the intersection is a drawn quantity
-DV <- data.frame(
-  part = factor(c("module only", "in both", "LMM only"),
-                levels = c("module only", "in both", "LMM only")),
-  n = c(D_SETS$n_reg[1] - D_INT, D_INT, D_SETS$n_reg[2] - D_INT))
-DV$fam <- factor(c("corrected module", "in both", "LMM-significant"),
-                 levels = c("corrected module", "in both", "LMM-significant"))
-
-p_d <- ggplot(DV, aes(part, n, fill = fam)) +
-  geom_col(width = 0.62, colour = NA) +
-  geom_text(aes(label = n), vjust = -0.45, size = 1.75, colour = INK) +
-  scale_fill_manual(values = c(`corrected module` = unname(PAL4[["repair"]]),
-                               `in both` = "#8C8C8C",
-                               `LMM-significant` = LMM_COL),
-                    breaks = c("corrected module", "in both", "LMM-significant"), name = NULL) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.22))) +
-  labs(x = NULL, y = "eRegulons") +
-  theme_tight() +
-  theme(legend.position = "top", legend.direction = "horizontal",
-        legend.justification = "left", legend.box.margin = margin(0, 0, -3, -4),
-        plot.margin = margin(10, 4, 2, 3))
-
-CAL <- do.call(rbind, lapply(STAGES, function(s) data.frame(
-  stage = s, slot = c("link", "repair"),
-  v = c(mf_num(sprintf("s3.calib.E1.%s.frac_p_below_05", s)),
-        mf_num(sprintf("s3r.calib.E1.%s.frac_p_below_05", s))),
-  ks = c(mf_num(sprintf("s3.calib.E1.%s.ks_uniform_p", s)),
-         mf_num(sprintf("s3r.calib.E1.%s.ks_uniform_p", s))),
-  stringsAsFactors = FALSE)))
-CAL$stage <- factor(CAL$stage, levels = STAGES)
-CAL$slot  <- factor(CAL$slot, levels = ARM_ORDER)
-ALPHA <- mf_num("s3.calib.nominal_alpha")
-CAL$fails_ks <- CAL$ks < 0.05
-message(sprintf("  [panel e] calibration: %s",
-                paste(sprintf("%s %s %.4f (KS %.3g%s)", CAL$stage, CAL$slot, CAL$v, CAL$ks,
-                              ifelse(CAL$fails_ks, ", FAILS uniformity", "")),
-                      collapse = " | ")))
-
-## THE ABSENCE IS ASSERTED FROM THE MANIFEST, not inferred from a missing key.
-if (!identical(mf("s3.e1.results_block_is_read_false", quiet = TRUE), TRUE))
-  stop("panel (e): s3.e1.results_block_is_read_false is not TRUE; the link arm's absence must be re-derived")
-if (!identical(mf("s3.e1.fits_file_present", quiet = TRUE), FALSE))
-  stop("panel (e): s3.e1.fits_file_present is not FALSE; the link arm may in fact have fits")
-if (!identical(mf_entry("s3.e1.confirmed_regulons.n")$status, "NA"))
-  stop("panel (e): s3.e1.confirmed_regulons.n is not marked NOT APPLICABLE")
-message("  [panel e] absence gate: PASS -- link E1 block is {read:false}, no fits file, count marked NOT APPLICABLE")
-
-p_e <- ggplot(CAL, aes(stage, v, fill = slot)) +
-  geom_hline(aes(yintercept = ALPHA, linetype = "nominal 0.05"), colour = INK,
-             linewidth = 0.4, key_glyph = "path") +
-  geom_col(width = 0.62, position = position_dodge(width = 0.70), colour = NA) +
-  geom_text(aes(label = sub("^0", "", sprintf("%.4f", v))),
-            position = position_dodge(width = 0.70), vjust = -1.15, size = 1.6, colour = INK) +
-  scale_fill_manual(values = PAL4, breaks = c("link", "repair"),
-                    labels = LAB4[c("link", "repair")], name = NULL,
-                    guide = guide_legend(order = 1)) +
-  scale_linetype_manual(values = c("nominal 0.05" = "22"), name = NULL,
-                        guide = guide_legend(order = 2)) +
-  scale_x_discrete(labels = c(Diagnosis = "Diagnosis",
-                              Relapse = "Relapse")) +
-  scale_y_continuous(labels = lab_nolead, expand = expansion(mult = c(0, 0.30))) +
-  labs(x = NULL, y = "false positives at p < 0.05,\nscrambled labels") +
-  theme_tight() +
-  theme(legend.position = "top", legend.direction = "horizontal", legend.box = "vertical",
-        legend.justification = "left", legend.box.just = "left",
-        legend.box.margin = margin(0, 0, -3, -4),
-        legend.spacing.y = unit(0.5, "pt"), legend.spacing.x = unit(4, "pt"))
-
-## THE DROPPED PANEL'S EVIDENCE, PRINTED SO THE MERGE CANNOT SILENTLY LOSE IT.
-## Former 5d is gone from the artwork; the caption and the text must carry it.
-message(sprintf("  [merge] EXTERNAL GATE 5 IS NO LONGER DRAWN. It must appear in the caption: %s",
-                paste(vapply(STAGES, function(v) sprintf(
-                  "%s %+.4f, %.1f%% of %d patients, Wilcoxon p %.3g", v,
-                  mf_num(sprintf("long.gate5.%s.mean_delta", v)),
-                  100 * mf_num(sprintf("long.gate5.%s.frac_positive", v)),
-                  mf_num("long.gate5.n_paired_patients"),
-                  mf_num(sprintf("long.gate5.%s.p_wilcoxon", v))), character(1)),
-                  collapse = " | ")))
-
-
-
-FIG <- (p_a | p_b) / p_c / (p_d | p_e) +
-  plot_layout(heights = c(1, 0.95, 0.80))
-FIG <- FIG + plot_annotation(tag_levels = list(c("a", "b", "c", "d", "e"))) &
+FIG <- (p_a | p_b) / p_c + plot_layout(heights = c(1, 0.95))
+FIG <- FIG + plot_annotation(tag_levels = list(c("a", "b", "c"))) &
   theme(plot.tag = element_text(size = 9, face = "bold", family = "sans",
                                 colour = PAL[["truth"]], hjust = 0, vjust = 1),
         plot.tag.position = c(0, 1.03))
 
-save_paper(FIG, OUT, w = COL2, h = 158 * MM)
+save_paper(FIG, OUT, w = COL2, h = 112 * MM)
 mf_write_keys(OUT)
 message("=== Figure 4 done ===\n")

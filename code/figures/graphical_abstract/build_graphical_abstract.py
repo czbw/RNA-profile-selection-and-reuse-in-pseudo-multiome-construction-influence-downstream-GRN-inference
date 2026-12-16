@@ -123,11 +123,11 @@ def size_network(cx,cy,color,dense=False):
 text(750,94,'Longitudinal pediatric AML',12,MUTED,False,'center')
 text(682,116,'Published link',12,RED,True,'center')
 text(682,133,'Inferred / high reuse',12,MUTED,False,'center')
-text(824,116,'Corrected',12,DEEPBLUE,True,'center')
-text(824,133,'Random / low reuse',12,MUTED,False,'center')
+text(824,116,'Randomized',12,DEEPBLUE,True,'center')
+text(824,133,'Reuse-minimized',12,MUTED,False,'center')
 size_network(682,174,RED,True)
 size_network(824,174,DEEPBLUE,False)
-# Arrow begins only at the corrected construction.
+# Arrow begins only at the reuse-minimized, randomized arm.
 line(824,205,824,216,DEEPBLUE,1.25)
 line(824,216,750,216,DEEPBLUE,1.25)
 arrow(750,216,750,226,DEEPBLUE)
@@ -168,7 +168,7 @@ c.showPage();c.save()
 esc=html.escape
 svg=[f'<svg xmlns="http://www.w3.org/2000/svg" width="12.5in" height="5in" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc">',
 '<title id="title">RNA reuse shapes inferred networks and relapse-associated candidates</title>',
-'<desc id="desc">Three panels show pairing sensitivity in pediatric AML, controlled same-cell benchmarks, and longitudinal application. RNA is always represented by circles on the left and ATAC by squares on the right. The middle panel compares two partner choices without reuse, then one-to-one pairing with a construction assigning one RNA profile to three ATAC profiles. Unused eligible RNA profiles remain visible as pale circles. The published link network is larger and denser than the corrected network; these are qualitative schematics. An arrow from the corrected network leads to 55 relapse-associated candidate regulons. Text below the candidates states that module activity changes are directionally concordant in adult AML; this does not imply concordance of every individual regulon. Native-pairing references are computational, not experimentally validated networks.</desc>',
+'<desc id="desc">Three panels show pairing sensitivity in pediatric AML, controlled same-cell benchmarks, and longitudinal application. RNA is always represented by circles on the left and ATAC by squares on the right. The middle panel compares two partner choices without reuse, then one-to-one pairing with a construction assigning one RNA profile to three ATAC profiles. Unused eligible RNA profiles remain visible as pale circles. The published link network is larger and denser than the reuse-minimized, randomized network; these are qualitative schematics. An arrow from the reuse-minimized, randomized network leads to 55 relapse-associated candidate regulons. Text below the candidates states that module activity changes are directionally concordant in adult AML; this does not imply concordance of every individual regulon. Native-pairing references are computational, not experimentally validated networks.</desc>',
 f'<rect width="{W}" height="{H}" fill="white"/>']
 for o in scene:
     k=o['kind']

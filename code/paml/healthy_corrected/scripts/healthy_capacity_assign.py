@@ -172,7 +172,7 @@ def main() -> int:
         log(f"{stage}:   {n_below_gate:,} cells were below the original {CONF_GATE} confidence "
             f"gate and are now ADMITTED (the placeholder is not behaviour-neutral here)")
 
-    # Outputs are scope-tagged so a three-stage exploratory run does not overwrite the two-stage
+    # Outputs are scope-tagged so a three-stage run does not overwrite the two-stage
     # outputs. The per-stage cell_data files are keyed by stage and need no suffix.
     sfx = ".withRemission" if a.include_remission else ""
     pd.DataFrame(per_stratum).to_csv(outdir / f"h01_per_stratum{sfx}.csv", index=False)

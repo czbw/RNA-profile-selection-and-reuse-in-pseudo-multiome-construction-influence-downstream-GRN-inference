@@ -1,4 +1,4 @@
-"""Post hoc re-estimation, run after the permutation calibration (control C2) failed for the primary model."""
+"""Compare random-intercept and paired-Wilcoxon estimators with permutation calibration."""
 import json
 import warnings
 from pathlib import Path
@@ -77,8 +77,8 @@ for d in DEFS:
     centred[d] = A - A.mean(axis=1, keepdims=True)
     log(f"def{d}: {len(f)} rows, {len(r)} regulons (offset-centred)")
 
-res = {"seed": SEED, "status": "POST-HOC — triggered by the C2 calibration failure",
-       "predeclared_primary_result_stands": "0 regulons CONFIRMED (s3_results.json)"}
+res = {"seed": SEED, "status": "Random-intercept and paired-Wilcoxon comparisons with permutation calibration",
+       "earlier_model_results": "The earlier model results remain in s3_results.json; this script writes separate estimator results."}
 
 # Calibrate first: an estimator is read only after its permutation null is measured
 

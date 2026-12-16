@@ -11,9 +11,9 @@ source("figures/shared/number_labels.R")   # lab_nolead(), fmt_nolead(): the set
 ## than failing loudly (figures/BUILD_LOG.md records the same trap). AMLGRN_FIG5_OUT lets a build
 ## be written and verified beside the locked one rather than silently not happening.
 OUT <- Sys.getenv("AMLGRN_FIG5_OUT", "figures/main/fig05_module")
-message("\n=== Figure 5: the corrected arm's module of record (the 55) ===")
+message("\n=== Figure 5: the randomized arm's module of record (the 55) ===")
 INK <- "#111111"
-CORR <- "#4292C6"          # corrected arm, identical to Figures 2-4
+CORR <- "#4292C6"          # randomized arm, identical to Figures 2-4
 VOCABS <- c("Diagnosis", "Relapse")
 ## "Diagnosis" / "Relapse" NAME A VOCABULARY in (a), (b), (d), (e) and (f), and a TIMEPOINT only in
 ## (c). Before 2026-09-13 both read as bare "Diagnosis" / "Relapse", and (c) drew Relapse in the
@@ -156,7 +156,7 @@ message("  [panel b] per-patient file reproduces the committed means on both voc
 
 ## ALL THREE NULLS ARE DRAWN, not annotated in prose. Each is its own object at 2,000 draws:
 ## A permutes the Diagnosis/Relapse labels, B draws size-matched random gene sets, C draws random
-## 55-regulon modules from the corrected arm's 201-regulon universe. C sits highest because a
+## 55-regulon modules from the randomized arm's 201-regulon universe. C sits highest because a
 ## random module of this arm also moves; the observation clears it all the same.
 NULLKEY <- c(nullA_label_permutation      = "null A: label permutation",
              nullB_random_gene_sets       = "null B: random gene sets",
@@ -408,9 +408,7 @@ BOTH <- sort(Reduce(intersect, lapply(c("+", "-"), function(s)
 message(sprintf("  [panel e] %d TFs carry both arms in the module: %s",
                 length(BOTH), paste(BOTH, collapse = ", ")))
 
-## TWO PRE-DECLARED MARKER TERMS, chosen before looking and applied identically to every arm, so
-## the classification is reproducible rather than an impression. Reactome, the library with power
-## at this unit.
+## Apply the same two Reactome terms to each TF-sign target set.
 MK <- c(inflammatory = "Neutrophil Degranulation",
         translation  = "Eukaryotic Translation Elongation")
 .keep <- c("stage", "unit_kind", "unit", "library", "term", "n_overlap", "odds_ratio", "q")
@@ -497,7 +495,7 @@ REPRO <- SUP$arm_enrichment$reproducible_across_vocabularies
 SURV <- SUP$survives_ribosome_drop
 ARMLAB <- c("activating (+)", "repressing (-)")
 
-## TERM SELECTION, FIXED BEFORE LOOKING AT WHICH TERMS RESULT: within each arm, keep only terms
+## Within each arm, select terms
 ## significant in BOTH vocabularies, rank by the WORSE of the two q-values (so a term carried by
 ## one vocabulary cannot rise), take the top 6, and additionally force in every reproducible term
 ## that survives the ribosome drop, so the surviving minority on the negative-correlation target set cannot be

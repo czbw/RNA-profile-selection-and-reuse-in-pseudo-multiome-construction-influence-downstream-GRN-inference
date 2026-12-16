@@ -19,13 +19,12 @@ LIBS = {"GOBP": "GO_Biological_Process_2025.gmt",
         "REAC": "Reactome_Pathways_2024.gmt",
         "HALL": "MSigDB_Hallmark_2020.gmt"}
 
-R = {"_status": "SUPPORT FILE for figures/main/make_fig05_module.R. POST-HOC and DESCRIPTIVE, "
-                "inheriting the post-hoc status of the analyses it reads. No new inference: this re-reads committed files, aggregates, and "
-                "runs the same Fisher/BH enrichment the committed runs use.",
+R = {"_status": "Support tables for figures/main/make_fig05_module.R: aggregate stored results "
+                "and apply Fisher tests with BH correction to target annotations.",
      "_arm_definition": "s1 is the sign of the TF-expression-to-target-gene correlation. '+' arms "
-                        "are activating, '-' arms repressing. Pooling different TFs' arms of the "
-                        "same sign is legitimate; merging one TF's own two arms is not, and is not "
-                        "done here (see the unit-of-analysis correction, f6_06)."}
+                        "have positive correlations and '-' arms negative correlations. "
+                        "Targets are pooled by sign; the two signs of each TF remain separate. "
+                        "Correlation signs do not establish activation or repression."}
 
 def log(m):
     print(f"[f6sup] {m}", flush=True)

@@ -83,7 +83,7 @@ log(f"F2 identifier space = {res['F2_identifier']['space']} "
 
 fun = pd.read_csv(S3 / "nomination_funnel.csv", index_col=0)
 T4 = list(fun.index[fun.survives_4])
-T5 = list(fun.index[fun.survives_all5])
+# T5 = list(fun.index[fun.survives_all5])
 
 targets = {}
 for stage in ("Diagnosis", "Relapse"):
@@ -102,9 +102,12 @@ for stage, tmap in targets.items():
         if not tg:
             continue
         hit = len(tg & genes)
+#         cov_rows.append(dict(vocabulary=stage, regulon=reg, TF=fun.loc[reg, "TF"],
+#                              n_targets=len(tg), n_present=hit, coverage=hit / len(tg),
+#                              in_T5=reg in T5))
         cov_rows.append(dict(vocabulary=stage, regulon=reg, TF=fun.loc[reg, "TF"],
-                             n_targets=len(tg), n_present=hit, coverage=hit / len(tg),
-                             in_T5=reg in T5))
+                             n_targets=len(tg), n_present=hit, coverage=hit / len(tg)))
+
 cov = pd.DataFrame(cov_rows)
 cov.to_csv(OUT / "t4_target_coverage.csv", index=False)
 

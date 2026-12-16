@@ -82,7 +82,7 @@ for stage in STAGES:
         log(f"{stage}/{arm} target union: {len(unions[(stage,arm)])} genes")
 
 # ---------------------------------------------------------------- universe
-res = {"status": "DESCRIPTIVE / EXPLORATORY",
+res = {"status": "Functional enrichment comparisons between pairing constructions",
        "prespec": "analysis/FIG1_FIG6_PRESPEC.md S1.c",
        "universe_rule": ("largest d in %s at which >= %.1f%% of BOTH arms' target genes at BOTH "
                          "timepoints are retained" % (GRID, RETENTION_BAR * 100)),

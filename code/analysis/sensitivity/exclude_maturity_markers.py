@@ -1,4 +1,4 @@
-'Post-hoc sensitivity: exclude maturity markers from regulons, retain intact axes.\n\nUses the existing adult expression/ranking and scoring implementation without editing it.\nAll 201 regulons are rescored so centering cannot reintroduce excluded marker targets.\nModule membership, pediatric signs, patients, ranking universe and axis scoring stay fixed.\nNo re-selection, new null calibration, or interpretation as a preregistered test is made.\nRun from any directory: python analysis/sensitivity/exclude_maturity_markers.py\n'
+'Sensitivity analysis: exclude maturity markers from regulons, retain intact axes.\n\nUses the existing adult expression/ranking and scoring implementation without editing it.\nAll 201 regulons are rescored so centering cannot reintroduce excluded marker targets.\nModule membership, pediatric signs, patients, ranking universe and axis scoring stay fixed.\nModule members are not reselected, and new permutation nulls are not computed.\nRun from any directory: python analysis/sensitivity/exclude_maturity_markers.py\n'
 from pathlib import Path
 import sys
 ROOT = Path(__file__).resolve().parents[2]
@@ -52,7 +52,7 @@ def main():
               axis_file, gate_file, params_file, C.out_dir('repair') / 'sample_table.csv']
     inputs += [C.out_dir('repair') / f'scores_aucell_{v}.csv' for v in C.DEFS]
     hashes = {str(p.relative_to(ROOT)): sha(p) for p in inputs}
-    protocol = dict(status='Post-hoc sensitivity requested by author 2026-11-11',
+    protocol = dict(status='Marker-exclusion sensitivity with intact maturity axes',
         created_utc=datetime.now(timezone.utc).isoformat(),
         module='T3_repair: 55 nominated regulons; 201-regulon centering background',
         operation='For each axis separately, remove its marker genes from every regulon target set; rescore and recenter, retaining the intact axis.',

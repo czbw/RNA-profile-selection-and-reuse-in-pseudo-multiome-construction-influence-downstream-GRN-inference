@@ -139,8 +139,8 @@ def main():
                              or aware["ci95"][1] < blind["ci95"][0]),
         "ci95_overlap_note": ("the two CIs are regulon-clustered bootstraps of two medians over "
                               "the SAME regulons on the SAME cells, so non-overlap is suggestive "
-                              "of a difference but is not a paired test of one. No p-value is "
-                              "quoted because none was pre-specified at this rung."),
+                              "of a difference but is not a paired test of one. This script does not compute "
+                              "a paired p-value for that difference."),
     }
 
     log("")

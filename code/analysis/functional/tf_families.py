@@ -14,8 +14,8 @@ OUT = ROOT / "analysis" / "out"
 
 STAGES = ["Diagnosis", "Relapse"]
 ARMS = ["link", "pseudomultiome", "repair"]
-MIN_FAMILY_TFS = 5   # pre-specified
-Q_BAR = 0.05         # pre-specified
+MIN_FAMILY_TFS = 5   # family-size and significance thresholds
+Q_BAR = 0.05         # family-size and significance thresholds
 
 IEG = {"FOS", "FOSB", "FOSL1", "FOSL2", "JUN", "JUNB", "JUND", "EGR1", "EGR2", "EGR3",
        "ATF3", "KLF2", "KLF4", "KLF6", "NR4A1", "IER2", "ZFP36", "DUSP1", "NFIL3"}
@@ -103,7 +103,7 @@ BMAP = dict(zip(ASSIGN.TF, ASSIGN.level_B_family))
 # ---------------------------------------------------------------- counts and tests
 count_rows, test_rows = [], []
 res = {
-    "status": "DESCRIPTIVE / EXPLORATORY",
+    "status": "TF-family representation across pairing constructions",
     "prespec": "analysis/FIG1_FIG6_PRESPEC.md S1.b",
     "bars": {"min_family_TFs_to_test": MIN_FAMILY_TFS, "q": Q_BAR},
     "level_C_definition_verbatim": sorted(IEG),
@@ -163,7 +163,7 @@ for stage in STAGES:
                     famA = [mp[m if unit == "TF" else m.split("_")[0]] for m in mA]
                     famB = [mp[m if unit == "TF" else m.split("_")[0]] for m in mB]
                     fams = sorted(set(famA) | set(famB))
-                # the family-size filter is always evaluated on TFs in the two-arm union (pre-specified)
+                # the family-size filter is always evaluated on TFs in the two-arm union (using the two-arm union)
                 tfU = set(dA.TF.unique()) | set(dB.TF.unique())
                 sizeU = {}
                 for f in fams:

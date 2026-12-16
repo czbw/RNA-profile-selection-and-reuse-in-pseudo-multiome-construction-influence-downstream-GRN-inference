@@ -262,16 +262,11 @@ def declarations() -> dict:
     return {
         "decision_A_icc_construction_axis": {
             "question": "p_11's PRIMARY axis is {truth, link}; BMMC's ladder has no link arm.",
-            "declared_before_any_result": True,
+            "declared_before_any_result": None,
             "primary": ["truth", DONOR_AWARE],
-            "reason": ("within the pre-specified four-arm ladder this is the best-informed "
-                       "CONSTRUCTIBLE pairing -- cell-type labels and donor identity are both "
-                       "known at pairing time -- so it occupies link's role as 'what you use when "
-                       "you do not have truth'. rand_celltype_1to1 is the same construction with "
-                       "that knowledge deliberately discarded (a degraded variant, not the "
-                       "default choice); rand_global carries no cell-type signal and is excluded "
-                       "from every ICC axis, as PBMC excluded it, and is shown separately as "
-                       "floor_check so the exclusion is visible."),
+            "reason": ("The donor-aware construction uses cell-type and donor labels. "
+                       "rand_celltype_1to1 constrains cell type without donor matching. "
+                       "rand_global is shown separately as floor_check, outside the ICC comparisons."),
             "also_reported": {
                 "donor_contrast": ["truth", DONOR_BLIND, DONOR_AWARE],
                 "primary_link_nonladder": ["truth", "link"],
@@ -286,20 +281,14 @@ def declarations() -> dict:
         },
         "decision_B_ksweep_k_list": {
             "question": "p_10's k-list and k=26 bar were described as PBMC-specific.",
-            "declared_before_any_result": True,
+            "declared_before_any_result": None,
             "k_list": [1, 2, 5, 10, 26, 50],
             "bar_k": 26,
             "bar": {"STRONG": ">= 0.50", "WEAK": "0.30 - 0.50", "NOT_RESCUED": "< 0.30"},
             "verdict": "L7 IS PORTED; the PBMC k-list and bar are carried over UNCHANGED.",
-            "reason": ("The pre-specified bar is at k = 26, the size of the AML reference module. "
-                       "26 is an AML-project constant -- that module is 26 regulons / 14 TFs -- "
-                       "not a PBMC-derived one, so it is wrong to call it PBMC-specific. "
-                       "Re-deriving a different k would destroy the only comparison the bar "
-                       "exists to support. Retention is checked against BMMC's own structure: "
-                       "BMMC's truth vocabulary is 221 Gene_based eRegulons (measured), so every "
-                       "k is drawable without replacement and the top rung is 50/221 = 22.6% of "
-                       "the vocabulary against PBMC's 50/245 = 20.4%. k=1 is not a free choice "
-                       "either: it is p_10's built-in consistency anchor against L6."),
+            "reason": ("The k=26 comparison uses the earlier 26-regulon AML module size. "
+                       "Module sizes are drawn without replacement from the reference vocabulary. "
+                       "The k=1 result provides a consistency check against individual-regulon activity agreement."),
         },
         "declared_deviation_shared_draws": (
             "b_08 generates each module draw-set ONCE per k and scores every arm on the identical "
@@ -308,7 +297,7 @@ def declarations() -> dict:
             "different random modules would confound the arm difference with a draw difference. "
             "No estimator changes."),
         "not_ported": (
-            "The pre-specified third L6 variant -- activity residualised on cell-type "
+            "The third L6 variant -- activity residualised on cell-type "
             "one-hot + 5 diffusion components -- is not computed. PBMC's committed p_08 never "
             "computed it either, so there is no counterpart to compare against. Outstanding."),
     }

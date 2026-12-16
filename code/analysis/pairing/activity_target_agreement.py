@@ -43,14 +43,10 @@ res = {"status": "DIAGNOSTIC report accompanying Figure 1 panel d",
                   "target": "analysis/out/f1_shared_regulon_jaccard.csv "
                             "(arm_A == 'link', arm_B == 'pseudomultiome')"},
        "shared_substrate_caveat": (
-           "The two currencies are NOT measured on independent substrates. AUCell scores a "
-           "regulon FROM its target genes, so both arms' activity profiles for a regulon are "
-           "computed from the very gene sets whose overlap is the target statistic. A regulon "
-           "whose two arms share more targets will therefore tend to have more similar activity "
-           "profiles for a partly MECHANICAL reason, and the baseline expectation for the "
-           "correlation below is positive rather than zero. It is bounded, though: the largest "
-           "target Jaccard reached by any shared regulon is reported in marginals.target_max, "
-           "so even the most-overlapping regulon shares only that fraction of its target union."),
+           "AUCell activity and target overlap use the same regulon target sets. Their association "
+        "therefore compares related quantities; this calculation does not estimate an independent "
+        "null expectation for that association. The largest observed target Jaccard is recorded "
+        "in marginals.target_max."),
        "set_identity": {}, "grids": {}, "by_stage": {}}
 
 joined = []

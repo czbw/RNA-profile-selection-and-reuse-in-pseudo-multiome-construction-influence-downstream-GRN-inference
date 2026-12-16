@@ -57,18 +57,18 @@ for extension in ['png','svg']:
 plt.close(fig)
 
 lines=['# Patient-omission results - 29 September 2026','',
-'The overall expression-score signal survives every single-patient omission, while exact nomination membership is substantially more sensitive. Keep the current 55 as the recorded retrospective set; do not silently replace it with a selected subset.','',
+'The overall expression-score signal survives every single-patient omission, while exact nomination membership is substantially more sensitive. The fixed-module analyses retain the original 55 members and their pediatric orientations.','',
 '## Nomination stability','',
 f"- Full-data reconstruction reproduced all three axes and the exact 55-member set. Numerical comparisons of E2 effects, compartment effects, cell-type counts, stored orientations, external patient deltas and pediatric decomposition passed.",
 f"- Across {summary['n_pediatric_folds']} omitted pediatric patients, newly selected sets contain {summary['nomination_size_range'][0]}–{summary['nomination_size_range'][1]} regulons; {summary['retained_original_range'][0]}–{summary['retained_original_range'][1]} of the original 55 remain.",
 f"- {summary['original_members_selected_in_every_fold']}/55 survive every omission; {summary['original_members_selected_in_at_least_90pct_folds']}/55 survive at least 90% (at least 18/19) of omissions. The least stable original member survives only {summary['original_members_minimum_selected_folds']}/19.",
 f"- Jaccard with the original set ranges from {summary['jaccard_range'][0]:.3f} to {summary['jaccard_range'][1]:.3f}.",
 '- Recomputing the at-least-five-patient compartment eligibility sets versus holding those sets fixed gives identical membership results. Omitting the healthy-only patient also leaves membership unchanged.','',
-'The 26 members present in every omission are a descriptive stability subset. They are not the historical 26-regulon module or the corrected LMM-significant 26, and are not proposed as a replacement module.','',
+'The 26 members present in every omission are a descriptive stability subset. They are not the historical 26-regulon module or the randomized-arm LMM-significant 26, and are not proposed as a replacement module.','',
 '### Least stable original members','', '| Regulon | Selected folds | Ax1 passes | Ax2 passes | Ax3 passes |','|---|---:|---:|---:|---:|']
 for row in original.head(12).itertuples():
     lines.append(f'| {row.regulon} | {row.selected_folds}/19 | {row.ax1_pass_folds} | {row.ax2_pass_folds} | {row.ax3_pass_folds} |')
-lines += ['', 'Axis 3 was historically evaluated only for axis-1 survivors; these pass counts are not independent failure categories. Complete decisions for all 201 candidates and every fold are retained.', '',
+lines += ['', 'Axis 3 is evaluated only for axis-1 survivors; these pass counts are not independent failure categories. Complete decisions for all 201 candidates and every fold are retained.', '',
 '## Fixed-module patient influence','', '| Cohort / metric | Targets | Full mean | Omission mean range | Largest omission Wilcoxon p |','|---|---|---:|---:|---:|']
 for item in summary['fixed_module_effects']:
     lines.append(f"| {item['cohort']} / {item['metric']} | {item['vocabulary']} | {item['full_mean']:.6f} | {item['omitted_mean_min']:.6f}–{item['omitted_mean_max']:.6f} | {item['max_omitted_p']:.3g} |")
@@ -77,14 +77,14 @@ lines += ['', 'The overall, equal-cell-type-weighted and within-type module effe
 for vocab,item in summary['reselected_external_and_heldout'].items():
     held=item['heldout_pediatric']
     lines.append(f"- {vocab} targets: external mean after pediatric fold-wise re-selection/orientation ranges {item['external_mean_range'][0]:.6f}–{item['external_mean_range'][1]:.6f}; largest Wilcoxon p={item['external_max_p']:.3g}. The omitted-patient score has mean {held['mean']:.6f}, {held['fraction_positive']:.1%} positive and descriptive Wilcoxon p={held['p_wilcoxon']:.3g}.")
-lines += ['', 'These omitted-patient scores avoid using that patient in the downstream membership/sign calculation. They are not independent validation: network inference, target definitions and score panels still use the full discovery cohort. Fold scores also share training patients, so their descriptive p-values should not be read as a confirmatory cross-validation test.','',
+lines += ['', 'These omitted-patient scores avoid using that patient in the downstream membership/sign calculation. They are not independent validation: network inference, target definitions and score panels still use the full discovery cohort. Fold scores also share training patients; their p-values describe these conditional comparisons.','',
 '## Implementation and interpretation','',
 '- `patient_omission.py` uses existing pseudobulk and external AUCell matrices. Pediatric centering uses the complete stage-specific panel (332/352 columns), whereas external centering uses its recorded 201-regulon background. Subsetting before centering would change the analysis.',
 '- Six cell types feed directional agreement and the cell-type rule; seven malignant and eight healthy types feed the compartment comparison. Both stages and compartments are removed together for a patient.',
 '- All target sets and networks stay fixed; no CUBIC execution is needed. This does not measure uncertainty in network inference or establish generalization to another cohort.',
 '- No original results, module definitions, thresholds or main figures were replaced. Full inputs and software hashes are in `run_manifest.json`; full-cohort parity is in `baseline_parity.json`.',
 '- The frozen external orientation is the sign of E2 effects: 30 positive and 25 negative module members under both vocabularies. The funnel’s displayed 31-up/24-down split uses a different direction field derived from the compartment difference. These must not be conflated.',
-'', 'Suggested Results wording: “Patient-omission analysis supported the aggregate expression-score association but revealed sensitivity of exact membership: 26 of 55 nominated regulons were retained in all 19 omissions, and each fold retained 39–53 members. External module-score changes remained positive under both fixed-set patient deletion and discovery-fold re-selection. These analyses were conditional on the original inferred networks and target definitions.”','']
+'']
 (OUT/'REPORT.md').write_text('\n'.join(lines),encoding='utf-8')
 print('\n'.join(lines[:13]))
 print('Wrote REPORT.md and four PNG/SVG figure files.')

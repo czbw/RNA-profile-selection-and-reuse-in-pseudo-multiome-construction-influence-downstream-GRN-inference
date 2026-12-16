@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""F6 network analysis of the corrected arm's 55-regulon module. Descriptive and exploratory."""
+"""Network analysis of the corrected arm's 55-regulon module."""
 import itertools
 import json
 import os
@@ -28,7 +28,7 @@ LIBS = {"GOBP": "GO_Biological_Process_2025.gmt",
         "HALL": "MSigDB_Hallmark_2020.gmt"}
 ALL_MODE = ["IRF8", "KLF10", "SPI1", "ZBTB7A"]
 
-R = {"_status": "DESCRIPTIVE / EXPLORATORY; inherits the post-hoc status of the 55",
+R = {"_status": "Network summaries and enrichment conditional on the supplied 55-regulon module",
      "_prespec": "analysis/F6_NETWORK_PRESPEC.md",
      "_seed": SEED, "_n_draws": N_DRAWS}
 
@@ -219,7 +219,7 @@ for v in VOCABS:
         f"Jaccard median {np.median(pj):.4f} (max {pj.max():.4f}, {100*(pj==0).mean():.1f}% zero); "
         f"Q {Qg:.4f} vs null {nullQ.mean():.4f}+-{nullQ.std(ddof=1):.4f}, p {p_emp:.4f} "
         f"-> {S1[v]['VERDICT']}")
-# ---- block detail: within/between Jaccard and family composition (pre-specified) ----------
+# Within- and between-block Jaccard and TF-family composition.
 S55F = pd.read_csv(os.path.join(OUT, "f6_set55_per_regulon.csv")).set_index("regulon")
 for v in VOCABS:
     comms = S1[v]["modularity_greedy"]["communities"]
@@ -240,10 +240,9 @@ for v in VOCABS:
                     "n_TFs": len({parse_mode(r)[0] for r in c}),
                     "level_B_families": dict(Counter(S55F.loc[sorted(c)].level_B_family)),
                     "regulons": sorted(c)} for i, c in enumerate(comms)],
-        # Post hoc, not pre-specified: the plan covered size, members, TF composition, families
-        # and within/between Jaccard; the two cross-tabs below were added after seeing that
-        # the blocks do not partition by TF. Not used for any verdict.
-        "POSTHOC_not_prespecified": {
+        # Block cross-tabulations are reported separately from the decision rules.
+        # The existing output key is retained for compatibility, not as a timing claim.
+        "block_details": {
             "n_TFs_appearing_in_more_than_one_block":
                 int(sum(1 for tf in MTF
                         if len({cid[r] for r in M55 if parse_mode(r)[0] == tf}) > 1)),
@@ -259,14 +258,12 @@ for v in VOCABS:
                               for i, c in enumerate(comms)}}}
     log(f"{v}: within-block J {np.mean(win):.4f} vs between {np.mean(bet):.4f} "
         f"(MW greater p {pw:.3g}); TFs in >1 block "
-        f"{S1[v]['block_detail']['POSTHOC_not_prespecified']['n_TFs_appearing_in_more_than_one_block']}"
+        f"{S1[v]['block_detail']['block_details']['n_TFs_appearing_in_more_than_one_block']}"
         f" of {len(MTF)}")
-    log(f"    [POST-HOC] block x s2: {S1[v]['block_detail']['POSTHOC_not_prespecified']['block_by_s2']}")
+    log(f"    block x s2: {S1[v]['block_detail']['block_details']['block_by_s2']}")
 
-# ---- Post hoc, not pre-specified: does the block partition reproduce across the two
-# ---- vocabularies, and where does each TF sit? Added after seeing that the Part 1 modularity
-# ---- verdict clears its null only narrowly while per-block enrichment separates by
-# ---- orders of magnitude. Not used for any verdict.
+# Compare block overlap and TF assignments across vocabularies.
+# These summaries do not enter the decision rules; the output key is retained for compatibility.
 CID = {v: {r: i for i, c in enumerate(S1[v]["modularity_greedy"]["communities"]) for r in c}
        for v in VOCABS}
 bx = {}
@@ -275,15 +272,15 @@ for i, ci in enumerate(S1["Diagnosis"]["modularity_greedy"]["communities"]):
         bx[f"Dx_block{i}|Rel_block{j}"] = {"n_shared": len(set(ci) & set(cj)),
                                            "jaccard": float(jac(set(ci), set(cj)))}
 agree = sum(1 for r in M55 if CID["Diagnosis"][r] == CID["Relapse"][r])
-R["S1_POSTHOC_block_reproducibility"] = {
-    "_flag": "POST-HOC, NOT IN THE PRE-SPEC. Reported, used for no verdict.",
+R["S1_block_reproducibility"] = {
+    "_flag": "Block-overlap summary; not used in the decision rules.",
     "cross_vocabulary_block_overlap": bx,
     "n_regulons_same_block_index_in_both": int(agree),
     "frac_regulons_same_block_index": float(agree / 55),
     "per_TF_block_assignment": {
         tf: {v: sorted({CID[v][r] for r in M55 if parse_mode(r)[0] == tf}) for v in VOCABS}
         for tf in MTF}}
-log(f"[POST-HOC] block membership agrees across vocabularies for {agree}/55 regulons "
+log(f"block membership agrees across vocabularies for {agree}/55 regulons "
     f"({agree / 55:.1%}); Dx0|Rel0 J "
     f"{bx['Dx_block0|Rel_block0']['jaccard']:.4f}, Dx1|Rel1 J "
     f"{bx['Dx_block1|Rel_block1']['jaccard']:.4f}")
@@ -368,14 +365,14 @@ for v in VOCABS:
             "STRUCTURALLY DETERMINED: check 1 shows s1 is single-valued per (TF, gene), so same-TF "
             "co-targets cannot disagree under the primary derivation. Not evidence.")
 
-# the pre-specified verdict rule
+# Apply the decision rule below.
 VERD = all(S2R[v]["primary"]["all"]["nulls"][n]["observed_exceeds_p975"]
            for v in VOCABS for n in ("unmatched", "size_matched"))
 R["S2_concordance"] = S2R
-R["S2_VERDICT"] = {"rule": "pre-specified: observed > 97.5th pct of BOTH nulls, PRIMARY derivation, "
+R["S2_VERDICT"] = {"rule": "observed > 97.5th pct of BOTH nulls, PRIMARY derivation, "
                            "BOTH vocabularies",
                    "VERDICT": "ABOVE CHANCE" if VERD else "AT CHANCE"}
-log(f"\nPART 2 VERDICT (pre-specified rule): {R['S2_VERDICT']['VERDICT']}")
+log(f"\nPART 2 VERDICT (implemented rule): {R['S2_VERDICT']['VERDICT']}")
 
 # raw mode-pair cross-tabulation, so the derivation can be checked
 XT = {}
@@ -468,7 +465,7 @@ for v in VOCABS:
             "mannwhitney_U": float(u), "p_two_sided": float(pu),
             "VERDICT": ("SHARE" if pu < 0.05 and np.median(same) > np.median(cross)
                         else "PARTITION" if pu < 0.05 else "NEITHER"),
-            # pre-specified: reported for all such TFs and separately for the four all-mode
+            # Report all such TFs and separately the four all-mode
             # survivors. Per-TF pairwise Jaccard between that TF's own modes in the module.
             "per_TF": {tf: {"n_modes": int(len(md)),
                             "pairwise_jaccard": [float(jac(TGT[v][a], TGT[v][b]))

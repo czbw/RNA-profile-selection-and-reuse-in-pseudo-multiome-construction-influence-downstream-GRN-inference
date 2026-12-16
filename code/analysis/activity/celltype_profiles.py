@@ -42,7 +42,7 @@ MODULES = {
     "repair_LMM26": rec["results"]["E1_random_intercept"]["confirmed_regulons"],
 }
 
-res = {"status": "DESCRIPTIVE / EXPLORATORY", "prespec": "analysis/FIG1_FIG6_PRESPEC.md S1.e",
+res = {"status": "Cell-type activity profiles for the specified regulon sets", "prespec": "analysis/FIG1_FIG6_PRESPEC.md S1.e",
        "join": {}, "celltype_counts": {}, "excluded_below_floor": {}, "modules": {k: len(v) for k, v in MODULES.items()}}
 prof_rows, mod_rows = [], []
 

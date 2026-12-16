@@ -82,10 +82,8 @@ def recall_precision(ref: set, arm: set) -> dict:
     }
 
 def spearman(x: np.ndarray, y: np.ndarray) -> tuple[float, int]:
-    """Returns (rho, n_effective). n_effective is reported alongside every correlation because it
-    is not constant across arms: donor reuse makes genes constant, which makes SCENIC+'s per-pair
-    Spearman undefined, so a heavily reused arm silently drops its own worst pairs. A correlation
-    quoted without its support would flatter such arms."""
+    """Return (rho, n_effective) for pairs with finite coefficients in both arms.
+    Report the number of included pairs because undefined coefficients can differ across arms."""
     ok = np.isfinite(x) & np.isfinite(y)
     if ok.sum() < 100:
         return float("nan"), int(ok.sum())

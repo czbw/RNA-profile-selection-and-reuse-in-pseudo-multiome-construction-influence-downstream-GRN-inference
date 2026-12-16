@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""The corrected arm's module, recomputed on the construction-independent 55 regulons."""
+"""Characterize the 55-regulon module nominated under the corrected construction."""
 import json
 import os
 
@@ -71,7 +71,7 @@ four_univ = sorted(tf for tf, ms in m_univ.items() if len(ms) == 4)
 S55["n_sign_modes_in_set"] = S55.TF.map({tf: len(ms) for tf, ms in m55.items()})
 log(f"all-four-sign-mode TFs WITHIN the 55: {four55}")
 
-# ---- set relations against the LMM-confirmed 26 ----------------------------------------
+# Set overlap with the 26 regulons selected by the LMM.
 r55, l26 = set(S55.regulon), set(LMM26)
 t55 = set(S55.TF)
 t26 = {r.split("_")[0] for r in LMM26}

@@ -317,8 +317,8 @@ def main():
         (RS_PART / sub).mkdir(parents=True, exist_ok=True)
 
     def write_bed(region_names, path: Path, min_regions: int) -> int:
-        """Write only candidate regions that overlap the cisTarget DB, guaranteeing a non-empty,
-        scoreable set. Returns the number of regions written (0 => nothing written)."""
+        """Write candidate regions that overlap the cisTarget DB.
+        Return the number written; no file is written if the overlap is empty."""
         cand = to_pyranges(region_names)
         if len(cand) == 0:
             return 0

@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # Driver for the BMMC ladder: build the shared chromatin chain once, freeze it, then run one GRN
-# per arm against the frozen chain. The ladder's claim is that any difference between arms is due
-# to the cell pairing alone, which requires every arm to consume the identical chain.
+# per arm against that chain. Reusing the chain holds chromatin processing fixed across arms.
 set -uo pipefail
 
 source "$(conda info --base)/etc/profile.d/conda.sh"

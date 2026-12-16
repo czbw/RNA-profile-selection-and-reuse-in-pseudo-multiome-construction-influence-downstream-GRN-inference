@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Compare the network from the corrected pairing with the published-pairing network.
 
-Reports the recovery of the frozen 26-regulon / 14-TF module against pre-specified thresholds
+Reports the recovery of the frozen 26-regulon / 14-TF module against the stated thresholds
 (pass 0.50, qualified 0.25) and whole-network overlap between the two pairings.
 """
 from __future__ import annotations
@@ -95,7 +95,7 @@ def main():
         rep["stages"][stage] = s
 
         log(f"  T4: {len(t4_recovered)}/{len(t4)} regulons recovered "
-            f"= {t4_frac:.3f}  ->  PRE-SPECIFIED VERDICT: {verdict}")
+            f"= {t4_frac:.3f}  ->  THRESHOLD COMPARISON: {verdict}")
         log(f"  T4 TFs recovered {len(s['t4_tfs_recovered'])}/14"
             + (f"; LOST: {', '.join(s['t4_tfs_lost'])}" if s["t4_tfs_lost"] else "; none lost"))
         log(f"  whole network: regulon Jaccard {s['network_regulon_jaccard']:.3f} | "

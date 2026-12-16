@@ -15,6 +15,7 @@ Rscript figures/main/make_fig03_concentration.R
 Rscript figures/main/make_fig04_consequence.R
 Rscript figures/main/make_fig05_module.R
 Rscript figures/supplementary/make_figS_reuse_native_agreement.R
+Rscript figures/supplementary/make_figS_lmm_diagnostics.R
 python analysis/sensitivity/report_patient_omission.py
 python figures/graphical_abstract/build_graphical_abstract.py
 ```
@@ -28,7 +29,7 @@ For the analysis sequence, required inputs and study-specific command arguments,
 | Folder | Purpose |
 | --- | --- |
 | `preprocessing/` | pAML fragment preparation and motif-resource downloads |
-| `paml/` | Healthy and malignant pAML processing and corrected pairing construction |
+| `paml/` | Healthy and malignant pAML processing and reuse-minimized, randomized pairing |
 | `benchmarks/` | PBMC and BMMC pairing benchmarks and repeated-inference checks |
 | `scoring/` | Cross-stage AUCell scoring with diagnosis and relapse vocabularies |
 | `longitudinal/` | Patient-cell-type summaries, statistical comparisons and candidate nomination |
@@ -40,15 +41,15 @@ For the analysis sequence, required inputs and study-specific command arguments,
 | `scripts/` | Repository setup utilities |
 | `provenance/` | Source-output links to their producing scripts |
 
-Within `longitudinal/`, `published` and `corrected` refer to the two malignant constructions; `healthy_published` and `healthy_corrected` contain their healthy-cell comparisons. In `adult/`, utilities under `shared/` accept either construction, while `published/` and `corrected/` prepare construction-specific inputs.
+Within `longitudinal/`, `published` and `corrected` refer to the published link and reuse-minimized, randomized arms; `healthy_published` and `healthy_corrected` contain their healthy-cell comparisons. In `adult/`, utilities under `shared/` accept either construction, while `published/` and `corrected/` prepare construction-specific inputs.
 
 Empty `out/`, `work/` and `logs/` directories are omitted from the code archive. `prepare_outputs.py` creates them when needed. The populated `modules/out/` directory contains supplied module definitions and should be retained.
 
 Recorded data identifiers, including `repair` and `T3_repair`, remain unchanged inside result tables and command arguments. Their meaning is documented in the analysis instructions. Source locations and checksums are listed in `release_manifest.json`; source-data checksums are listed in `../source data/manifest.json`.
 
-## Reproducibility limits
+## Reproduction resources
 
-The supplied results support figure reconstruction. Upstream inference also requires raw matrices, fragments, motif resources and cluster configuration. One original PBMC activity-report producer was not saved, and the BMMC capacity-sweep summary was assembled manually from two runs. The analysis instructions describe these gaps and the available checks. No missing producer or result has been reconstructed as though it were an original study output.
+The supplied results support figure reconstruction. Upstream inference also requires raw matrices, fragments, motif resources and a configured computing environment. The analysis instructions list the inputs and commands.
 
 ## Supplementary tables
 

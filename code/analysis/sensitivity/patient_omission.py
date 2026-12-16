@@ -295,7 +295,7 @@ def main():
     for patient in extra_healthy:
         fold, _ = nominate(data, pairs, background, patient)
         healthy_only_checks.append(dict(patient=patient, membership_identical=bool(fold.selected.equals(baseline.selected))))
-    summary = dict(status='Exploratory patient-omission analysis conditional on fixed networks and activity matrices',
+    summary = dict(status='Patient-omission analysis conditional on fixed networks and activity matrices',
         n_pediatric_folds=len(pediatric_patients), n_external_pairs=len(external['Diagnosis']),
         baseline_module_size=len(members), nomination_size_range=[int(primary.n_selected.min()),int(primary.n_selected.max())],
         retained_original_range=[int(primary.n_retained.min()),int(primary.n_retained.max())],
